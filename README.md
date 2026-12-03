@@ -20,4 +20,5 @@ App de celu (una sola página) con todo lo de Boca: el próximo partido, el cale
 
 - Todas las mañanas una tarea programada busca las novedades, con fuente para cada dato, actualiza `index.html` y lo sube a `main`. Eso publica la página.
 - Cada partido del calendario lleva su hora en `data-utc` (hora UTC). Con eso la página arma sola la cuenta regresiva, el botón para agendar, la tarjeta "Hoy juega Boca" y el marcador en vivo, que se pide a ESPN cada minuto mientras se juega.
+- Cada partido jugado (o de hoy) tiene el botón "Ver formación": trae de ESPN los titulares en la cancha, los suplentes, los cambios con el minuto, los goles y las tarjetas, y también la formación del rival. El día del partido la formación aparece sola en la tarjeta "Hoy juega Boca" apenas ESPN la publica (suele ser una hora antes).
 - Los colores siguen el modo claro u oscuro del celu.

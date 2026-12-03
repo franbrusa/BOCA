@@ -252,6 +252,36 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .partido .fte{margin:0}
 .partido .agendar{align-self:center;margin:0}
 @media (prefers-reduced-motion:no-preference){.partido.envivo .dot{animation:late 1.2s infinite}}
+/* Formación (03/12): cancha con titulares, suplentes y rival. La pelota y las tarjetas tienen sus colores reales en los dos modos. */
+.formacion{display:flex;flex-direction:column;gap:10px;width:100%;text-align:left}
+.form-tit{display:flex;align-items:center;gap:8px;font:700 17px var(--display);text-transform:uppercase;letter-spacing:.5px;color:var(--tinta)}
+.formacion .cancha{padding:14px 2px 16px;gap:12px}
+.formacion .linea{gap:2px}
+.formacion .pj{width:auto;flex:1 1 0;min-width:0;max-width:80px}
+.formacion .pj span{overflow-wrap:anywhere}
+.formacion .pj .cami{width:46px;height:46px}
+.formacion .pj .cami b{font-size:20px}
+.pj .marcas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px;min-height:12px;font-size:10px;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.pelota{width:14px;height:14px;display:block}
+.pelota circle{fill:#fff;stroke:#121829;stroke-width:1.2}
+.pelota path{fill:#121829}
+.gol{display:inline-flex}
+.tarjeta{display:inline-block;width:8px;height:11px;border-radius:2px;background:#f5c518;vertical-align:-1px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.tarjeta.roja{background:#e0352b}
+.banco{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.banco li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.banco li:last-child{border-bottom:0}
+.banco .num{font:700 17px var(--display);color:var(--tinta);text-align:right;font-variant-numeric:tabular-nums}
+.banco .quien{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
+.banco .cuando{font-size:12px;font-weight:600;color:var(--muted);text-align:right}
+.link-jug{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--tinta);cursor:pointer;text-align:left}
+.no-entraron{margin:0;font-size:13px;color:var(--muted);line-height:1.6}
+details.rival{border-top:1px solid var(--line);padding-top:6px;display:flex;flex-direction:column;gap:8px}
+details.rival summary{cursor:pointer;font-weight:700;color:var(--tinta);padding:8px 0;min-height:44px;display:flex;align-items:center}
+details.rival[open] summary{margin-bottom:6px}
+.hoja .form-res{font-size:26px}
+.hoja .agendar{align-self:center}
+.partido .formacion{border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
 @media (max-width:360px){.dos{grid-template-columns:1fr}.pj{width:64px}.pj .cami{width:46px;height:46px}}
 </style>
 </head>
@@ -616,8 +646,8 @@ function ficha(n){
     ${p[5] ? `<p class="sub">${esc(p[5])}</p>` : ""}
     <a class="link" href="${ESPN(p[1])}" target="_blank" rel="noopener">Ver más fotos en Google</a>
     <button class="btn" type="button">Cerrar</button></div>`;
-  const cerrar = () => { v.remove(); document.documentElement.style.overflow = ""; document.removeEventListener("keydown", tecla); window.removeEventListener("hashchange", cerrar); };
-  const tecla = e => { if (e.key === "Escape") cerrar(); };
+  const cerrar = () => { v.remove(); if (!document.querySelector(".velo")) document.documentElement.style.overflow = ""; document.removeEventListener("keydown", tecla); window.removeEventListener("hashchange", cerrar); };
+  const tecla = e => { if (e.key === "Escape" && document.querySelector(".velo:last-of-type") === v) cerrar(); };
   v.addEventListener("click", e => { if (e.target === v || e.target.classList.contains("btn")) cerrar(); });
   document.addEventListener("keydown", tecla);
   window.addEventListener("hashchange", cerrar);
@@ -712,38 +742,202 @@ function cuenta(){
     <div class="sub">${dia} · ${fmtH(prox.t)} en tu celu</div>`;
 }
 cuenta(); setInterval(cuenta, 30000);
-// Partido de hoy y marcador en vivo, para cualquier partido del calendario que tenga hora (data-utc).
-// El celu le pide el resultado a ESPN cada minuto mientras se juega. Si ESPN no contesta, deja un link.
+// ---------- ESPN: partido de hoy, marcador en vivo y formaciones ----------
+// El celu le pide los datos a ESPN (resultado, titulares, suplentes, cambios, goles y tarjetas).
+// Si ESPN no contesta, la página deja un link para verlo allá.
 const LIGAS = ["arg.1","arg.copa","conmebol.sudamericana","conmebol.libertadores"];
+const ESPN_API = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
 const ESPN_BOCA = "https://www.espn.com/soccer/team/_/id/5";
-const fechaESPN = t => new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(t).replace(/-/g,"");
-let ligaVivo = null, finVivo = false, timerVivo = null;
+const ymd = (t, tz) => new Intl.DateTimeFormat("en-CA",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(t).replace(/-/g,"");
+const fechaESPN = t => ymd(t, "America/New_York");
+const hoyAR = () => ymd(new Date(), "America/Argentina/Buenos_Aires");
+const jget = u => fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
+const ligaDe = {};
+async function eventoBoca(fecha, cerca){
+  const ligas = ligaDe[fecha] ? [ligaDe[fecha]] : LIGAS;
+  const res = await Promise.all(ligas.map(l => jget(`${ESPN_API}${l}/scoreboard?dates=${fecha}`).then(j => ({l, j}))));
+  for (const {l, j} of res){
+    const ev = ((j && j.events) || []).find(e => /boca juniors/i.test(e.name || "") && (!cerca || Math.abs(new Date(e.date) - cerca) < 6*36e5));
+    if (ev){ ligaDe[fecha] = l; return {ev, liga: l}; }
+  }
+  return null;
+}
+const resumen = (liga, id) => jget(`${ESPN_API}${liga}/summary?event=${id}`);
+const linkESPN = ev => (ev && ev.links && ev.links[0] && ev.links[0].href) || ESPN_BOCA;
+function equipos(ev){
+  const cs = (ev && ev.competitions && ev.competitions[0] && ev.competitions[0].competitors) || [];
+  const boca = cs.find(c => /boca juniors/i.test((c.team && c.team.displayName) || "")) || cs[0] || {};
+  const riv = cs.find(c => c !== boca) || {};
+  return {boca, riv, nomRiv: ((riv.team && (riv.team.displayName || riv.team.shortDisplayName)) || "Rival").trim()};
+}
+
+// Formación: cancha con los titulares de Boca, suplentes y la del rival
+const PARTICULA = /^(di|de|da|del|dos|van|von)$/i;
+function apellido(nom){ const w = String(nom).trim().split(/\s+/); return w.length > 2 && PARTICULA.test(w[w.length-2]) ? w.slice(-2).join(" ") : w[w.length-1]; }
+const posDe = j => ((j.position && j.position.abbreviation) || "").toUpperCase();
+function linea(a){ // 0 arquero, 1 defensa, 2 volante central, 3 medio, 4 enganche, 5 delantero
+  if (a === "G" || a === "GK") return 0;
+  if (/^(CD|CB|SW|D|RB|LB|RWB|LWB)(-|$)/.test(a)) return 1;
+  if (/^DM/.test(a)) return 2;
+  if (/^(CM|M|RM|LM)(-|$)/.test(a)) return 3;
+  if (/^AM/.test(a)) return 4;
+  return 5;
+}
+function lado(a){ if (/^L/.test(a)) return 0; if (/-L$/.test(a)) return 1; if (/-R$/.test(a)) return 3; if (/^R/.test(a)) return 4; return 2; }
+function filasDe(r){
+  const tit = (r.roster || []).filter(j => j.starter);
+  const orden = (a,b) => linea(posDe(a)) - linea(posDe(b)) || lado(posDe(a)) - lado(posDe(b)) || (+a.formationPlace||0) - (+b.formationPlace||0);
+  const arq = tit.filter(j => linea(posDe(j)) === 0);
+  const resto = tit.filter(j => linea(posDe(j)) !== 0).sort(orden);
+  const nums = String(r.formation || "").split("-").map(Number).filter(n => n > 0);
+  let filas = [];
+  if (nums.length && nums.reduce((a,b) => a + b, 0) === resto.length){
+    let i = 0; for (const n of nums){ filas.push(resto.slice(i, i + n)); i += n; }
+  } else {
+    const g = {}; resto.forEach(j => (g[linea(posDe(j))] = g[linea(posDe(j))] || []).push(j));
+    filas = Object.keys(g).sort((a,b) => a - b).map(k => g[k]);
+  }
+  filas = filas.map(f => f.slice().sort((a,b) => lado(posDe(a)) - lado(posDe(b)) || (+a.formationPlace||0) - (+b.formationPlace||0)));
+  return [...filas.reverse(), arq].filter(f => f.length); // arriba los delanteros, abajo el arquero
+}
+function nuestro(j){ // el jugador de nuestro plantel con ese número, si el apellido coincide
+  const p = porNum(+j.jersey);
+  return p && sinTilde(apellido(p[1])) === sinTilde(apellido(j.athlete.displayName)) ? p : null;
+}
+function marcasDe(j){
+  const pl = j.plays || [];
+  const cambios = pl.filter(x => x.substitution).map(x => (x.clock && x.clock.displayValue) || "");
+  return { goles: pl.filter(x => x.didScore && !x.ownGoal).length, amarilla: pl.some(x => x.yellowCard), roja: pl.some(x => x.redCard),
+    entro: j.subbedIn ? cambios[0] || "" : null, salio: j.subbedOut ? cambios[cambios.length - 1] || "" : null };
+}
+const PELOTA = '<svg class="pelota" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.6"/><path d="M8 4.8l3 2.2-1.15 3.5h-3.7L5 7z"/></svg>';
+function marcasHTML(m, conSalida){
+  let h = "";
+  for (let i = 0; i < m.goles; i++) h += `<span class="gol" role="img" aria-label="Gol">${PELOTA}</span>`;
+  if (m.amarilla) h += '<i class="tarjeta" role="img" aria-label="Amarilla"></i>';
+  if (m.roja) h += '<i class="tarjeta roja" role="img" aria-label="Roja"></i>';
+  if (conSalida && m.salio) h += `<span class="cambio" aria-label="Salió a los ${esc(m.salio)}">↓${esc(m.salio)}</span>`;
+  return h;
+}
+const nombreDe = (j, esBoca) => { const p = esBoca ? nuestro(j) : null; return p ? p[1] : j.athlete.displayName; };
+function pjHTML(j){
+  const p = nuestro(j), m = marcasDe(j);
+  const cara = p ? cami(p) : `<div class="cami" aria-hidden="true"><b>${esc(j.jersey || "")}</b></div>`;
+  const dentro = `${cara}<span>${esc(apellido(nombreDe(j, true)))}</span><small class="marcas">${marcasHTML(m, true)}</small>`;
+  return p ? `<button type="button" class="pj" data-n="${p[0]}">${dentro}</button>` : `<div class="pj">${dentro}</div>`;
+}
+function filaJug(j, esBoca){
+  const p = esBoca ? nuestro(j) : null, m = marcasDe(j);
+  const nom = p ? `<button type="button" class="link-jug" data-n="${p[0]}">${esc(p[1])}</button>` : esc(nombreDe(j, esBoca));
+  const cuando = [m.entro !== null ? "Entró " + m.entro : "", m.salio !== null ? "salió " + m.salio : ""].filter(Boolean).join(" · ");
+  return `<li><span class="num">${esc(j.jersey || "")}</span><span class="quien">${nom}${marcasHTML(m, false)}</span><span class="cuando">${esc(cuando)}</span></li>`;
+}
+function bancoHTML(r, esBoca, pre){
+  const sup = (r.roster || []).filter(j => !j.starter);
+  if (!sup.length) return '<p class="sub">ESPN no cargó los suplentes.</p>';
+  if (pre) return `<ul class="banco">${sup.map(j => filaJug(j, esBoca)).join("")}</ul>`;
+  const min = j => parseInt(marcasDe(j).entro, 10) || 0;
+  const entraron = sup.filter(j => j.subbedIn).sort((a,b) => min(a) - min(b));
+  const no = sup.filter(j => !j.subbedIn);
+  return (entraron.length ? `<ul class="banco">${entraron.map(j => filaJug(j, esBoca)).join("")}</ul>` : '<p class="sub">Todavía no hubo cambios.</p>')
+    + (no.length ? `<p class="no-entraron"><b>No entraron:</b> ${no.map(j => esc(nombreDe(j, esBoca)) + " (" + esc(j.jersey || "") + ")").join(", ")}</p>` : "");
+}
+function formacionHTML(sum, ev){
+  const R = (sum && sum.rosters) || [];
+  const boca = R.find(r => /boca juniors/i.test((r.team && r.team.displayName) || ""));
+  const riv = R.find(r => r !== boca);
+  if (!boca || !(boca.roster || []).some(j => j.starter)) return null;
+  const st = (ev && ev.status && ev.status.type) || {};
+  const pre = st.state === "pre";
+  const cancha = `<div class="cancha">${filasDe(boca).map(f => `<div class="linea">${f.map(pjHTML).join("")}</div>`).join("")}</div>`;
+  let rival = "";
+  if (riv && (riv.roster || []).some(j => j.starter)){
+    const nomR = (riv.team && riv.team.displayName) || "el rival";
+    const titR = riv.roster.filter(j => j.starter).sort((a,b) => linea(posDe(a)) - linea(posDe(b)) || lado(posDe(a)) - lado(posDe(b)));
+    rival = `<details class="rival"><summary>Formación de ${esc(nomR)}${riv.formation ? " (" + esc(riv.formation) + ")" : ""}</summary>
+      <div class="form-tit">Titulares</div><ul class="banco">${titR.map(j => filaJug(j, false)).join("")}</ul>
+      <div class="form-tit">Suplentes</div>${bancoHTML(riv, false, pre)}</details>`;
+  }
+  return `<div class="formacion">
+    <div class="form-tit">Titulares de Boca${boca.formation ? ` <span class="pill">${esc(boca.formation)}</span>` : ""}</div>
+    ${cancha}
+    <div class="form-tit">${pre ? "Suplentes" : "Suplentes · los que entraron"}</div>
+    ${bancoHTML(boca, true, pre)}
+    ${rival}
+    <p class="fte">Formación, cambios, goles y tarjetas: <a href="${esc(linkESPN(ev))}" target="_blank" rel="noopener">ESPN</a>. Tocá un jugador de Boca para ver su ficha.</p>
+  </div>`;
+}
+function resultadoTxt(ev){
+  const {boca, riv, nomRiv} = equipos(ev);
+  const st = (ev && ev.status && ev.status.type) || {};
+  if (st.state !== "in" && st.state !== "post") return `Boca vs ${nomRiv}`;
+  const pen = boca.shootoutScore != null && riv.shootoutScore != null ? ` (penales ${boca.shootoutScore}-${riv.shootoutScore})` : "";
+  return `Boca ${boca.score ?? "0"} – ${riv.score ?? "0"} ${nomRiv}${pen}`;
+}
+
+// Hoja con la formación de un partido (se abre con "Ver formación")
+async function abrirFormacion(fecha, titulo){
+  const v = document.createElement("div"); v.className = "velo";
+  v.innerHTML = `<div class="hoja" role="dialog" aria-modal="true" aria-label="Formación de Boca"><div class="asa"></div>
+    <div class="sub">${esc(titulo)}</div><h3 class="form-res">Formación</h3>
+    <div class="form-cuerpo"><p class="vacio">Buscando la formación en ESPN…</p></div>
+    <button class="btn cerrar" type="button">Cerrar</button></div>`;
+  const cerrar = () => { v.remove(); if (!document.querySelector(".velo")) document.documentElement.style.overflow = ""; document.removeEventListener("keydown", tecla); window.removeEventListener("hashchange", cerrar); };
+  const tecla = e => { if (e.key === "Escape" && document.querySelector(".velo:last-of-type") === v) cerrar(); };
+  v.addEventListener("click", e => { if (e.target === v || e.target.classList.contains("cerrar")) cerrar(); });
+  document.addEventListener("keydown", tecla);
+  window.addEventListener("hashchange", cerrar);
+  document.documentElement.style.overflow = "hidden";
+  document.body.appendChild(v);
+  v.querySelector(".cerrar").focus();
+  const r = await eventoBoca(fecha);
+  let html;
+  if (!r) html = `<p class="vacio">No pude traer la formación. Puede ser la conexión o que ESPN no tenga este partido.</p><a class="agendar" href="${ESPN_BOCA}" target="_blank" rel="noopener">Ver Boca en ESPN</a>`;
+  else {
+    v.querySelector(".form-res").textContent = resultadoTxt(r.ev);
+    const sum = await resumen(r.liga, r.ev.id);
+    html = (sum && formacionHTML(sum, r.ev)) || `<p class="vacio">ESPN todavía no publicó la formación. Suele salir una hora antes del partido.</p><a class="agendar" href="${esc(linkESPN(r.ev))}" target="_blank" rel="noopener">Ver el partido en ESPN</a>`;
+  }
+  if (v.isConnected) v.querySelector(".form-cuerpo").innerHTML = html;
+}
+// Botón "Ver formación" en cada partido jugado o de hoy (en Hoy y en Calendario)
+function fechaDeTarjeta(el){
+  const t = [...el.querySelectorAll(".fecha,.kick,.pill")].map(x => x.textContent).join(" ");
+  const m = t.match(/(\d{1,2})\/(\d{1,2})/); if (!m) return null;
+  const hoy = hoyAR(), mm = m[2].padStart(2,"0"), dd = m[1].padStart(2,"0");
+  let y = +hoy.slice(0,4); if (+mm > +hoy.slice(4,6) + 1) y--;
+  return `${y}${mm}${dd}`;
+}
+function ponerBotonesFormacion(){
+  const hoy = hoyAR();
+  document.querySelectorAll(".card.ev, section.hero, .card").forEach(c => {
+    if (c.id === "partido" || c.querySelector(".form-btn") || !(c.matches(".ev, .hero") || c.querySelector(".marcador"))) return;
+    const f = fechaDeTarjeta(c); if (!f || f > hoy) return;
+    const sec = c.closest("section"), h2 = sec && !sec.classList.contains("hero") && sec.querySelector("h2");
+    const tit = ((c.querySelector("h3") || c.querySelector(".kick") || h2 || {}).textContent || "Partido de Boca").trim();
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "agendar form-btn"; b.dataset.fecha = f; b.dataset.tit = tit; b.textContent = "Ver formación";
+    if (c.matches(".ev, .hero")) c.appendChild(b);
+    else { const w = document.createElement("div"); w.className = "centro"; w.appendChild(b); c.appendChild(w); }
+  });
+}
+document.addEventListener("click", e => { const b = e.target.closest(".form-btn"); if (b) abrirFormacion(b.dataset.fecha, b.dataset.tit); });
+ponerBotonesFormacion();
+
+// Tarjeta "Hoy juega Boca": cuenta regresiva, formación (sale ~1 hora antes) y marcador en vivo
+let finVivo = false, timerVivo = null;
 function partidoDeHoy(){
   const ahora = Date.now();
   return PARTIDOS.find(p => ahora >= p.t - 12*36e5 && ahora < +p.t + 12*36e5) || null;
 }
-async function buscarEnESPN(p){
-  const f = fechaESPN(p.t);
-  const ligas = ligaVivo ? [ligaVivo] : LIGAS;
-  const res = await Promise.all(ligas.map(l => fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l}/scoreboard?dates=${f}`, {cache:"no-store"})
-    .then(r => r.ok ? r.json() : null).then(j => ({l, j})).catch(() => ({l, j:null}))));
-  for (const {l, j} of res){
-    const ev = ((j && j.events) || []).find(e => /boca juniors/i.test(e.name || "") && Math.abs(new Date(e.date) - p.t) < 6*36e5);
-    if (ev){ ligaVivo = l; return ev; }
-  }
-  return null;
-}
-function pintarPartido(p, ev){
+function pintarPartido(p, ev, sum){
   const box = document.getElementById("partido"); if (!box) return;
   const lugar = p.lugar ? " · " + esc(p.lugar) : "";
   let kick, cuerpo = "", pie = "", clase = "";
   const comp = ev && ev.competitions && ev.competitions[0];
   const st = (ev && ev.status && ev.status.type) || {};
   if (comp && (st.state === "in" || st.state === "post")){
-    const cs = comp.competitors || [];
-    const boca = cs.find(c => /boca juniors/i.test((c.team && c.team.displayName) || "")) || cs[0];
-    const riv = cs.find(c => c !== boca) || {};
-    const nomRiv = ((riv.team && (riv.team.displayName || riv.team.shortDisplayName)) || "Rival").trim();
+    const {boca, riv, nomRiv} = equipos(ev);
     const pen = boca.shootoutScore != null && riv.shootoutScore != null ? `<div class="pen">Penales: Boca ${esc(boca.shootoutScore)} – ${esc(riv.shootoutScore)} ${esc(nomRiv)}</div>` : "";
     if (st.state === "in"){
       clase = "envivo";
@@ -761,23 +955,28 @@ function pintarPartido(p, ev){
     else if (pasada){ kick = `<span class="dot ok"></span>Ya se jugó`; pie = `<p class="fte">El resultado llega con la actualización de mañana a la mañana.</p>`; }
     else { clase = "envivo"; kick = `<span class="dot vivo"></span>Se está jugando`; pie = `<p class="fte">No pude traer el marcador. Abrilo en ESPN.</p>`; }
   } else {
-    let ms = p.t - Date.now(); const hh = Math.floor(ms/36e5); const mm = Math.floor((ms - hh*36e5)/6e4);
+    const ms = p.t - Date.now(), hh = Math.floor(ms/36e5), mm = Math.floor((ms - hh*36e5)/6e4);
     kick = `<span class="dot oro"></span>Hoy juega Boca`;
     cuerpo = `<div class="falta">Empieza en ${hh ? hh + " h " : ""}${mm} min</div>`;
   }
-  const link = (ev && ev.links && ev.links[0] && ev.links[0].href) || ESPN_BOCA;
+  const form = sum ? formacionHTML(sum, ev) : null;
+  const rivAbierto = !!box.querySelector("details.rival[open]");
   box.className = "card partido " + clase;
-  box.innerHTML = `<div class="kick2">${kick}</div><h3>${esc(p.tit)}</h3>${cuerpo}<div class="sub">${fmtH(p.t)} en tu celu${lugar}</div>${pie}<a class="agendar" href="${esc(link)}" target="_blank" rel="noopener">Seguilo en ESPN</a>`;
+  box.innerHTML = `<div class="kick2">${kick}</div><h3>${esc(p.tit)}</h3>${cuerpo}<div class="sub">${fmtH(p.t)} en tu celu${lugar}</div>${pie}<a class="agendar" href="${esc(linkESPN(ev))}" target="_blank" rel="noopener">Seguilo en ESPN</a>${form || ""}`;
+  if (rivAbierto && box.querySelector("details.rival")) box.querySelector("details.rival").open = true;
   box.hidden = false;
 }
 async function enVivo(){
   const box = document.getElementById("partido"); if (!box) return;
   const p = partidoDeHoy();
   if (!p){ box.hidden = true; return; }
-  let ev = null;
-  if (Date.now() >= p.t - 15*6e4 && !finVivo){ try { ev = await buscarEnESPN(p); } catch(e){} }
   if (finVivo && box.dataset.ok) return; // ya mostró el resultado final: no vuelve a pedir
-  pintarPartido(p, ev);
+  let ev = null, sum = null;
+  if (Date.now() >= p.t - 75*6e4){
+    const r = await eventoBoca(fechaESPN(p.t), p.t);
+    if (r){ ev = r.ev; sum = await resumen(r.liga, ev.id); }
+  }
+  pintarPartido(p, ev, sum);
   if (finVivo) box.dataset.ok = "1";
 }
 enVivo(); timerVivo = setInterval(enVivo, 60000);
