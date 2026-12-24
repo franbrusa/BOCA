@@ -997,7 +997,7 @@ const horaAR = p => p.utc ? new Date(p.utc).toLocaleTimeString("es-AR",{timeZone
 // Escudos: las direcciones llegan junto con los titulares y el dibujo es de ESPN. Si un club no está, quedan sus iniciales.
 const norm = t => sinTilde(t).replace(/\(.*?\)/g, m => m).replace(/[^a-z0-9() ]/g,"").trim();
 const IDS = {river:16, "rosario central":17};
-const OTROS = {river:"river plate", racing:"racing club", estudiantes:"estudiantes de la plata", talleres:"talleres (cordoba)", velez:"velez sarsfield", newells:"newells old boys", argentinos:"argentinos juniors", "gimnasia (lp)":"gimnasia la plata", "gimnasia (mendoza)":"gimnasia (mendoza)", sarmiento:"sarmiento (junin)", "central cordoba":"central cordoba (santiago del estero)", union:"union (santa fe)", belgrano:"belgrano (cordoba)", instituto:"instituto (cordoba)"};
+const OTROS = {river:"river plate", racing:"racing club", estudiantes:"estudiantes de la plata", talleres:"talleres (cordoba)", velez:"velez sarsfield", newells:"newells old boys", "godoy cruz":"godoy cruz antonio tomba", argentinos:"argentinos juniors", "gimnasia (lp)":"gimnasia la plata", "gimnasia (mendoza)":"gimnasia (mendoza)", sarmiento:"sarmiento (junin)", "central cordoba":"central cordoba (santiago del estero)", union:"union (santa fe)", belgrano:"belgrano (cordoba)", instituto:"instituto (cordoba)"};
 let ESC = {};
 function urlEsc(r){ const k = norm(r); return ESC[k] || (OTROS[k] && ESC[OTROS[k]]) || (IDS[k] ? `https://a.espncdn.com/i/teamlogos/soccer/500/${IDS[k]}.png` : ""); }
 const iniciales = r => { const w = r.replace(/\(.*\)/,"").trim().split(/\s+/).filter(x => !/^(de|y|del)$/i.test(x)); return (w.length > 1 ? w.slice(0,3).map(x => x[0]).join("") : w[0].slice(0,3)).toUpperCase(); };
