@@ -1,25 +1,18 @@
 # BOCA
 Boca juniors aguante siempre
 
-## Tablero Boca
+## La app
 
-App de celu (una sola página) con todo lo de Boca: el próximo partido arriba de todo, el historial de partidos jugados, el plantel, un juego para aprenderse las caras y los títulos.
+Una sola página con todo Boca. Cinco pestañas: **Inicio** (próximo partido y lo que está pasando), **Fixture** (los que vienen y los ya jugados), **Noticias** (mercado de pases, plata y obras, política, puteríos, equipo), **Plantel** (con el juego ¿Quién es?) y **Club** (títulos, cuentas, el año).
 
 - **En vivo:** https://franbrusa.github.io/BOCA/ (se puede instalar en el celu como app).
-- **Copia de respaldo:** un artifact privado en claude.ai con el mismo contenido.
-
-### Qué hay en el repo
 
 | Archivo | Para qué sirve |
 |---|---|
-| `index.html` | La página entera: textos, estilos y código. |
-| `sw.js` | Modo sin internet: si no hay señal, muestra la última versión guardada. |
-| `manifest.webmanifest` y los `.png` | Ícono y datos para instalarla como app. |
+| `index.html` | La página entera. Los datos que cambian están juntos en el bloque DATOS; las instrucciones, en el comentario de arriba. |
+| `boca.ics` | El calendario al que se suscribe el celu. Se rehace con `node herramientas/calendario.js` cada vez que cambia el fixture. |
+| `herramientas/noticias.py` y `.github/workflows/noticias.yml` | Cada hora juntan los titulares de los diarios y los dejan en la rama `datos`, de donde los lee la app. |
+| `sw.js` | Modo sin internet: muestra la última versión guardada. |
 
-### Cómo se mantiene
-
-- Todas las mañanas una tarea programada busca las novedades, con fuente para cada dato, actualiza `index.html` y lo sube a `main`. Eso publica la página.
-- Inicio muestra siempre primero el **próximo partido** (bloque `#prox`). Cuando se juega, ese partido pasa a la pestaña **Historial** (un bloque `details.jugado` con `data-jugado="AAAAMMDD"` y `data-res="g"`, `"e"` o `"p"`, el más nuevo arriba) y en `#prox` se pone el siguiente. Las instrucciones completas están en un comentario al principio de `index.html`.
-- El próximo partido lleva su hora en `data-utc` (hora UTC). Con eso la página arma sola la cuenta regresiva, el botón para agendar, la tarjeta "Hoy juega Boca" y el marcador en vivo, que se pide a ESPN cada minuto mientras se juega.
-- Cada partido del Historial (o el de hoy) tiene el botón "Ver formación": trae de ESPN los titulares en la cancha, los suplentes, los cambios con el minuto, los goles y las tarjetas, y también la formación del rival. El día del partido la formación aparece sola en la tarjeta "Hoy juega Boca" apenas ESPN la publica (suele ser una hora antes).
-- Los colores siguen el modo claro u oscuro del celu. Letras: Barlow Condensed (títulos y números) y Figtree (texto).
+- Todas las mañanas una tarea programada busca las novedades, con fuente para cada dato, y actualiza la página.
+- El marcador en vivo, las formaciones y los escudos se piden a ESPN desde el celu.

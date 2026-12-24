@@ -1,7 +1,7 @@
 // Primero internet; si no hay (por ejemplo en el barco), muestra la última versión guardada.
-const C = "boca-v1";
+const C = "boca-v2";
 self.addEventListener("install", e => self.skipWaiting());
-self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
+self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
   const r = e.request;
   if (r.method !== "GET") return;
