@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-# De lo más específico a lo más general: un titular queda en el primer tema donde aparece.
+# Varias búsquedas, para que no falte ningún tema.
 TEMAS = [
     ("polemica", '"Boca Juniors" (polémica OR escándalo OR interna OR conflicto OR cruce OR denuncia OR pelea)'),
     ("politica", '"Boca Juniors" (elecciones OR reelección OR oposición OR dirigencia OR asamblea)'),
@@ -12,14 +12,14 @@ TEMAS = [
     ("mercado", '"Boca Juniors" (refuerzo OR "mercado de pases" OR oferta OR préstamo OR transferencia OR negocia)'),
     ("equipo", '"Boca Juniors"'),
 ]
-# El buscador a veces trae de más: el titular tiene que hablar del tema.
-CLAVE = {
-    "polemica": r"polemic|escandal|intern[ao]|conflict|cruce|cruzo|denunci|pelea|furi|bronca|escrach|insult|sancion|barra|durisim|explot|indign|apunt|critic|enoj|tension|picante|respond",
-    "politica": r"eleccion|reeleccion|oposici|dirigen|asamblea|candidat|president|politic|ameal|macri|bermudez|lista",
-    "club": r"bombonera|balance|presupuest|sponsor|soci[oa]s?\b|obra|inversi|estadio|ampliaci|entrada|abono|camiseta|millones|superavit|predio|ezeiza",
-    "mercado": r"refuerz|mercado|pase\b|oferta|ofrec|prestamo|transfer|negoci|fich|contrat|llega|vend|venta|interes|clausula|acuerdo|sondeo|libre|deja|salida|incorpor|reemplaz|quiere|busca|carpeta",
-}
-AJENO = re.compile(r"boca raton|boca unidos|boca del rio|quiniela|horoscopo|femenin.{0,20}receta", re.I)
+# El tema sale de las palabras del titular; gana el primero que coincide. Lo que no entra en ninguno es "equipo".
+CLAVE = [
+    ("polemica", r"polemic|escandal|\bla interna\b|\binternas\b|conflict|\bcruzo|\bcruces? (entre|con river|picante)|denunci|\bpele(a|o|aron)\b(?! (un|el|la|su) (puesto|lugar|titularidad)|.{0,25} por )|furi[ao]|bronca|insult|sancion|barrabrava|\bla barra\b|durisim|explot|indign|enoj|picante|despoj|fraude|chican|repudi|trompada|detenid|imputad|allan"),
+    ("politica", r"\beleccion|reeleccion|oposici|oposit|dirigen|asamblea|candidat[oa]s? a |comision directiva|\bmacri\b|ameal|di carlo"),
+    ("club", r"balance|presupuest|sponsor|\bsoci[oa]s\b|\bobras?\b|inversi|ampliaci|reforma|entradas|abonos?\b|superavit|(cuant|millon|cifra|suma|dinero).{0,60}(gano|gana[rd]|ingres|cobr)|ingresos|predio|ezeiza|recaud|facturac|palcos|plateas|estadio nuevo|indumentaria|adidas"),
+    ("mercado", r"refuerz|mercado|\bpase\b|oferta|oferto|ofreci|ofert|prestamo|transfer|negoci|ficha|contrato|vende|venta|interes|clausula|acuerdo|sondeo|salida|dejar|irse|\bse va\b|incorpor|reemplaz|quiere a|busca|carpeta|radar|tasad|taso|cerca de|prescind|quiso|lo quiere|respuesta de boca|insiste por|llevarse|prestado|alternativa para|se van |plan b\b|quieren al|refuerzo|reforzar"),
+]
+AJENO = re.compile(r"boca raton|football scores|boca unidos|boca del rio|quiniela|horoscopo|femenin.{0,20}receta", re.I)
 BOCA = re.compile(r"\bboca\b|xeneize|riquelme|bombonera|arruabarrena|paredes|merentiel|cavani", re.I)
 
 
@@ -27,7 +27,7 @@ def plano(t):
     return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
 
 
-def leer(xml, tema, ahora):
+def leer(xml, ahora):
     for it in ET.fromstring(xml).iter("item"):
         t = (it.findtext("title") or "").strip()
         medio = (it.findtext("source") or "").strip()
@@ -40,9 +40,9 @@ def leer(xml, tema, ahora):
             continue
         if not t or not medio or not u.startswith("https://") or not ahora - timedelta(days=4) <= f <= ahora + timedelta(minutes=10):
             continue
-        if AJENO.search(t) or not BOCA.search(t) or (tema in CLAVE and not re.search(CLAVE[tema], plano(t))):
+        if len(t) < 32 or AJENO.search(t) or not BOCA.search(t):
             continue
-        yield {"cat": tema, "t": t, "m": medio, "u": u, "f": f.strftime("%Y-%m-%dT%H:%M:%SZ")}
+        yield {"cat": next((c for c, r in CLAVE if re.search(r, plano(t))), "equipo"), "t": t, "m": medio, "u": u, "f": f.strftime("%Y-%m-%dT%H:%M:%SZ")}
 
 
 def bajar(q):
@@ -55,12 +55,27 @@ def bajar(q):
             time.sleep(5)
 
 
+def escudos():
+    """Nombre de cada club y la dirección de su escudo en ESPN."""
+    out = {}
+    for liga in ("arg.1", "arg.2", "arg.copa"):
+        try:
+            j = json.load(urllib.request.urlopen(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams", timeout=30))
+            for e in j["sports"][0]["leagues"][0]["teams"]:
+                e = e["team"]
+                if e.get("logos"):
+                    out.setdefault(e["displayName"], e["logos"][0]["href"])
+        except (OSError, KeyError, IndexError, ValueError) as err:
+            print("escudos", liga, err, file=sys.stderr)
+    return out
+
+
 def juntar(bajados, ahora):
     vistos, por_medio, out = set(), {}, []
-    for tema, xml in bajados:
-        for n in sorted(leer(xml, tema, ahora), key=lambda n: n["f"], reverse=True):
+    for _, xml in bajados:
+        for n in sorted(leer(xml, ahora), key=lambda n: n["f"], reverse=True):
             clave = " ".join(re.findall(r"[a-z0-9]+", plano(n["t"]))[:9])
-            k = (n["m"], tema)
+            k = (n["m"], n["cat"])
             if clave in vistos or por_medio.get(k, 0) >= 5:  # que un solo diario no tape al resto
                 continue
             vistos.add(clave)
@@ -75,5 +90,5 @@ if __name__ == "__main__":
     notas = juntar([(t, x) for t, x in ((t, bajar(q)) for t, q in TEMAS) if x], ahora)
     if len(notas) < 5:
         sys.exit("Muy pocos titulares: dejo los de antes.")
-    json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "n": notas}, open(sys.argv[1], "w", encoding="utf8"), ensure_ascii=False, indent=0)
+    json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "n": notas, "e": escudos()}, open(sys.argv[1], "w", encoding="utf8"), ensure_ascii=False, indent=0)
     print(len(notas), "titulares")
