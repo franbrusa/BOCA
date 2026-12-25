@@ -1,4 +1,4 @@
-"""Junta titulares de Boca (Google Noticias) y arma noticias.json. Lo corre GitHub cada hora."""
+"""Junta titulares de Boca (Google Noticias) y arma noticias.json. Lo corre GitHub varias veces por día."""
 import json, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -30,10 +30,12 @@ def plano(t):
 def leer(xml, ahora):
     for it in ET.fromstring(xml).iter("item"):
         t = (it.findtext("title") or "").strip()
-        medio = (it.findtext("source") or "").strip()
+        medio = (it.findtext("source") or it.findtext("{*}Source") or "").strip()
         if medio and t.endswith(" - " + medio):
             t = t[: -len(medio) - 3].strip()
         u = (it.findtext("link") or "").strip()
+        if "bing.com/news/apiclick" in u:  # Bing envuelve la dirección real
+            u = urllib.parse.parse_qs(urllib.parse.urlparse(u).query).get("url", [""])[0]
         try:
             f = parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(timezone.utc)
         except (TypeError, ValueError):
@@ -45,14 +47,24 @@ def leer(xml, ahora):
         yield {"cat": next((c for c, r in CLAVE if re.search(r, plano(t))), "equipo"), "t": t, "m": medio, "u": u, "f": f.strftime("%Y-%m-%dT%H:%M:%SZ")}
 
 
+def pedir(u):
+    return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read()
+
+
 def bajar(q):
-    u = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:4d", "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"})
-    for i in range(3):
+    """Google Noticias y, si no contesta (a veces rechaza a GitHub por horas), Bing Noticias."""
+    google = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:4d", "hl": "es-419", "gl": "AR", "ceid": "AR:es-419"})
+    bing = "https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": q, "format": "rss", "setlang": "es-AR", "cc": "AR", "qft": 'sortbydate="1"'})
+    for nombre, u in (("google", google), ("google", google), ("bing", bing), ("bing", bing)):
         try:
-            return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read()
-        except OSError as e:
-            print("reintento", i, e, file=sys.stderr)
-            time.sleep(5)
+            x = pedir(u)
+            n = len(ET.fromstring(x).findall(".//item"))
+            print(nombre, n, file=sys.stderr)
+            if n:
+                return x
+        except (OSError, ET.ParseError) as e:
+            print(nombre, e, file=sys.stderr)
+        time.sleep(3)
 
 
 def escudos():
@@ -88,6 +100,14 @@ def juntar(bajados, ahora):
 if __name__ == "__main__":
     ahora = datetime.now(timezone.utc)
     notas = juntar([(t, x) for t, x in ((t, bajar(q)) for t, q in TEMAS) if x], ahora)
+    if len(notas) < 40:  # vino poco: se completa con lo que ya había
+        try:
+            antes = json.loads(pedir("https://raw.githubusercontent.com/franbrusa/BOCA/datos/noticias.json"))["n"]
+            hay, limite = {n["t"] for n in notas}, (ahora - timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if notas:
+                notas = sorted(notas + [n for n in antes if n["t"] not in hay and n["f"] > limite], key=lambda n: n["f"], reverse=True)[:120]
+        except (OSError, ValueError, KeyError) as e:
+            print("anteriores", e, file=sys.stderr)
     if len(notas) < 5:
         sys.exit("Muy pocos titulares: dejo los de antes.")
     json.dump({"t": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "n": notas, "e": escudos()}, open(sys.argv[1], "w", encoding="utf8"), ensure_ascii=False, indent=0)

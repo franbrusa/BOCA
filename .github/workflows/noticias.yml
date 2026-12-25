@@ -1,8 +1,9 @@
-# Cada hora junta los titulares de Boca y los deja en la rama "datos" (la app los lee de ahí).
+# Varias veces por día junta los titulares de Boca y los deja en la rama "datos" (la app los lee de ahí).
 name: Noticias
 on:
   schedule:
-    - cron: "17 * * * *"
+    # GitHub atrasa o saltea muchas de estas vueltas: se piden de más para que salgan unas cuantas por día.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
