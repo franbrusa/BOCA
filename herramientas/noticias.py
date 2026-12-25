@@ -70,7 +70,7 @@ def bajar(q):
 def escudos():
     """Nombre de cada club y la dirección de su escudo en ESPN."""
     out = {}
-    for liga in ("arg.1", "arg.2", "arg.copa"):
+    for liga in ("arg.1", "arg.2", "arg.copa", "conmebol.libertadores"):
         try:
             j = json.load(urllib.request.urlopen(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams", timeout=30))
             for e in j["sports"][0]["leagues"][0]["teams"]:
