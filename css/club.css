@@ -1,0 +1,252 @@
+/* Club: índice, títulos, ídolos, historia y camisetas */
+
+/* ---------- Índice: un mural, cada parte con su propio dibujo ---------- */
+.clu-mural{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.clu-m{position:relative;display:flex;flex-direction:column;overflow:hidden;color:var(--tinta);text-decoration:none;grid-column:1/-1;padding:22px var(--lado-d) 22px var(--lado)}
+.clu-m > strong{font-size:2rem;line-height:1;font-weight:850;font-stretch:75%;color:var(--titulo)}
+.clu-m p{font-size:.9375rem;line-height:1.4;color:var(--tinta-2)}
+.clu-m.tit{flex-direction:row;align-items:center;gap:14px;padding-top:26px}
+.clu-m.tit > div{flex:1}
+.clu-m.tit strong{display:block;font-size:2.5rem;line-height:.9;font-weight:850;font-stretch:75%;color:#fff}
+.clu-m.tit p{margin-top:14px;max-width:22ch}
+.clu-gigante{display:block;margin-left:-4px;font-size:8.5rem;line-height:.78;font-weight:900;font-stretch:70%;letter-spacing:-.02em;color:var(--oro)}
+.clu-m.tit .clu-escudo{width:49%;flex:none}
+.clu-escudo .marco{fill:var(--noche);stroke:var(--oro);stroke-width:7}
+.clu-m.ido{padding:0}
+.clu-m.ido .clu-filete{border:0;padding-block:34px}
+.clu-m.ido .clu-letra{font-size:4.25rem}
+.clu-m.his{gap:16px;padding-block:26px;background:var(--fondo)}
+.clu-hilo{position:relative;height:50px;margin-right:5px;border-bottom:4px solid var(--marca)}
+.clu-hilo i{position:absolute;bottom:0;width:4px;margin-left:-1px;background:var(--marca)}
+.clu-m.his p{display:flex;justify-content:space-between;align-items:baseline;margin-top:-6px}
+.clu-m.his p b{font-size:1.375rem;font-weight:800;font-stretch:75%;color:var(--titulo)}
+.clu-m.cam{gap:14px}
+.clu-m.cam > div{display:flex;justify-content:space-between}
+.clu-m.cam svg{width:27%;flex:none;margin-inline:-3.6%}
+.clu-m.cam svg:first-child{margin-left:0}.clu-m.cam svg:last-child{margin-right:0}
+.clu-m.riv,.clu-m.bom{grid-column:auto;gap:12px;min-height:214px}
+.clu-m.riv > strong,.clu-m.bom > strong{font-size:1.625rem}
+.clu-m.riv{padding-right:12px;background:var(--oro);--titulo:var(--noche);--tinta:var(--noche);--tinta-2:#26345c}
+.clu-m.riv small{margin-top:auto;font-size:.8125rem;line-height:1.3;color:var(--tinta-2)}
+.clu-m .clu-duelo{display:grid;grid-template-columns:auto 1fr;gap:4px 9px;align-items:baseline;color:var(--noche);font-weight:600}
+.clu-duelo b{font-size:3.25rem;line-height:.88;font-weight:900;font-stretch:72%}
+.clu-m.bom{padding-left:16px}
+.clu-cancha{width:100%;margin-top:auto;fill:none;stroke:#fff;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.clu-cancha .c{stroke:var(--oro);stroke-width:2}
+.clu-cancha .p{stroke:var(--celeste)}
+.clu-mas{display:grid;padding:14px 0 18px}
+.clu-mas a{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:76px;border-bottom:1px solid var(--linea);color:var(--tinta);text-decoration:none}
+.clu-mas a:last-child{border-bottom:0}
+.clu-mas .icono:first-child{width:30px;height:30px;color:var(--titulo)}
+.clu-mas .icono.chico{color:var(--tinta-2)}
+.clu-mas strong{display:block;font-size:1.375rem;line-height:1.1;font-weight:800;font-stretch:75%;color:var(--titulo)}
+.clu-mas small{display:block;margin-top:3px;font-size:.9375rem;color:var(--tinta-2)}
+
+/* ---------- Filete porteño ---------- */
+.clu-filete{position:relative;display:grid;place-items:center;min-height:216px;padding:44px 34px;background:var(--noche);color:#fff;text-align:center;overflow:hidden;--linea-f:#ffc423}
+.clu-filete .esq{position:absolute;width:112px;height:115px}
+.clu-filete .ai{left:7px;top:7px}.clu-filete .ad{right:7px;top:7px;transform:scaleX(-1)}.clu-filete .bi{left:7px;bottom:7px;transform:scaleY(-1)}.clu-filete .bd{right:7px;bottom:7px;transform:scale(-1)}
+.clu-filete .cen{position:absolute;left:50%;width:112px;height:32px;margin-left:-56px}
+.clu-filete .cen.a{top:7px}.clu-filete .cen.b{bottom:7px;transform:scaleY(-1)}
+.clu-filete-in{position:relative;display:grid;gap:8px;justify-items:center;max-width:100%}
+.clu-filete p{max-width:27ch;font-size:1rem;line-height:1.35;color:#fff;text-wrap:balance;text-shadow:0 0 6px var(--noche),0 0 6px var(--noche),0 0 3px var(--noche)}
+.clu-filete span{font-size:1rem;font-weight:600;color:var(--celeste)}
+.clu-letra{display:block;font-size:3.5rem;line-height:.95;font-weight:900;font-stretch:78%;color:var(--oro);text-shadow:1px 1px 0 #c47a00,2px 2px 0 #c47a00,3px 3px 0 #7a4a00;filter:drop-shadow(0 0 4px var(--noche))}
+.clu-letra.larga{font-size:2.625rem}
+
+/* ---------- Títulos ---------- */
+.clu-tit{padding:16px 0 26px}
+.clu-decir{font-size:1.0625rem;font-weight:600;min-height:1.5em;text-wrap:balance}
+.clu-estrellas{display:block;width:100%;max-width:470px;height:auto;margin:8px auto 4px;overflow:visible;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.clu-estrellas .marco{fill:var(--noche);stroke:var(--oro);stroke-width:5}
+.clu-estrellas .marco,.clu-estrellas .letras{transition:opacity .25s}
+.clu-estrellas:not([data-modo="escudo"]) .marco,.clu-estrellas .letras{opacity:0}
+.clu-estrellas[data-modo="decada"] [data-k="decada"],.clu-estrellas[data-modo="tipo"] [data-k="tipo"]{opacity:1}
+.clu-estrellas text{font:600 13px "Archivo",sans-serif;font-stretch:75%;fill:var(--sobre-azul-2);text-anchor:middle}
+.clu-estrellas .n{font-size:18px;font-weight:800;fill:#fff}
+.clu-estrellas .g{font-size:21px;font-weight:800;fill:#fff;text-anchor:start}
+.clu-estrellas .on path{transform:scale(1.42);stroke:var(--azul);stroke-width:2.4;paint-order:stroke;filter:drop-shadow(0 0 0 #fff)}
+.clu-tit .leyenda{justify-content:center;margin-top:10px}
+.clu-placa{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:start;margin-top:22px;padding-top:20px;border-top:4px solid var(--oro)}
+.clu-gira button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}
+.clu-gira .copa-img{display:block;width:100%;height:auto}
+.clu-pt{display:grid;gap:10px;min-height:236px;align-content:start}
+.clu-pt h2{font-size:1.75rem}
+.clu-pt h2 + .sub{margin-top:-6px}
+.clu-dl{display:grid;gap:7px}
+.clu-dl > div{display:grid;grid-template-columns:82px minmax(0,1fr);gap:10px;line-height:1.35}
+.clu-dl dt{color:var(--tinta-2)}
+.clu-dl dd{margin:0;font-weight:650}
+.clu-pasos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.clu-pasos.azules{margin-top:18px}
+.clu-link{padding:12px 0;margin:-12px 0;border:0;background:none;color:var(--enlace);font-weight:600;font-size:.9375rem;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.clu-vitrina{display:grid;grid-auto-flow:column;grid-auto-columns:150px;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--lado)*-1) calc(var(--lado-d)*-1);padding-inline:var(--lado) var(--lado-d);scroll-snap-type:x proximity;scroll-padding-inline:20px}
+.clu-vitrina::-webkit-scrollbar{display:none}
+.clu-vitrina li{scroll-snap-align:start}
+.clu-vitrina button{display:flex;flex-direction:column;width:100%;height:100%;padding:0 6px 6px 0;border:0;background:none;color:var(--tinta);text-align:left;cursor:pointer}
+.clu-vitrina .copa-img{display:block;width:118px;height:auto;margin:0 auto 0 -8px}
+.clu-vitrina .cifra{margin-top:-2px;padding-top:12px;border-top:6px solid var(--azul);font-size:3rem}
+[data-tema="oscuro"] .clu-vitrina .cifra{border-top-color:var(--oro)}
+.clu-vitrina strong{display:block;margin-top:6px;font-size:1.0625rem;line-height:1.15}
+.clu-vitrina span{display:block;margin-top:5px;font-size:.875rem;line-height:1.35;color:var(--tinta-2)}
+.clu-texto{display:grid;gap:10px;max-width:70ch}
+.clu-copa{width:min(236px,58vw);margin:0 auto}
+.clu-centro{text-align:center;margin:-8px auto 0}
+.clu-td{display:grid;gap:14px}
+.clu-lista{display:grid}
+.clu-ft{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:60px;padding:8px 0;border:0;border-bottom:1px solid var(--linea);background:none;color:var(--tinta);text-align:left;cursor:pointer}
+.clu-ft b{font-size:1.5rem;font-weight:800;font-stretch:75%;color:var(--titulo);font-variant-numeric:tabular-nums}
+.clu-ft span{font-weight:650;line-height:1.25}
+.clu-ft small{display:block;margin-top:2px;font-size:.875rem;font-weight:400;color:var(--tinta-2)}
+
+/* ---------- Ídolos ---------- */
+.clu-hoy{display:block;width:100%;margin-top:6px;padding:0;border:0;background:none;color:#fff;cursor:pointer}
+.clu-hoy-num{display:flex;gap:14px;margin-top:20px;text-align:left}
+.clu-hoy-num > span{flex:1;font-size:.9375rem;line-height:1.3;color:var(--sobre-azul-2)}
+.clu-hoy-num .cifra{margin-bottom:7px;color:var(--oro);font-size:3.5rem}
+.clu-hoy-num small{font-size:.8125rem}
+.hoja-cuerpo > .clu-filete{margin-inline:-20px}
+/* El vestuario: una camiseta por ídolo, en dos filas que se deslizan; en PC, cinco por fila */
+.clu-idolos{display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-auto-columns:150px;gap:24px 14px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--lado)*-1) calc(var(--lado-d)*-1);padding:4px var(--lado-d) 4px var(--lado);scroll-snap-type:x proximity;scroll-padding-inline:20px}
+.clu-idolos::-webkit-scrollbar{display:none}
+.clu-idolos button{display:flex;flex-direction:column;padding:0;border:0;background:none;color:var(--tinta);text-align:left;cursor:pointer;scroll-snap-align:start}
+.clu-idolos .camiseta-viva{aspect-ratio:1138/660;border-bottom:4px solid var(--oro)}
+.clu-idolos strong{margin-top:10px;font-size:1.1875rem;line-height:1.1;font-weight:800;font-stretch:75%;color:var(--titulo)}
+.clu-idolos span{margin-top:3px;font-size:.875rem;line-height:1.35;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.clu-epocas{display:grid;gap:7px;margin-bottom:14px}
+.clu-epocas li{display:grid;grid-template-columns:104px 1fr auto;align-items:center;font-size:.9375rem;line-height:1.3}
+.clu-epocas b{font-weight:600;font-stretch:88%}
+.clu-epocas i{position:relative;grid-column:2/-1;height:14px;border-bottom:1px solid var(--linea)}
+.clu-epocas span{font-size:.8125rem;color:var(--tinta-2)}
+.clu-epocas u{position:absolute;bottom:-1px;height:12px;background:var(--marca)}
+.clu-epocas u.dt,.leyenda i.clu-dt{background:var(--marca-2)}
+.clu-nube{touch-action:manipulation}
+.clu-nube .p{cursor:pointer}
+.clu-num{grid-template-columns:repeat(3,minmax(0,1fr))}
+.clu-logros{display:grid;gap:10px;margin:14px 0 10px}
+.clu-logros li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:11px;align-items:start;line-height:1.35}
+.clu-logros path{fill:var(--marca)}
+.clu-logros svg{margin-top:1px}
+.clu-resto{margin-top:6px;border-bottom:0}
+.clu-resto > summary{font-weight:600}
+h3 > small.sub{font-stretch:100%;font-weight:400}
+
+/* ---------- Historia ---------- */
+.clu-dia{margin-top:8px}
+.clu-dia > div{display:grid;gap:9px;max-width:62ch}
+.clu-dia > div p{color:var(--sobre-azul-2)}
+.clu-dia .t4{color:#fff}
+.clu-dia .clu-dia-a{margin:0 0 20px -.03em;font-size:min(54vw,15rem);line-height:.76;font-weight:900;font-stretch:62%;letter-spacing:-.035em;color:var(--oro);white-space:nowrap}
+.clu-tiempo{border-left:6px solid var(--oro)}
+.clu-tiempo summary{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr) 20px;grid-template-rows:auto auto;gap:4px 14px;align-content:center;align-items:center;min-height:112px;padding:12px 0 12px 16px;border-bottom:1px solid var(--linea);cursor:pointer}
+.clu-tiempo details:last-child:not([open]) summary{border-bottom:0}
+.clu-tiempo summary::after{content:"";grid-area:1/3/3/4;width:9px;height:9px;border:solid var(--tinta-2);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.clu-tiempo [open] > summary::after{transform:rotate(225deg)}
+.clu-tiempo summary::before{content:"";position:absolute;left:-6px;top:50%;width:16px;height:6px;margin-top:-3px;background:var(--oro)}
+.clu-tiempo summary > b{grid-area:1/2;align-self:end}
+.clu-tiempo .clu-et{grid-area:2/2;align-self:start}
+.clu-dib{grid-area:1/1/3/2;display:flex;align-items:flex-end;justify-content:center;height:88px}
+.clu-dib > *{display:block;width:auto;height:100%;max-width:none}
+.clu-dib img[src*="bombonera"]{width:84px;height:64px;align-self:center;object-fit:cover;border-radius:var(--r)}
+.clu-dib .camiseta-svg{width:92px;height:auto;align-self:center}
+.clu-dib.n3 > *{height:62px;margin-inline:-11px}
+.clu-tiempo summary b{font-size:2.5rem;line-height:1;font-weight:900;font-stretch:72%;color:var(--titulo);font-variant-numeric:tabular-nums}
+.clu-tiempo summary strong{display:block;font-size:1.1875rem;line-height:1.15;font-weight:750;font-stretch:85%}
+.clu-tiempo summary small{display:block;margin-top:5px;font-size:.875rem;line-height:1.3;color:var(--tinta-2)}
+.clu-tiempo ol{display:grid;gap:26px;padding:20px 0 34px 16px;background:linear-gradient(90deg,var(--papel),var(--papel)) no-repeat;padding-right:16px}
+.clu-tiempo li{display:grid;gap:5px;align-content:start;max-width:66ch}
+.clu-anio.rep{display:none}
+.clu-anio{font-size:1.875rem;line-height:1;font-weight:850;font-stretch:75%;color:var(--enlace)}
+.clu-tiempo li .aviso{background:none;padding-block:2px;margin-top:4px}
+.clu-goleadas{display:grid}
+.clu-goleadas li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linea)}
+.clu-goleadas li:last-child{border-bottom:0}
+.clu-goleadas .tanteo{font-size:2.75rem;font-weight:900}
+.clu-goleadas strong{font-size:1.125rem}
+.clu-goleadas span{display:block;font-size:.9375rem;line-height:1.35;color:var(--tinta-2)}
+.clu-invicto p{display:flex;align-items:center;gap:14px;line-height:1.35}
+.clu-invicto .cifra{flex:none;font-size:4rem}
+.clu-invicto i{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin-top:10px}
+.clu-invicto u{height:15px;border-radius:1px;background:var(--marca)}
+
+/* ---------- Camisetas ---------- */
+.clu-ropero{padding:6px 0 30px;overflow:hidden}
+.clu-ropero .cont{display:grid}
+.clu-riel{--p:min(76vw,400px);position:relative;display:flex;gap:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(var(--lado)*-1) calc(var(--lado-d)*-1);padding:8px calc(50% - var(--p)/2) 14px;outline-offset:-4px}
+.clu-riel::-webkit-scrollbar{display:none}
+.clu-percha{flex:none;width:var(--p);scroll-snap-align:center;cursor:pointer}
+.clu-percha svg{display:block;width:100%;height:auto;opacity:.5;transform:scale(.8)}
+.clu-percha.on svg{opacity:1;transform:none}
+.clu-regla{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;position:relative;margin-inline:calc(var(--lado)*-1) calc(var(--lado-d)*-1);padding-inline:12px;border-bottom:1px solid var(--linea)}
+.clu-regla::-webkit-scrollbar{display:none}
+.clu-regla button{flex:none;min-width:62px;min-height:52px;padding:4px 6px;border:0;border-bottom:5px solid transparent;background:none;color:var(--sobre-azul-2);font-size:1.25rem;font-weight:600;font-stretch:75%;font-variant-numeric:tabular-nums;cursor:pointer}
+.clu-regla [aria-pressed="true"]{color:#fff;font-size:1.75rem;font-weight:900;border-bottom-color:var(--oro)}
+.clu-regla svg{display:block;width:54px;margin:0 auto 2px}
+.clu-ficha{display:grid;gap:12px;align-content:start;min-height:220px;padding:20px 0}
+.clu-aca{display:none}
+.clu-antes{display:grid;gap:6px;padding-left:14px;border-left:6px solid var(--oro)}
+.clu-ropero .clu-pasos{display:none}
+.clu-porque{font-size:1.0625rem;max-width:52ch}
+
+@media (hover:hover){.clu-m:hover > strong,.clu-m.tit:hover strong,.clu-mas a:hover strong,.clu-idolos button:hover strong,.clu-ft:hover span,.clu-vitrina button:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}}
+@media (prefers-reduced-motion:no-preference){
+  .clu-estrellas.lista .est{transition:transform .55s cubic-bezier(.3,.8,.3,1)}
+  .clu-estrellas .est path{transition:transform .18s}
+  .clu-percha svg{transition:transform .25s,opacity .25s}
+}
+
+@media (min-width:860px){
+  .clu-mural{grid-template-columns:repeat(12,minmax(0,1fr));max-width:1120px;margin:28px auto 0;padding-inline:20px;gap:14px}
+  .clu-m{padding:28px 30px;border-radius:var(--r)}
+  .clu-m.tit{grid-column:1/8;grid-row:1/3;padding:36px}
+  .clu-m.tit .clu-escudo{width:52%}
+  .clu-gigante{font-size:13rem}.clu-m.tit strong{font-size:4rem}.clu-m.tit p{font-size:1.0625rem}
+  .clu-m.ido{grid-column:8/-1}
+  .clu-m.ido .clu-filete{height:100%;min-height:270px}
+  .clu-m.his{grid-column:8/-1;padding-block:22px;border:2px solid var(--titulo)}
+  .clu-m.cam{grid-column:1/7}.clu-m.riv{grid-column:7/10}.clu-m.bom{grid-column:10/-1;padding-left:24px}
+  .clu-m.riv{padding-right:20px}
+  .clu-mas{grid-template-columns:repeat(2,1fr);gap:0 72px;padding:22px 0}
+  .clu-mas a,.clu-mas a:last-child{border-bottom:1px solid var(--linea)}
+  .clu-tit .cont{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 72px}
+  .clu-cielo{grid-row:1/3}
+  .clu-tit{padding:28px 0 48px}
+  .clu-placa{display:block;margin-top:0;padding-top:0;border:0;min-height:560px}
+  .clu-gira{width:240px;margin:0 auto 12px}
+  .clu-pt{border-top:4px solid var(--oro);padding-top:18px}
+  .clu-pt h2{font-size:2.25rem}
+  .clu-vitrina{grid-auto-flow:row;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px;margin:0;padding:0;overflow:visible}
+  .clu-vitrina strong{font-size:1rem;font-stretch:80%}
+  .clu-idolos{grid-auto-flow:row;grid-template:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:36px 28px;margin:0;padding:0;overflow:visible}
+  .clu-idolos strong{font-size:1.375rem}
+  .clu-epocas{grid-template-columns:1fr 1fr;gap:7px 72px}
+  .clu-hoy{display:grid;grid-template-columns:620px minmax(0,1fr);gap:64px;align-items:center}
+  .clu-hoy .clu-filete{min-height:270px}
+  .clu-hoy-num{flex-direction:column;gap:24px;margin:0}
+  .clu-hoy-num > span{flex:none;display:flex;flex-wrap:wrap;align-items:baseline;font-size:1.0625rem}
+  .clu-hoy-num .cifra{display:inline-block;min-width:1.85em;margin:0;font-size:5rem}
+  .clu-dia{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:56px;align-items:end;margin-top:0}
+  .clu-dia .clu-dia-a{order:1;margin:-128px 0 0;padding-bottom:.02em;font-size:19rem}
+  .clu-dia > div p{font-size:1.0625rem}
+  .clu-tiempo summary{grid-template-columns:140px minmax(0,1fr) 240px 20px;grid-template-rows:auto;gap:24px;padding-block:10px}
+  .clu-tiempo summary > b{grid-area:1/1;align-self:center}
+  .clu-tiempo .clu-et{grid-area:1/2;align-self:center}
+  .clu-tiempo summary::after{grid-area:1/4}
+  .clu-dib{grid-area:1/3;height:104px}
+  .clu-dib img[src*="bombonera"]{width:176px;height:100px}
+  .clu-dib .camiseta-svg{width:112px}
+  .clu-dib.n3 > *{height:100%;margin-inline:-8px}
+  .clu-anio.rep{display:block}
+  .clu-tiempo summary b{font-size:3.75rem}
+  .clu-tiempo summary strong{font-size:1.5rem;font-stretch:75%}
+  .clu-tiempo ol{grid-template-columns:1fr 1fr;gap:34px 56px;padding:28px 32px 44px 28px}
+  .clu-ropero .cont{grid-template:"riel ficha" 1fr "riel pasos" auto "regla regla" auto "nota nota" auto/minmax(0,540px) minmax(360px,1fr);gap:0 64px}
+  .clu-riel{--p:100%;grid-area:riel;margin:0;padding:0}
+  .clu-regla{grid-area:regla;margin:28px 0 14px;padding:0}
+  .clu-regla button{flex:1;font-size:1.375rem;padding-bottom:8px}
+  .clu-regla svg{width:84px}
+  .clu-ficha{grid-area:ficha;align-content:center;min-height:0;padding:0}
+  .clu-aca{display:block;margin-left:-.03em;font-size:min(11rem,15vw);line-height:.8;font-weight:900;font-stretch:68%;letter-spacing:-.03em;color:var(--oro)}
+  .clu-ropero .clu-pasos{grid-area:pasos;display:grid;margin:20px 0 6px}
+  .clu-ropero .cont > .fuente{grid-area:nota}
+}

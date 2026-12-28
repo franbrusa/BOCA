@@ -1,0 +1,1556 @@
+{
+ "actualizado": "2026-12-27",
+ "conteo": {
+  "diferencia_442": "442 anuncia 77 pero su lista suma 72. Los 5 que faltan en cantidad equivalen a la Tabla Anual 2026 y las 4 copas rioplatenses (comparación propia, 442 no lo explica).",
+  "afuera": [
+   "Gira por Europa de 1925: RSSSF la menciona como honor, no entra en la cuenta."
+  ],
+  "sobre_anio": "'anio' es la edición de la copa o el año del campeonato (en ligas y copas de dos años, el año en que terminaba la temporada). 'anio_definicion' es cuándo se definió. 'anio_el_grafico' aparece sólo donde El Gráfico usa otro año.",
+  "control_independiente": "Wikipedia lista 17 copas nacionales y 22 internacionales, sin las dos copas de 2026: con ellas da 18 y 23, igual que este archivo. Las 36 ligas salen de restar esas copas a los 77 de La Nación y coinciden con las 36 filas de El Gráfico; no se pudo leer otra lista completa de ligas.",
+  "textos": "Cómo se cuentan, los totales y los títulos por técnico los calcula herramientas/armar-datos.js con esta lista. Título nuevo: sumarlo al final de titulos y nada más."
+ },
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+  "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+  "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/",
+  "https://buenosairesherald.com/sports/football/copa-argentina-triumph-cements-bocas-winning-record-how-many-titles-does-it-have",
+  "https://442.perfil.com/noticias/futbol/boca-llego-a-las-77-estrellas-todos-los-titulos-que-gano-en-su-historia.phtml",
+  "https://www.rsssf.org/tablesb/bocajuniors.html",
+  "https://en.wikipedia.org/wiki/Copa_de_Competencia_Jockey_Club",
+  "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+  "https://rsssf.org/tablesa/argibargurencuphist.html",
+  "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+  "https://en.wikipedia.org/wiki/1926_Copa_Est%C3%ADmulo_Final",
+  "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches",
+  "https://rsssf.org/sacups/escobargerona.html",
+  "https://en.wikipedia.org/wiki/Copa_Argentina",
+  "https://en.wikipedia.org/wiki/2018_Supercopa_Argentina",
+  "https://www.lacapitalmdp.com/boca-tambien-se-consagro-campeon-de-la-copa-argentina/"
+ ],
+ "pendientes": [
+  "Marcador sin leer: Campeonato de Primera División 1923 (Huracán); Copa Competencia George VI 1946 (San Lorenzo); Campeonato Nacional 1970 (Rosario Central); Campeonato Nacional 1976 (River); Copa Diego Maradona 2020 (Banfield); Copa de la Liga 2022 (Tigre); Supercopa Argentina 2022 (Patronato).",
+  "Técnicos de 1919 a 1926: ninguna fuente leída los trae.",
+  "Técnico de 1964: Pedernera o Deambrossi.",
+  "Fechas de consagración: salvo las contrastadas en las notas, salen sólo de El Gráfico.",
+  "En las ligas sin final, rival y resultado van en null porque no corresponde."
+ ],
+ "titulos": [
+  {
+   "n": 1,
+   "anio": 1919,
+   "fecha_consagracion": "1920-01-04",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1920,
+   "contrastado": false
+  },
+  {
+   "n": 2,
+   "anio": 1919,
+   "fecha_consagracion": "1920-01-18",
+   "torneo": "Copa Competencia Jockey Club",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Rosario Central",
+   "resultado": "1-0 en el alargue",
+   "nota": "442 no la lista y en su lugar pone un 'Campeón de Honor 1925'. RSSSF y El Gráfico sí traen esta de 1919.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_de_Competencia_Jockey_Club",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1920,
+   "contrastado": true
+  },
+  {
+   "n": 3,
+   "anio": 1919,
+   "fecha_consagracion": "1920-02-08",
+   "torneo": "Copa Carlos Ibarguren",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Rosario Central",
+   "resultado": "1-0",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://rsssf.org/tablesa/argibargurencuphist.html",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups"
+   ],
+   "anio_definicion": 1920,
+   "contrastado": true
+  },
+  {
+   "n": 4,
+   "anio": 1919,
+   "fecha_consagracion": "1920-05-25",
+   "torneo": "Tie Cup Competition",
+   "tipo": "internacional",
+   "rioplatense": true,
+   "dt": null,
+   "rival_final": "Nacional (Uruguay)",
+   "resultado": "2-0",
+   "nota": "Copa rioplatense (AFA-AUF); se cuenta como internacional.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1920,
+   "contrastado": true
+  },
+  {
+   "n": 5,
+   "anio": 1920,
+   "fecha_consagracion": "1920-12-19",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1920,
+   "contrastado": false
+  },
+  {
+   "n": 6,
+   "anio": 1920,
+   "fecha_consagracion": "1923-09-20",
+   "torneo": "Copa de Honor Cousenier",
+   "tipo": "internacional",
+   "rioplatense": true,
+   "dt": null,
+   "rival_final": "Universal (Uruguay)",
+   "resultado": "2-0",
+   "nota": "Copa rioplatense (AFA-AUF); la edición 1920 se definió en 1923.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1923,
+   "contrastado": true
+  },
+  {
+   "n": 7,
+   "anio": 1923,
+   "fecha_consagracion": "1924-04-27",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Huracán",
+   "resultado": null,
+   "nota": "Se definió en un desempate; falta el marcador.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1924,
+   "contrastado": false
+  },
+  {
+   "n": 8,
+   "anio": 1923,
+   "fecha_consagracion": "1924-06-08",
+   "torneo": "Copa Carlos Ibarguren",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Rosario Central",
+   "resultado": "1-0 en el alargue",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://rsssf.org/tablesa/argibargurencuphist.html",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups"
+   ],
+   "anio_definicion": 1924,
+   "contrastado": true
+  },
+  {
+   "n": 9,
+   "anio": 1924,
+   "fecha_consagracion": "1924-12-14",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1924,
+   "contrastado": false
+  },
+  {
+   "n": 10,
+   "anio": 1925,
+   "fecha_consagracion": "1926-04-25",
+   "torneo": "Copa Competencia Jockey Club",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Argentinos Juniors",
+   "resultado": "1-1, y 1-0 en el desempate",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_de_Competencia_Jockey_Club",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1926,
+   "contrastado": true
+  },
+  {
+   "n": 11,
+   "anio": 1924,
+   "fecha_consagracion": "1926-05-13",
+   "torneo": "Copa Carlos Ibarguren",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Belgrano (Rosario)",
+   "resultado": "3-2 en el alargue",
+   "nota": "El partido se suspendió a los 91 minutos y quedó firme ese resultado, según RSSSF.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://rsssf.org/tablesa/argibargurencuphist.html",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups"
+   ],
+   "anio_definicion": 1926,
+   "contrastado": true
+  },
+  {
+   "n": 12,
+   "anio": 1926,
+   "fecha_consagracion": "1926-12-26",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1926,
+   "contrastado": false
+  },
+  {
+   "n": 13,
+   "anio": 1926,
+   "fecha_consagracion": "1927-01-30",
+   "torneo": "Copa Estímulo",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": null,
+   "rival_final": "Sportivo Balcarce",
+   "resultado": "3-1",
+   "nota": "Fecha con diferencias: El Gráfico dice 30/1/1927; Wikipedia pone 30/1 en la ficha y 27/1 en el texto.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/1926_Copa_Est%C3%ADmulo_Final",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1927,
+   "contrastado": true
+  },
+  {
+   "n": 14,
+   "anio": 1930,
+   "fecha_consagracion": "1931-03-22",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Mario Fortunato",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1931,
+   "contrastado": true
+  },
+  {
+   "n": 15,
+   "anio": 1931,
+   "fecha_consagracion": "1932-01-02",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Mario Fortunato",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1932,
+   "contrastado": true
+  },
+  {
+   "n": 16,
+   "anio": 1934,
+   "fecha_consagracion": "1934-12-16",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Mario Fortunato",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1934,
+   "contrastado": false
+  },
+  {
+   "n": 17,
+   "anio": 1935,
+   "fecha_consagracion": "1935-12-18",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Mario Fortunato",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1935,
+   "contrastado": false
+  },
+  {
+   "n": 18,
+   "anio": 1940,
+   "fecha_consagracion": "1940-12-08",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Enrique Sobral",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1940,
+   "contrastado": true
+  },
+  {
+   "n": 19,
+   "anio": 1940,
+   "fecha_consagracion": "1941-01-04",
+   "torneo": "Copa Carlos Ibarguren",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Enrique Sobral",
+   "rival_final": "Rosario Central",
+   "resultado": "5-1",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://rsssf.org/tablesa/argibargurencuphist.html",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1941,
+   "contrastado": true
+  },
+  {
+   "n": 20,
+   "anio": 1943,
+   "fecha_consagracion": "1943-12-05",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Alfredo Garasini",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1943,
+   "contrastado": false
+  },
+  {
+   "n": 21,
+   "anio": 1944,
+   "fecha_consagracion": "1944-11-26",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Alfredo Garasini",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1944,
+   "contrastado": false
+  },
+  {
+   "n": 22,
+   "anio": 1945,
+   "fecha_consagracion": null,
+   "torneo": "Copa Confraternidad Escobar-Gerona",
+   "tipo": "internacional",
+   "rioplatense": true,
+   "dt": "Alfredo Garasini",
+   "rival_final": "Nacional (Uruguay)",
+   "resultado": "1-2 de local y 3-2 de visitante",
+   "nota": "Copa rioplatense (AFA-AUF). El Gráfico la fecha el 5/12/1945, pero ese día Boca perdió 1-2 el primer partido; la revancha (3-2) fue el 22/12/1945, según RSSSF.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://rsssf.org/sacups/escobargerona.html",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "dudoso": true,
+   "motivo_dudoso": "RSSSF la da como compartida y sin definir: cada equipo ganó un partido, el global fue 4-4 y las asociaciones nunca resolvieron el desempate. El Gráfico y la cuenta de 77 se la dan a Boca; Wikipedia también la lista entre sus títulos. Si se la quita, el total sería 76.",
+   "anio_definicion": 1945,
+   "contrastado": true
+  },
+  {
+   "n": 23,
+   "anio": 1946,
+   "fecha_consagracion": "1946-12-14",
+   "torneo": "Copa Competencia George VI",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Mario Fortunato",
+   "rival_final": "San Lorenzo",
+   "resultado": null,
+   "nota": "442 la llama 'Copa Competencia Británica'.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1946,
+   "contrastado": true
+  },
+  {
+   "n": 24,
+   "anio": 1946,
+   "fecha_consagracion": "1946-12-28",
+   "torneo": "Copa Confraternidad Escobar-Gerona",
+   "tipo": "internacional",
+   "rioplatense": true,
+   "dt": "Mario Fortunato",
+   "rival_final": "Peñarol",
+   "resultado": "6-3 de local y 3-2 de visitante",
+   "nota": "Copa rioplatense (AFA-AUF). Boca ganó los dos partidos. RSSSF aclara que las asociaciones nunca proclamaron campeón de manera oficial.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+    "https://rsssf.org/sacups/escobargerona.html",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1946,
+   "contrastado": true
+  },
+  {
+   "n": 25,
+   "anio": 1944,
+   "fecha_consagracion": "1947-03-23",
+   "torneo": "Copa Carlos Ibarguren",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Eduardo González Pinto",
+   "rival_final": "Federación Tucumana",
+   "resultado": "6-0",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://rsssf.org/tablesa/argibargurencuphist.html",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1947,
+   "contrastado": true
+  },
+  {
+   "n": 26,
+   "anio": 1954,
+   "fecha_consagracion": "1954-11-11",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Ernesto Lazzatti",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1954,
+   "contrastado": true
+  },
+  {
+   "n": 27,
+   "anio": 1962,
+   "fecha_consagracion": "1962-12-16",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "José D'Amico",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1962,
+   "contrastado": true
+  },
+  {
+   "n": 28,
+   "anio": 1964,
+   "fecha_consagracion": "1964-11-29",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Adolfo Pedernera",
+   "rival_final": null,
+   "resultado": null,
+   "nota": "El título no está en duda; el técnico sí (Pedernera o Deambrossi, según la fuente).",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "dt_dudoso": true,
+   "motivo_dt": "El Gráfico pone a Adolfo Pedernera; Wikipedia, a Aristóbulo Deambrossi. No se pudo leer una tercera fuente.",
+   "anio_definicion": 1964,
+   "contrastado": true
+  },
+  {
+   "n": 29,
+   "anio": 1965,
+   "fecha_consagracion": "1965-12-19",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Néstor Raúl Rossi",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1965,
+   "contrastado": true
+  },
+  {
+   "n": 30,
+   "anio": 1969,
+   "fecha_consagracion": "1969-07-27",
+   "torneo": "Copa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Alfredo Di Stéfano",
+   "rival_final": "Atlanta",
+   "resultado": "3-1 y 0-1",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_Argentina",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1969,
+   "contrastado": true
+  },
+  {
+   "n": 31,
+   "anio": 1969,
+   "fecha_consagracion": "1969-12-14",
+   "torneo": "Campeonato Nacional",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Alfredo Di Stéfano",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1969,
+   "contrastado": false
+  },
+  {
+   "n": 32,
+   "anio": 1970,
+   "fecha_consagracion": "1970-12-23",
+   "torneo": "Campeonato Nacional",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "José María Silvero",
+   "rival_final": "Rosario Central",
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1970,
+   "contrastado": true
+  },
+  {
+   "n": 33,
+   "anio": 1976,
+   "fecha_consagracion": "1976-08-04",
+   "torneo": "Campeonato Metropolitano",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Juan Carlos Lorenzo",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1976,
+   "contrastado": false
+  },
+  {
+   "n": 34,
+   "anio": 1976,
+   "fecha_consagracion": "1976-12-22",
+   "torneo": "Campeonato Nacional",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Juan Carlos Lorenzo",
+   "rival_final": "River",
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 1976,
+   "contrastado": false
+  },
+  {
+   "n": 35,
+   "anio": 1977,
+   "fecha_consagracion": "1977-09-14",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Juan Carlos Lorenzo",
+   "rival_final": "Cruzeiro",
+   "resultado": "1-0 de local y 0-1 de visitante, y 5-4 por penales en cancha neutral",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1977,
+   "contrastado": true
+  },
+  {
+   "n": 36,
+   "anio": 1977,
+   "fecha_consagracion": "1978-08-01",
+   "torneo": "Copa Intercontinental",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Juan Carlos Lorenzo",
+   "rival_final": "Borussia Mönchengladbach",
+   "resultado": "2-2 de local y 3-0 de visitante",
+   "nota": "Edición 1977, definida en agosto de 1978.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1978,
+   "contrastado": true
+  },
+  {
+   "n": 37,
+   "anio": 1978,
+   "fecha_consagracion": "1978-11-28",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Juan Carlos Lorenzo",
+   "rival_final": "Deportivo Cali",
+   "resultado": "4-0 de local y 0-0 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1978,
+   "contrastado": true
+  },
+  {
+   "n": 38,
+   "anio": 1981,
+   "fecha_consagracion": "1981-08-15",
+   "torneo": "Campeonato Metropolitano",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Silvio Marzolini",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1981,
+   "contrastado": false
+  },
+  {
+   "n": 39,
+   "anio": 1989,
+   "fecha_consagracion": "1989-11-29",
+   "torneo": "Supercopa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Aimar",
+   "rival_final": "Independiente",
+   "resultado": "0-0 de local y 0-0 de visitante, y 5-3 por penales",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1989,
+   "contrastado": true
+  },
+  {
+   "n": 40,
+   "anio": 1990,
+   "fecha_consagracion": "1990-03-17",
+   "torneo": "Recopa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Aimar",
+   "rival_final": "Atlético Nacional",
+   "resultado": "1-0",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1990,
+   "contrastado": true
+  },
+  {
+   "n": 41,
+   "anio": 1992,
+   "fecha_consagracion": "1992-05-31",
+   "torneo": "Copa Máster de Supercopa",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Óscar Tabárez",
+   "rival_final": "Cruzeiro",
+   "resultado": "2-1",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1992,
+   "contrastado": true
+  },
+  {
+   "n": 42,
+   "anio": 1992,
+   "fecha_consagracion": "1992-12-20",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Óscar Tabárez",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_head_coaches"
+   ],
+   "anio_definicion": 1992,
+   "contrastado": true
+  },
+  {
+   "n": 43,
+   "anio": 1993,
+   "fecha_consagracion": "1993-07-22",
+   "torneo": "Copa de Oro Nicolás Leoz",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Jorge Habegger",
+   "rival_final": "Atlético Mineiro",
+   "resultado": "1-0 de local y 0-0 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 1993,
+   "contrastado": true
+  },
+  {
+   "n": 44,
+   "anio": 1998,
+   "fecha_consagracion": "1998-11-29",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1998,
+   "contrastado": false
+  },
+  {
+   "n": 45,
+   "anio": 1999,
+   "fecha_consagracion": "1999-06-06",
+   "torneo": "Torneo Clausura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 1999,
+   "contrastado": false
+  },
+  {
+   "n": 46,
+   "anio": 2000,
+   "fecha_consagracion": "2000-06-21",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": "Palmeiras",
+   "resultado": "2-2 de local y 0-0 de visitante, y 4-2 por penales",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2000,
+   "contrastado": true
+  },
+  {
+   "n": 47,
+   "anio": 2000,
+   "fecha_consagracion": "2000-11-28",
+   "torneo": "Copa Intercontinental",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": "Real Madrid",
+   "resultado": "2-1",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2000,
+   "contrastado": true
+  },
+  {
+   "n": 48,
+   "anio": 2000,
+   "fecha_consagracion": "2000-12-10",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2000,
+   "contrastado": false
+  },
+  {
+   "n": 49,
+   "anio": 2001,
+   "fecha_consagracion": "2001-06-28",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": "Cruz Azul",
+   "resultado": "0-1 de local y 1-0 de visitante, y 3-1 por penales",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2001,
+   "contrastado": true
+  },
+  {
+   "n": 50,
+   "anio": 2003,
+   "fecha_consagracion": "2003-07-02",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": "Santos",
+   "resultado": "2-0 de local y 3-1 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2003,
+   "contrastado": true
+  },
+  {
+   "n": 51,
+   "anio": 2003,
+   "fecha_consagracion": "2003-11-27",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2003,
+   "contrastado": false
+  },
+  {
+   "n": 52,
+   "anio": 2003,
+   "fecha_consagracion": "2003-12-14",
+   "torneo": "Copa Intercontinental",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Bianchi",
+   "rival_final": "Milan",
+   "resultado": "1-1 tras el alargue, y 3-1 por penales",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2003,
+   "contrastado": true
+  },
+  {
+   "n": 53,
+   "anio": 2004,
+   "fecha_consagracion": "2004-12-17",
+   "torneo": "Copa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Jorge Benítez",
+   "rival_final": "Bolívar",
+   "resultado": "2-0 de local y 0-1 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2004,
+   "contrastado": true
+  },
+  {
+   "n": 54,
+   "anio": 2005,
+   "fecha_consagracion": "2005-08-31",
+   "torneo": "Recopa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Alfio Basile",
+   "rival_final": "Once Caldas",
+   "resultado": "3-1 de local y 1-2 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2005,
+   "contrastado": true
+  },
+  {
+   "n": 55,
+   "anio": 2005,
+   "fecha_consagracion": "2005-12-14",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Alfio Basile",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2005,
+   "contrastado": false
+  },
+  {
+   "n": 56,
+   "anio": 2005,
+   "fecha_consagracion": "2005-12-18",
+   "torneo": "Copa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Alfio Basile",
+   "rival_final": "Pumas UNAM",
+   "resultado": "1-1 de local y 1-1 de visitante, y 4-3 por penales",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2005,
+   "contrastado": true
+  },
+  {
+   "n": 57,
+   "anio": 2006,
+   "fecha_consagracion": "2006-05-07",
+   "torneo": "Torneo Clausura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Alfio Basile",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2006,
+   "contrastado": false
+  },
+  {
+   "n": 58,
+   "anio": 2006,
+   "fecha_consagracion": "2006-09-14",
+   "torneo": "Recopa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Alfio Basile",
+   "rival_final": "San Pablo",
+   "resultado": "2-1 de local y 2-2 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2006,
+   "contrastado": true
+  },
+  {
+   "n": 59,
+   "anio": 2007,
+   "fecha_consagracion": "2007-06-20",
+   "torneo": "Copa Libertadores",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Miguel Russo",
+   "rival_final": "Gremio",
+   "resultado": "3-0 de local y 2-0 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2007,
+   "contrastado": true
+  },
+  {
+   "n": 60,
+   "anio": 2008,
+   "fecha_consagracion": "2008-08-27",
+   "torneo": "Recopa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Carlos Ischia",
+   "rival_final": "Arsenal de Sarandí",
+   "resultado": "2-2 de local y 3-1 de visitante",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi",
+    "https://en.wikipedia.org/wiki/Boca_Juniors_in_international_football"
+   ],
+   "anio_definicion": 2008,
+   "contrastado": true
+  },
+  {
+   "n": 61,
+   "anio": 2008,
+   "fecha_consagracion": "2008-12-23",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Carlos Ischia",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2008,
+   "contrastado": false
+  },
+  {
+   "n": 62,
+   "anio": 2011,
+   "fecha_consagracion": "2011-12-11",
+   "torneo": "Torneo Apertura",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Julio Falcioni",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2011,
+   "contrastado": false
+  },
+  {
+   "n": 63,
+   "anio": 2012,
+   "fecha_consagracion": "2012-08-08",
+   "torneo": "Copa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Julio Falcioni",
+   "rival_final": "Racing",
+   "resultado": "2-1",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_Argentina",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 2012,
+   "contrastado": true
+  },
+  {
+   "n": 64,
+   "anio": 2015,
+   "fecha_consagracion": "2015-11-01",
+   "torneo": "Campeonato de Primera División",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Rodolfo Arruabarrena",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2015,
+   "contrastado": false
+  },
+  {
+   "n": 65,
+   "anio": 2015,
+   "fecha_consagracion": "2015-11-04",
+   "torneo": "Copa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Rodolfo Arruabarrena",
+   "rival_final": "Rosario Central",
+   "resultado": "2-0",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_Argentina",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 2015,
+   "contrastado": true
+  },
+  {
+   "n": 66,
+   "anio": 2017,
+   "fecha_consagracion": "2017-06-20",
+   "torneo": "Campeonato de Primera División 2016/17",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Guillermo Barros Schelotto",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2017,
+   "contrastado": false
+  },
+  {
+   "n": 67,
+   "anio": 2018,
+   "fecha_consagracion": "2018-05-09",
+   "torneo": "Superliga Argentina 2017/18",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Guillermo Barros Schelotto",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2018,
+   "contrastado": false
+  },
+  {
+   "n": 68,
+   "anio": 2018,
+   "fecha_consagracion": "2019-05-02",
+   "torneo": "Supercopa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Gustavo Alfaro",
+   "rival_final": "Rosario Central",
+   "resultado": "0-0, y 6-5 por penales",
+   "nota": "Edición 2018, jugada el 2/5/2019. El Gráfico y 442 la ponen en 2019.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/2018_Supercopa_Argentina",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_el_grafico": 2019,
+   "anio_definicion": 2019,
+   "contrastado": true
+  },
+  {
+   "n": 69,
+   "anio": 2020,
+   "fecha_consagracion": "2020-03-07",
+   "torneo": "Superliga Argentina 2019/20",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Gustavo Alfaro, Miguel Russo",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2020,
+   "contrastado": false
+  },
+  {
+   "n": 70,
+   "anio": 2020,
+   "fecha_consagracion": "2021-01-17",
+   "torneo": "Copa Diego Maradona",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Miguel Russo",
+   "rival_final": "Banfield",
+   "resultado": null,
+   "nota": "Edición 2020, definida el 17/1/2021. El Gráfico la pone en 2021. Falta leer una crónica para poner el marcador.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_el_grafico": 2021,
+   "anio_definicion": 2021,
+   "contrastado": true
+  },
+  {
+   "n": 71,
+   "anio": 2020,
+   "fecha_consagracion": "2021-12-08",
+   "torneo": "Copa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Miguel Russo, Sebastián Battaglia",
+   "rival_final": "Talleres (Córdoba)",
+   "resultado": "0-0, y 5-4 por penales",
+   "nota": "Edición 2019-20, definida el 8/12/2021. El Gráfico la pone en 2021.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/Copa_Argentina",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_el_grafico": 2021,
+   "anio_definicion": 2021,
+   "contrastado": true
+  },
+  {
+   "n": 72,
+   "anio": 2022,
+   "fecha_consagracion": "2022-05-22",
+   "torneo": "Copa de la Liga",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Sebastián Battaglia",
+   "rival_final": "Tigre",
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_definicion": 2022,
+   "contrastado": true
+  },
+  {
+   "n": 73,
+   "anio": 2022,
+   "fecha_consagracion": "2022-10-23",
+   "torneo": "Liga Profesional",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Sebastián Battaglia, Hugo Ibarra",
+   "rival_final": null,
+   "resultado": null,
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2022,
+   "contrastado": false
+  },
+  {
+   "n": 74,
+   "anio": 2022,
+   "fecha_consagracion": "2023-03-01",
+   "torneo": "Supercopa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Hugo Ibarra",
+   "rival_final": "Patronato",
+   "resultado": null,
+   "nota": "Edición 2022, jugada el 1/3/2023. El Gráfico la pone en 2023.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://en.wikipedia.org/wiki/List_of_Argentine_football_national_cups",
+    "https://www.elgrafico.com.ar/articulo/conmebol-sudamericana/46086/radiografia-de-una-pasion-copera-el-historial-definitivo-de-finales-de-boca-juniors-y-la-era-dorada-del-siglo-xxi"
+   ],
+   "anio_el_grafico": 2023,
+   "anio_definicion": 2023,
+   "contrastado": true
+  },
+  {
+   "n": 75,
+   "anio": 2026,
+   "fecha_consagracion": "2026-11-07",
+   "torneo": "Liga (Tabla Anual)",
+   "tipo": "liga",
+   "rioplatense": false,
+   "dt": "Claudio Úbeda, Rodolfo Arruabarrena",
+   "rival_final": null,
+   "resultado": null,
+   "nota": "Título por terminar primero en la Tabla Anual.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca"
+   ],
+   "anio_definicion": 2026,
+   "contrastado": false
+  },
+  {
+   "n": 76,
+   "anio": 2026,
+   "fecha_consagracion": "2026-11-21",
+   "torneo": "Copa Sudamericana",
+   "tipo": "internacional",
+   "rioplatense": false,
+   "dt": "Rodolfo Arruabarrena",
+   "rival_final": "Atlético Mineiro",
+   "resultado": "2-0",
+   "nota": null,
+   "fuente": "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+   "fuentes": [
+    "https://www.elgrafico.com.ar/articulo/1038/47311/uno-por-uno-todos-los-titulos-de-la-historia-de-boca",
+    "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/"
+   ],
+   "anio_definicion": 2026,
+   "contrastado": false
+  },
+  {
+   "n": 77,
+   "anio": 2026,
+   "fecha_consagracion": "2026-12-02",
+   "torneo": "Copa Argentina",
+   "tipo": "copa nacional",
+   "rioplatense": false,
+   "dt": "Rodolfo Arruabarrena",
+   "rival_final": "Platense",
+   "resultado": "3-0",
+   "nota": "Título 77 y 54° nacional según La Nación. Goles de Villa, Velasco y Bareiro en el Madre de Ciudades, Santiago del Estero. La tabla de El Gráfico todavía llega a 76.",
+   "fuente": "https://www.lacapitalmdp.com/boca-tambien-se-consagro-campeon-de-la-copa-argentina/",
+   "fuentes": [
+    "https://www.lacapitalmdp.com/boca-tambien-se-consagro-campeon-de-la-copa-argentina/",
+    "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/",
+    "https://buenosairesherald.com/sports/football/copa-argentina-triumph-cements-bocas-winning-record-how-many-titles-does-it-have",
+    "https://442.perfil.com/noticias/futbol/boca-llego-a-las-77-estrellas-todos-los-titulos-que-gano-en-su-historia.phtml"
+   ],
+   "anio_definicion": 2026,
+   "contrastado": true
+  }
+ ],
+ "verificado": "2026-12-27",
+ "campos": {
+  "contrastado": "true si, además de la prensa usada para armar la lista, una fuente aparte que se leyó confirma el título o algún dato suyo. No quiere decir que todos los datos de la fila estén confirmados.",
+  "dudoso": "el título mismo está discutido",
+  "dt_dudoso": "sólo el técnico está discutido"
+ }
+}

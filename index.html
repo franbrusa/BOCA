@@ -1,762 +1,104 @@
 <!doctype html>
-<html lang="es-AR">
+<html lang="es-AR" data-tema="claro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boca Juniors</title>
+<meta name="description" content="Todo Boca: el próximo partido, el fixture, las noticias, el plantel y la historia.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Boca">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#002a7a">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
-<style>html{background:#002a7a}body{margin:0;min-height:100vh}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Boca Juniors</title>
-<meta name="apple-mobile-web-app-title" content="Boca">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
-<style>
-/* La camiseta manda: azul pleno con una franja de oro. Blanco y aire en el resto.
-   Letras: Barlow Condensed (títulos y números) y Figtree (texto). Claro u oscuro según el equipo.
-   --azul pinta fondos; --tinta es el azul para letras, que en modo oscuro se aclara. */
-:root{
-  --bg:#ffffff; --card:#ffffff; --suave:#f3f4f8; --fg:#0c1122; --muted:#5a6275; --line:#e3e6ee;
-  --azul:#002a7a; --azul2:#0a45b8; --tinta:#002a7a; --oro:#ffc423; --oro-suave:#fff1c4; --oro-borde:#f0d582;
-  --vivo:#d6301f; --ok:#23884c; --espera:#7d869a;
-  --bien-bg:#def3e6; --bien-fg:#14602f; --mal-bg:#fde4e0; --nav-bg:rgba(255,255,255,.94); --img-bg:#e6eaf4; --sombra:none;
-  --display:"Barlow Condensed","Arial Narrow",sans-serif;
-  --body:"Figtree",-apple-system,"Segoe UI",sans-serif;
-  --lado:max(20px,env(safe-area-inset-left,0px)); --lado-d:max(20px,env(safe-area-inset-right,0px));
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#060d20; --card:#101a35; --suave:#101a35; --fg:#eef1f9; --muted:#a0abc6; --line:#223053;
-  --azul:#0b3a9c; --azul2:#8fb4ff; --tinta:#a9c5ff; --oro-suave:#3b2f08; --oro-borde:#6b5615;
-  --vivo:#ff7566; --ok:#3fb670; --espera:#6d7893;
-  --bien-bg:#12351f; --bien-fg:#84dfa6; --mal-bg:#431b17; --nav-bg:rgba(9,17,40,.94); --img-bg:#1c2950;
-  color-scheme:dark;
-}}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%;overflow-x:clip}
-a{color:var(--azul2)}
-a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-button{font:inherit;color:inherit}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
-h1,h2,h3,p,ul,ol{margin:0}
-h2{font:700 29px/1.05 var(--display);color:var(--fg);text-wrap:balance}
-h3{font-size:16px;line-height:1.3}
-ul,ol{padding:0;list-style:none}
-
-/* ---------- Barra de arriba ---------- */
-.top{background:#002a7a;color:#fff;padding:calc(6px + env(safe-area-inset-top,0px)) var(--lado-d) 6px var(--lado);position:sticky;top:0;z-index:6}
-.top-in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px}
-.marca{display:flex;align-items:center;gap:10px}
-.escudo{width:34px;height:34px;border-radius:8px;flex:none}
-.top h1{font:700 26px/1 var(--display);white-space:nowrap}
-.top-der{display:flex;align-items:center;gap:6px;text-align:right}
-.top .act{font-size:13px;line-height:1.25;color:#c6d3f2}
-.recargar{flex:none;width:44px;height:44px;margin-right:-10px;border:0;background:none;color:#fff;display:grid;place-items:center;cursor:pointer}
-.recargar svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* ---------- Estructura ---------- */
-main{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
-.vista{display:block}
-.cont{max-width:1080px;margin:0 auto;padding:28px var(--lado-d) 0 var(--lado);display:grid;gap:44px;grid-template-columns:minmax(0,1fr)}
-.cont section,section.cont{align-content:start}
-.sec{display:flex;flex-direction:column;gap:14px}
-.portada{background:#002a7a;color:#fff;padding:14px var(--lado-d) 24px var(--lado)}
-.portada-in{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
-.portada h2{color:#fff;font-size:44px;line-height:1}
-.portada p{color:#d5dff6;max-width:56ch}
-.portada a{color:#fff}
-.cab{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
-.cab a{font-size:15px;font-weight:600;white-space:nowrap;padding:10px 0;margin:-10px 0}
-.card{background:var(--suave);border-radius:18px;padding:18px}
-.sub{color:var(--muted);font-size:14px;line-height:1.55}
-.fte{font-size:13px;color:var(--muted);line-height:1.6}
-.fte a,.sub a{display:inline-block;padding:4px 0;margin:-4px 0}
-.pill{display:inline-flex;align-items:center;font-size:13px;font-weight:600;padding:3px 10px;border-radius:7px;background:var(--bg);color:var(--fg)}
-.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--espera);display:inline-block}
-.dot.vivo{background:var(--vivo)}.dot.ok{background:var(--ok)}.dot.oro{background:var(--oro)}
-.btn{background:var(--azul);color:#fff;border:0;border-radius:12px;min-height:50px;padding:12px 24px;width:100%;max-width:320px;font:700 16px var(--body);cursor:pointer}
-.agendar{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 18px;font:600 15px var(--body);color:var(--tinta);background:transparent;border:1.5px solid var(--tinta);border-radius:12px;text-decoration:none;cursor:pointer}
-.portada .agendar,.prox .agendar{border-color:rgba(255,255,255,.55);color:#fff}
-.vacio{color:var(--muted);text-align:center;padding:24px 0}
-footer{font-size:13px;color:var(--muted);padding:44px 20px 20px;text-align:center}
-.filtros{display:flex;gap:8px;overflow-x:auto;margin-inline:calc(var(--lado) * -1) calc(var(--lado-d) * -1);padding:3px var(--lado-d) 3px var(--lado);scrollbar-width:none}
-.filtros::-webkit-scrollbar{display:none}
-.chip{flex:none;border:0;background:var(--suave);color:var(--fg);border-radius:12px;min-height:44px;padding:10px 15px;font:600 15px var(--body);cursor:pointer;white-space:nowrap}
-.chip[aria-pressed="true"]{background:var(--azul);color:#fff}
-.seg{display:grid;grid-template-columns:1fr 1fr;background:rgba(255,255,255,.14);border-radius:14px;padding:4px;max-width:420px}
-.seg button{border:0;background:none;color:#fff;min-height:44px;border-radius:11px;font:700 16px var(--body);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--oro);color:#002a7a}
-.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:7px;padding:2px 8px;background:var(--suave);color:var(--fg);white-space:nowrap}
-.tag.si{background:var(--bien-bg);color:var(--bien-fg)}
-.tag.casi{background:var(--oro-suave);color:var(--tinta)}
-.tag.no{background:var(--mal-bg);color:var(--vivo)}
-@media (prefers-color-scheme:light){.tag.no{color:#a32114}}
-
-/* Escudos: el dibujo lo trae ESPN; mientras tanto, o si no lo tiene, van las iniciales */
-.esc{display:grid;place-items:center;position:relative;width:40px;height:40px;flex:none;border-radius:50%;background:var(--img-bg);color:var(--tinta);font:700 15px/1 var(--display)}
-.esc img{width:100%;height:100%;object-fit:contain}
-.esc.foto{background:none;border-radius:0}
-
-/* ---------- Inicio: la camiseta con el próximo partido ---------- */
-.prox{background:#002a7a;color:#fff;overflow:hidden;padding:18px 0 28px;text-align:center}
-.prox-kick{font-weight:600;font-size:16px}
-.prox-comp{font-size:15px;color:#c6d3f2;padding:0 20px}
-.franja{position:relative;margin:34px 0 26px;background:var(--oro);color:#002a7a;height:112px}
-.franja-in{max-width:560px;height:100%;margin:0 auto;padding:0 18px;display:grid;grid-template-columns:104px minmax(0,1fr) 104px;align-items:center}
-.franja .esc{width:104px;height:104px;font-size:34px;background:#fff;color:#002a7a;box-shadow:0 0 0 7px #002a7a}
-.franja .esc.foto{border-radius:50%;padding:15px}
-.franja .esc.boca{padding:0;overflow:hidden;background:#0030a5}
-.franja .esc.boca img{width:96px;height:96px;border-radius:18px}
-.fecha-g{font:700 72px/.8 var(--display);font-variant-numeric:tabular-nums;display:flex;flex-direction:column;align-items:center;gap:9px}
-.fecha-g small{font:700 21px/1 var(--display)}
-.equipos{font:700 34px/1.05 var(--display);padding:0 20px;text-wrap:balance}
-.prox .cuando{font-size:16px;color:#d5dff6;padding:6px 20px 0}
-.prox .falta{font-weight:700;color:var(--oro)}
-.prox .botones{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:18px 20px 0}
-.prox .fte{color:#b9c8ec;padding:14px 20px 0}
-.prox a{color:#fff}
-.horas{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding-top:12px}
-.hora{font-size:14px;font-weight:600;background:rgba(255,255,255,.16);padding:4px 10px;border-radius:8px}
-.hora.tuya{background:#fff;color:#002a7a}
-.cuenta{display:flex;justify-content:center;gap:26px;padding-top:16px}
-.cuenta div{display:flex;flex-direction:column;align-items:center}
-.cuenta b{font:700 44px/1 var(--display);font-variant-numeric:tabular-nums}
-.cuenta span{font-size:13px;color:#c6d3f2}
-
-/* ---------- Partidos en lista ---------- */
-.mes{font:700 22px/1 var(--display);padding:22px 0 8px;color:var(--fg);text-transform:capitalize}
-.mes:first-child{padding-top:0}
-.pt{display:grid;grid-template-columns:44px 40px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.pt:last-child{border-bottom:0}
-.dia{display:flex;flex-direction:column;align-items:center;font-family:var(--display);line-height:1;color:var(--fg)}
-.dia small{font:600 13px/1 var(--body);color:var(--muted);margin-bottom:4px}
-.dia b{font-size:29px;font-weight:700;font-variant-numeric:tabular-nums}
-.pt strong{display:block;font-size:17px;line-height:1.25}
-.pt .det{font-size:14px;color:var(--muted);line-height:1.35}
-.cond{text-align:right;font-size:14px;font-weight:600;color:var(--muted)}
-.cond.loc{color:var(--tinta)}
-.pt.super{background:var(--oro);color:#002a7a;border:0;border-radius:18px;margin:8px -12px;padding:18px 12px}
-.pt.super strong{font:700 27px/1.05 var(--display)}
-.pt.super :is(.dia,.dia small,.det,.cond){color:#002a7a}
-.ultimo{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}
-.cual{font-size:14px;color:var(--muted);line-height:1.3;display:block}
-.tanteo{font:700 24px/1.15 var(--display);display:block}
-.tanteo i{font-style:normal;color:var(--tinta);font-variant-numeric:tabular-nums}
-.ultimo .dia b,.jugado .dia b{font-size:25px}
-.prox .horas + .agendar{margin-top:14px}
-.ultimo .abajo{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-
-/* 2026: las tres copas */
-.copas{background:var(--oro);color:#002a7a;border-radius:22px;padding:22px 18px 20px;display:grid;gap:18px}
-.copas h2{color:#002a7a;font-size:34px}
-.copas ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.copas li{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:14px;line-height:1.25}
-.copas svg{height:88px;width:auto;margin-bottom:8px}
-.copas b{font-weight:700}
-.copas a{color:#002a7a;font-weight:600;font-size:15px}
-
-/* ---------- Noticias ---------- */
-.nota{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:18px 0;border-bottom:1px solid var(--line)}
-.nota:first-child{padding-top:0}.nota:last-child{border-bottom:0}
-.nota h3{font:700 23px/1.12 var(--display);text-wrap:pretty}
-.nota.uno h3{font-size:32px;line-height:1.04}
-.nota p{font-size:16px}
-.nota .fte{font-size:13px}
-.nota-k{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
-.titular{display:grid;gap:3px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg);font-weight:600;line-height:1.35}
-.titular:last-child{border-bottom:0}
-.titular small{font-weight:400;font-size:14px;color:var(--muted)}
-.titular:visited{color:var(--muted)}
-.pase{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.pase:last-child{border-bottom:0}
-.pase strong{font-size:17px;line-height:1.3}
-.pase .det{font-size:15px;color:var(--muted);line-height:1.45;grid-column:1/-1}
-.pase .tag{align-self:start}
-.pases h3{font:700 22px/1.1 var(--display);padding-bottom:4px}
-.pases{display:grid;gap:26px}
-
-/* ---------- Historial ---------- */
-.racha{display:flex;align-items:center;gap:16px}
-.racha-n{font:700 60px/.9 var(--display);color:var(--tinta)}
-.racha-t{display:flex;flex-direction:column;gap:7px}
-.racha-d{display:flex;gap:5px;flex-wrap:wrap}
-.res{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:700 14px var(--body);flex:none;color:#fff;background:var(--espera)}
-.res.g{background:#23884c}.res.p{background:#c93222}
-details.jugado{border-bottom:1px solid var(--line)}
-details.jugado:last-child{border:0}
-details.jugado summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0}
-details.jugado summary::-webkit-details-marker{display:none}
-.jugado .fin{display:flex;align-items:center;gap:8px}
-.jugado .flecha{width:16px;height:16px;stroke:var(--muted);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
-.jugado[open] .flecha{transform:rotate(180deg)}
-.copa-tag{display:inline-block;font-size:13px;font-weight:700;background:var(--oro);color:#002a7a;border-radius:7px;padding:2px 8px;margin-top:5px}
-.jugado .cuerpo{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:2px 0 20px;font-size:15px}
-.jugado dl{margin:0;display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px 12px;width:100%}
-.jugado dt{font-size:14px;color:var(--muted)}
-.jugado dd{margin:0}
-
-/* ---------- Plantel ---------- */
-.buscar{width:100%;min-height:48px;border:0;border-radius:12px;padding:10px 16px;font:16px var(--body);background:var(--suave);color:var(--fg)}
-.grupo{font:700 26px/1 var(--display);margin:30px 0 14px}
-.grupo:first-child{margin-top:4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.jug{position:relative;display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;border:0;background:var(--suave);border-radius:18px;padding:0 0 14px;overflow:hidden}
-.jug > :not(.cami){margin-inline:14px}
-.jug .cami{width:100%;height:132px;border-radius:0;margin-bottom:8px}
-.jug .cami b{font-size:64px}
-.jug .cami.foto{background:var(--img-bg)}
-.jug .cami.foto img{object-fit:contain;object-position:bottom}
-.jug .cami.foto b{left:10px;right:auto;top:8px;bottom:auto;background:none;padding:0;font-size:32px;line-height:1;color:var(--tinta)}
-.jug .nom{font-weight:700;line-height:1.25;font-size:16px}
-.jug .dat{font-size:14px;color:var(--muted)}
-.jug .tag{align-self:flex-start;margin-top:5px;background:var(--oro-suave);color:var(--tinta);white-space:normal}
-.dato{font-size:14px;color:var(--muted);line-height:1.35}
-.cami{width:56px;height:56px;border-radius:50%;background:#002a7a;position:relative;overflow:hidden;display:grid;place-items:center;flex:none}
-.cami::before{content:"";position:absolute;left:0;right:0;top:36%;height:28%;background:var(--oro)}
-.cami b{position:relative;font:700 26px/1 var(--display);color:#fff;text-shadow:0 2px 0 #002a7a,0 -2px 0 #002a7a,2px 0 0 #002a7a,-2px 0 0 #002a7a}
-.cami img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;background:var(--img-bg)}
-.cami.foto::before{display:none}
-.cami.foto b{position:absolute;right:0;bottom:0;font-size:15px;background:#002a7a;border-radius:8px 0 0 0;padding:2px 5px;text-shadow:none;z-index:1}
-.jugar{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--oro);color:#002a7a;text-decoration:none;border-radius:18px;padding:16px 18px}
-.jugar b{font:700 25px/1.05 var(--display);display:block}
-.jugar i{font:700 58px/.8 var(--display);flex:none}
-
-/* ---------- Club ---------- */
-.gran{display:flex;align-items:flex-end;gap:14px}
-.gran b{font:700 124px/.76 var(--display);color:var(--oro)}
-.gran span{font-size:17px;line-height:1.3}
-.vitrina{display:grid;grid-template-columns:minmax(0,1fr)}
-.vitrina li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
-.vitrina .num{font:700 44px/1 var(--display);color:var(--tinta);text-align:center}
-.vitrina small{display:block;font-size:14px;color:var(--muted)}
-.linea-t{display:grid;gap:18px}
-.linea-t li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px}
-.linea-t b{font:700 19px/1.25 var(--display);color:var(--tinta)}
-.barras{display:grid;gap:14px}
-.barras li{display:grid;gap:5px}
-.barras div{display:flex;justify-content:space-between;gap:12px}
-.barras i{display:block;height:16px;border-radius:4px;background:var(--azul)}
-.barras li:first-child i{background:var(--oro)}
-.plata{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.plata b{display:block;font:700 32px/1.05 var(--display);color:var(--tinta)}
-.plata span{font-size:14px;color:var(--muted);line-height:1.35;display:block;margin-top:3px}
-.regla{border-bottom:1px solid var(--line)}
-.regla summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:48px}
-.regla p{padding:0 0 16px}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}
-th{font-size:14px;color:var(--muted);font-weight:600}
-td.n,th.n{text-align:right}
-tr.boca td{font-weight:700;color:#002a7a;background:var(--oro)}
-
-/* ---------- Juego ---------- */
-.juego{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;max-width:560px;margin:0 auto;width:100%}
-.juego .cami{width:168px;height:168px}
-.juego .cami b{font-size:62px}
-.juego .cami.foto b{display:none}
-.pista{color:var(--muted)}
-.ops{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
-.op{border:0;background:var(--suave);border-radius:12px;min-height:54px;padding:12px 10px;font:600 16px var(--body);cursor:pointer;color:var(--fg)}
-.op.bien{background:var(--bien-bg);color:var(--bien-fg)}
-.op.mal{background:var(--mal-bg)}
-.score{font-size:15px;color:var(--muted)}
-.op,.chip,.btn,nav a{-webkit-user-select:none;user-select:none}
-
-/* ---------- Partido de hoy / en vivo ---------- */
-.partido{display:flex;flex-direction:column;gap:12px;text-align:center;max-width:640px;margin:20px auto 0;width:calc(100% - 40px);background:var(--suave);border-radius:22px;padding:20px 16px}
-.partido .kick2{display:flex;justify-content:center;align-items:center;gap:8px;font-weight:700;color:var(--tinta)}
-.partido.envivo .kick2{color:var(--vivo)}
-.partido h3{font:700 26px/1.1 var(--display);text-wrap:balance}
-.partido .falta{font:700 34px var(--display);color:var(--tinta)}
-.partido .agendar{align-self:center}
-.partido .formacion{border-top:1px solid var(--line);padding-top:14px}
-.marcador{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
-.eq{font-weight:600;line-height:1.2}
-.goles{font:700 68px/1 var(--display);color:var(--tinta);font-variant-numeric:tabular-nums}
-@keyframes late{50%{opacity:.25}}
-
-/* ---------- Hoja que sube desde abajo (ficha y formación) ---------- */
-.velo{position:fixed;inset:0;background:rgba(3,9,28,.6);z-index:20;display:flex;align-items:flex-end;justify-content:center}
-.hoja{background:var(--bg);width:100%;max-width:540px;border-radius:24px 24px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;max-height:88vh;overflow:auto;overscroll-behavior:contain}
-.hoja .asa{width:40px;height:5px;border-radius:3px;background:var(--line);margin-bottom:6px;flex:none}
-.hoja .cami{width:148px;height:148px}
-.hoja .cami b{font-size:52px}
-.hoja .cami.foto b,.pj .cami.foto b{display:none}
-.hoja h3{font:700 34px/1.05 var(--display)}
-.hoja .form-res{font-size:28px}
-.hoja .fila{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
-.hoja .pill{background:var(--suave)}
-.hoja .btn{max-width:none;flex:none}
-.hoja .link{font-weight:600;padding:10px}
-.hoja .agendar{align-self:center}
-.form-cuerpo{width:100%}
-/* ---------- Formación: cancha, suplentes y rival. La pelota y las tarjetas tienen sus colores reales en los dos modos. ---------- */
-.formacion{display:flex;flex-direction:column;gap:10px;width:100%;text-align:left}
-.form-tit{display:flex;align-items:center;gap:8px;font:700 17px var(--display);color:var(--tinta)}
-.cancha{position:relative;background:#2f8a4f;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 40px,transparent 40px 80px);border-radius:14px;padding:14px 2px 16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
-.cancha::before{content:"";position:absolute;left:50%;top:-40px;width:110px;height:80px;margin-left:-55px;border:2px solid rgba(255,255,255,.45);border-radius:50%}
-.cancha::after{content:"";position:absolute;left:28%;right:28%;bottom:0;height:44px;border:2px solid rgba(255,255,255,.45);border-bottom:0}
-.linea{display:flex;justify-content:space-evenly;gap:2px;position:relative;z-index:1}
-.pj{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1 1 0;min-width:0;max-width:80px;background:none;border:0;padding:0;color:#fff;font:600 13px var(--body);line-height:1.15;text-align:center;cursor:pointer}
-.hoja .pj .cami,.pj .cami{width:46px;height:46px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
-.hoja .pj .cami b,.pj .cami b{font-size:20px}
-.pj span{text-shadow:0 1px 2px rgba(0,0,0,.5);overflow-wrap:anywhere}
-.pj .marcas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px;min-height:12px;font-size:10px;font-weight:700;text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.pelota{width:14px;height:14px;display:block}
-.pelota circle{fill:#fff;stroke:#121829;stroke-width:1.2}
-.pelota path{fill:#121829}
-.gol{display:inline-flex}
-.tarjeta{display:inline-block;width:8px;height:11px;border-radius:2px;background:#f5c518;vertical-align:-1px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
-.tarjeta.roja{background:#e0352b}
-.banco{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.banco li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
-.banco li:last-child{border-bottom:0}
-.banco .num{font:700 17px var(--display);color:var(--tinta);text-align:right;font-variant-numeric:tabular-nums}
-.banco .quien{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
-.banco .cuando{font-size:12px;font-weight:600;color:var(--muted);text-align:right}
-.link-jug{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--tinta);cursor:pointer;text-align:left}
-.no-entraron{font-size:13px;color:var(--muted);line-height:1.6}
-details.rival{border-top:1px solid var(--line);padding-top:6px}
-details.rival summary{cursor:pointer;font-weight:700;color:var(--tinta);padding:8px 0;min-height:44px;display:flex;align-items:center}
-
-/* ---------- Barra de pestañas: abajo en el celu, arriba en la compu ---------- */
-nav{position:fixed;left:0;right:0;bottom:0;background:var(--nav-bg);border-top:1px solid var(--line);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:0 max(6px,env(safe-area-inset-right,0px)) max(6px,env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));z-index:7}
-nav .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
-nav a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 6px;text-decoration:none;color:var(--muted);font-size:13px;font-weight:600;white-space:nowrap}
-nav a svg{width:25px;height:25px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-nav a[aria-current="page"]{color:var(--tinta)}
-nav a[aria-current="page"] svg{fill:var(--oro)}
-@media (min-width:860px){
-  nav{top:0;bottom:auto;left:50%;right:auto;transform:translateX(-50%);background:none;border:0;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none}
-  nav .in{display:flex;gap:4px}
-  nav a{color:#d5dff6;font-size:16px;padding:0 14px;height:58px;justify-content:center;border-bottom:4px solid transparent}
-  nav a svg{display:none}
-  nav a:hover{color:#fff}
-  nav a[aria-current="page"]{color:#fff;border-color:var(--oro)}
-  main{padding-bottom:20px}
-  .dos{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:72px}
-  .dos .todo{grid-column:1/-1}
-  .portada{padding-block:34px 38px}
-  .portada h2{font-size:64px}
-  .franja{height:150px;margin:44px 0 36px}
-  .franja-in{max-width:820px;grid-template-columns:144px minmax(0,1fr) 144px}
-  .franja .esc{width:144px;height:144px;font-size:46px}
-  .franja .esc.boca img{width:120px;height:120px}
-  .fecha-g{font-size:104px}.fecha-g small{font-size:26px}
-  .equipos{font-size:50px}
-  .lista2{columns:2;column-gap:72px}.lista2 > *{break-inside:avoid}
-  .vitrina,.pases,.reglas{grid-template-columns:1fr 1fr;column-gap:56px}
-  .reglas{display:grid;align-items:start}
-  .copas{padding:30px}.copas svg{height:120px}
-  .velo{align-items:center}.hoja{border-radius:24px}
-}
-/* ---------- Movimiento: solo al cambiar de pestaña, abrir una hoja y el punto de "en vivo" ---------- */
-@media (prefers-reduced-motion:no-preference){
-  .hoja{animation:sube .26s cubic-bezier(.2,.8,.2,1)}
-  .op,.chip,.seg button{transition:background .15s,color .15s}
-  .partido.envivo .dot{animation:late 1.2s infinite}
-  .jug:active,details.jugado summary:active,.titular:active{opacity:.7}
-}
-@keyframes sube{from{transform:translateY(40px);opacity:.4}}
-@media (max-width:350px){.top .act{display:none}.franja .esc{width:84px;height:84px}.franja-in{grid-template-columns:84px minmax(0,1fr) 84px}.fecha-g{font-size:58px}}
-</style>
-</head>
-<body>
-
+<script>try{var t=localStorage.getItem("boca:tema");document.documentElement.dataset.tema=t==="claro"||t==="oscuro"?t:matchMedia("(prefers-color-scheme:dark)").matches?"oscuro":"claro"}catch(e){}
+// Letra más grande en los ajustes del iPhone: la app la sigue, hasta una vez y media
+function letraDelSistema(){try{var h=document.documentElement;if(!matchMedia("(hover:none)").matches||!CSS.supports("font","-apple-system-body"))return;h.style.font="-apple-system-body";var g=Math.min(1.5,Math.max(1,parseFloat(getComputedStyle(h).fontSize)/17));h.style.font="";ponerLetra(g)}catch(e){}}
+function ponerLetra(g){var h=document.documentElement;window.LETRA=g;h.style.fontSize=g>1?16*g+"px":"";h.classList.toggle("letra-grande",g>1.1)}
+letraDelSistema()</script>
+<link rel="preload" href="fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/camiseta.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="css/base.css?v=d78490c2">
+<link rel="stylesheet" href="css/vivo.css?v=d78490c2">
+<link rel="stylesheet" href="css/inicio.css?v=d78490c2">
+<link rel="stylesheet" href="css/fixture.css?v=d78490c2">
+<link rel="stylesheet" href="css/noticias.css?v=d78490c2">
+<link rel="stylesheet" href="css/plantel.css?v=d78490c2">
+<link rel="stylesheet" href="css/club.css?v=d78490c2">
+<link rel="stylesheet" href="css/clubhoy.css?v=d78490c2">
+<link rel="stylesheet" href="css/bombonera.css?v=d78490c2">
+<link rel="stylesheet" href="css/juego.css?v=d78490c2">
+<link rel="stylesheet" href="css/buscar.css?v=d78490c2">
 <!--
-  CÓMO SE ACTUALIZA ESTA PÁGINA (leer antes de tocar)
-  Los datos que cambian están juntos al principio del <script>, en el bloque DATOS:
-  · FIXTURE: una línea por partido, en orden de fecha. El primero que todavía no pasó aparece solo en Inicio.
-    Cuando se confirme el horario agregar utc:"2027-01-21T00:15:00Z" (hora UTC) y lugar:"..."; con eso se arman solos
-    la cuenta regresiva, el botón de agendar, "Hoy juega Boca" y el marcador en vivo. Si cambia el día, corregir d.
-    Después de tocar FIXTURE: correr "node herramientas/calendario.js", que rehace boca.ics (el calendario al que se suscribe el celu).
-  · NOTAS: lo importante, elegido y chequeado a mano, lo más nuevo arriba. Dejar unas 10 o 12.
-    cat: mercado, club, politica, polemica o equipo. est: qué tan firme es ("Confirmado", "Negociando", "Versión"...).
-  · MERCADO: quién puede llegar y quién puede irse. Lo que se cierra se marca "Confirmado"; el que llega se suma al plantel (P).
-  · Los "Titulares del momento" NO se tocan: los junta solo, varias veces por día, .github/workflows/noticias.yml.
-  Partido jugado: agregar un <details class="jugado"> arriba de todo en el Historial, con data-jugado="AAAAMMDD"
-  (día en Argentina) y data-res="g", "e" o "p", y repetirlo en #ultimo. El botón "Ver formación" y la racha salen solos.
+  CÓMO SE ACTUALIZA LA APP (leer antes de tocar)
+
+  Todo lo que cambia está en ESTE archivo, en el bloque DATOS que empieza acá abajo. No hace falta tocar nada más, salvo cuando sale campeón (ver abajo):
+  las pantallas se arman solas con eso (css/ y js/ son el diseño; datos/ es lo que no cambia: títulos, ídolos, la temporada 2026).
+
+  Todos los días
+  1. ACTUALIZADO: poner la fecha y la hora de la revisión, así: "2026-12-27T08:37:00-03:00".
+  2. NOTAS: lo importante, elegido y chequeado a mano, lo más nuevo arriba. Dejar unas 10 o 12.
+     cat: mercado, club, politica, polemica o equipo. est: qué tan firme es, en pocas palabras ("Confirmado", "Negociando", "Versión").
+     tono: "si", "casi", "no" o "". fir (opcional): los tramos de la etiqueta, de 1 a 4.
+  3. MERCADO: quién puede llegar y quién puede irse. Lo que se cierra se marca "Confirmado"; el que llega se suma al plantel (P).
+     Al que se va: sacarlo de P y de FOTO y borrarle camiseta en MERCADO (así su número queda libre para otro).
+     Los "Confirmado" se cuentan aparte (llegó, se fue). Sacarlos de la lista a los 15 días o cuando cierre el libro de pases.
+     camiseta: el número, si está en el plantel. s: la fuente, que se carga en MF.
+     de: puesto y club ("Defensor central, Argentinos"); de ahí sale el escudo del que puede llegar.
+     El gráfico de la plata lee los montos del texto x: escribirlos así: "Boca ofrece US$ 4 millones", "Argentinos pide US$ 7 millones",
+     "Boca rechazó unos US$ 4 millones", "la cláusula rondaría los US$ 11 millones".
+     Cuando la Liga confirme el libro de pases, agregar adentro de MERCADO: fechas:{abre:"2027-01-05", cierra:"2027-02-10", s:"clave de MF"}
+     (con las fechas verdaderas). Con eso aparece cuántos días quedan.
+
+  Cuando se juega un partido
+  4. JUGADOS: agregar el partido ARRIBA de todo, con la misma forma que los demás. De ahí salen solos el último partido, la racha,
+     los números del año, los goles y las copas (con titulo:"Campeón" si salió campeón). Si salió campeón, seguir con "Cuando sale campeón".
+     Por penales: res:"e" y pen:"4-3", primero los de Boca (la app dice sola si pasó o perdió). Los goles van como números: gl:2, no gl:"2".
+     No borrar los viejos. No sacar el partido de FIXTURE: desaparece solo cuando ya tiene resultado.
+     Si no se llegó a cargar, el resultado y los goles los trae ESPN; lo que se escribe acá manda.
+
+  Cuando sale campeón
+     Además de titulo:"Campeón" en JUGADOS, sumar el título AL FINAL de "titulos" en datos/fuente/titulos.json:
+     {"n":78, "anio":2027, "fecha_consagracion":"2027-05-30", "torneo":"Torneo Apertura", "tipo":"liga", "dt":"Rodolfo Arruabarrena",
+      "rival_final":"...", "resultado":"1-0", "fuente":"https://..."}
+     tipo: liga, copa nacional o internacional. Después correr "node herramientas/armar-datos.js" y "node herramientas/version.js".
+     Los totales, los textos y los títulos por técnico se calculan solos. El historial con River se suma solo desde JUGADOS.
+
+  Cuando cambia el fixture
+  5. FIXTURE: una línea por partido, en orden de fecha. Al confirmarse el horario agregar utc:"2027-01-21T00:15:00Z" (hora UTC) y lugar:"...".
+     Si cambia el día, corregir d y agregar fijo:true. Sin esa marca manda ESPN, que mueve solo el día y la hora cuando allá los cambian.
+     Si se posterga y no hay fecha nueva: agregar post:true y dejar la d vieja; pasa a "Postergados". Cuando haya fecha, corregir d y sacar post.
+     tv:["TNT Sports", "https://la-nota-que-lo-dice"] cuando se sepa quién lo pasa: es lo primero que se busca el día del partido.
+     Después correr "node herramientas/calendario.js", que rehace boca.ics (el calendario al que se suscribe el celu).
+     Si falta la hora, la app la busca sola en ESPN. FALTA_DEFINIR: lo que todavía no se sabe.
+
+  Cada tanto
+  Llega un refuerzo: en MERCADO pasa a "Confirmado"; en P, una línea nueva con su número (que no lo tenga otro); en FOTO, su foto;
+  y en PLANTEL_INFO, corregir la fuente, que dice "el plantel con el que terminó 2026". Si alguien se va: sacarlo de P y de FOTO.
+     FOTO es "nombre igual que en P": id del jugador en api-sports, el número que está en la dirección de su foto
+     (https://media.api-sports.io/football/players/ID.png). Si no se sabe, no se pone: sale la camiseta con el número.
+  6. P (plantel: número, nombre, puesto, edad, país, dato), FOTO (por nombre, igual que en P), PLANTEL_INFO (vuelta: se muestra hasta esa fecha) y CLUB_HOY
+     (la plata, las obras, cómo fue el 2026, cómo se juega cada torneo, quién preside y quién dirige).
+     Los datos fijos están en datos/fuente/*.json; si se corrige uno, correr "node herramientas/armar-datos.js".
+
+  Al terminar
+  7. "node herramientas/probar.js datos" revisa en un segundo lo que se escribió (comas, fechas, claves) y dice el renglón. No necesita nada.
+     Si la máquina tiene Playwright: "node herramientas/probar.js rapido" además recorre la app y dice OK o qué falla.
+     Solo si se tocó css/, js/, datos/ o img/: "node herramientas/version.js" (cambia los ?v= de abajo, así cada teléfono baja todo junto).
+
+  Los titulares de los diarios NO se tocan: los junta solo, varias veces por día, .github/workflows/noticias.yml.
   Cada dato lleva su fuente con link. Nada se inventa: si no está confirmado, se dice.
+  Para probar otro día: abrir la app con ?ahora=2027-01-20T21:00:00-03:00 al final de la dirección (antes del #).
 -->
-<div class="top"><div class="top-in">
-  <div class="marca"><img class="escudo" alt="Escudo de Boca" src="data:image/png;base64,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"><h1>Boca</h1></div>
-  <div class="top-der"><div class="act">Actualizado: dom 27/12/2026 · 08:37 (hora Argentina)</div><button class="recargar" type="button" aria-label="Actualizar" onclick="location.reload()"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg></button></div>
-</div></div>
-
-<main>
-
-<!-- ============ INICIO ============ -->
-<div class="vista" id="v-hoy">
-  <section class="prox" id="prox" hidden></section>
-  <!-- Partido de hoy: aparece sola el día del partido y muestra el marcador en vivo (ESPN) -->
-  <section class="partido" id="partido" hidden aria-live="polite"></section>
-
-  <div class="cont dos">
-    <section class="sec">
-      <div class="cab"><h2>Lo que está pasando</h2><a href="#noticias">Más noticias</a></div>
-      <div id="notas-inicio"></div>
-    </section>
-
-    <section class="sec">
-      <div class="cab"><h2>Después vienen</h2><a href="#fixture">Fixture completo</a></div>
-      <div id="proximos"></div>
-    </section>
-
-    <section class="copas todo">
-      <h2>2026: tres vueltas olímpicas</h2>
-      <ul id="copas26"></ul>
-      <a href="#club">Todos los títulos</a>
-    </section>
-
-    <!-- Último partido: repite el primero del Historial -->
-    <section class="sec todo">
-      <div class="cab"><h2>Último partido</h2><a href="#historial">Ver los jugados</a></div>
-      <div class="ultimo" id="ultimo" data-jugado="20261206" data-tit="Semifinal del Torneo Clausura">
-        <div class="dia"><small>Dom</small><b>6/12</b></div>
-        <div><span class="cual">Torneo Clausura, semifinal</span><span class="tanteo">Rosario Central <i>2 – 0</i> Boca</span></div>
-        <div class="abajo"><span class="sub">Goles de Di María, de penal, y Pizarro.</span></div>
-      </div>
-    </section>
-  </div>
-</div>
-
-<!-- ============ FIXTURE ============ -->
-<div class="vista" id="v-fixture" hidden>
-  <div class="portada"><div class="portada-in">
-    <h2>Fixture</h2>
-    <div class="seg" role="group" aria-label="Qué partidos ver">
-      <button type="button" data-seg="proximos" aria-pressed="true">Los que vienen</button>
-      <button type="button" data-seg="jugados" aria-pressed="false">Ya jugados</button>
-    </div>
-  </div></div>
-
-  <div class="cont" id="fx-proximos">
-    <section class="sec">
-      <div class="filtros" role="group" aria-label="Filtrar partidos" id="fx-filtros">
-        <button class="chip" data-fx="todo" aria-pressed="true">Todos</button>
-        <button class="chip" data-fx="Apertura" aria-pressed="false">Apertura</button>
-        <button class="chip" data-fx="Clausura" aria-pressed="false">Clausura</button>
-        <button class="chip" data-fx="Copa" aria-pressed="false">Copas</button>
-        <button class="chip" data-fx="clasicos" aria-pressed="false">Clásicos</button>
-        <button class="chip" data-fx="local" aria-pressed="false">De local</button>
-      </div>
-      <div id="fx-lista"></div>
-    </section>
-    <section class="card sec">
-      <h3>Tenelo en el calendario del iPhone</h3>
-      <p class="sub">Te suscribís una sola vez y quedan todos los partidos. Cuando se confirma un horario, se corrige solo.</p>
-      <div><a class="agendar" href="webcal://franbrusa.github.io/BOCA/boca.ics">Sumar a mi calendario</a></div>
-    </section>
-    <section class="sec">
-      <h2>Lo que falta definir</h2>
-      <ul class="linea-t">
-        <li><b>Horarios</b><span>Solo la Recopa Sudamericana con Palmeiras tiene hora. Las fechas del torneo son las del sorteo y el día puede moverse.</span></li>
-        <li><b>Libertadores</b><span>Los grupos se sortean el 17 de marzo y Boca es cabeza de serie. <a href="https://yoxeneize.com/2026/12/18/cuando-sortea-fase-grupos-libertadores-espera-boca/" target="_blank" rel="noopener">Yoxeneize</a>, 18/12. Empieza el 6 o el 7 de abril, según <a href="https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17643590/libertadores-2027-bombos-para-sorteo-fase-grupos" target="_blank" rel="noopener">ESPN</a> o <a href="https://lanumero12.com.ar/boca-libertadores-2027-calendario-rivales/" target="_blank" rel="noopener">La Número 12</a>.</span></li>
-        <li><b>Triangular</b><span>La Recopa de Campeones con Central y Estudiantes se sacó de enero y no tiene fecha nueva. <a href="https://guiaenlapampa.com.ar/nota/el-triangular-entre-boca-central-y-estudiantes-se-aplazo-y-sin-fecha-ya-no-sera-en-enero" target="_blank" rel="noopener">Guía en La Pampa</a>, 11/12.</span></li>
-        <li><b>River</b><span>Además de los dos de la liga, hay dos superclásicos más por la Supercopa Argentina y la Supercopa Internacional, sin fecha. <a href="https://bolavip.com/ar/boca/boca-hoy-el-fixture-del-torneo-2027-y-la-copa-argentina-paredes-olimpia-de-oro-dybala-y-mas" target="_blank" rel="noopener">Bolavip</a>, 22/12.</span></li>
-        <li><b>Playoffs</b><span>El Apertura termina el 6 de junio y el Clausura, el 12 de diciembre. <a href="https://www.canal26.com/deportes/2026/12/22/torneo-apertura-2027-fixture-completo-fechas-de-todos-los-partidos-y-cuando-se-juega-el-superclasico/" target="_blank" rel="noopener">Canal 26</a>, 22/12.</span></li>
-      </ul>
-      <p class="fte">Apertura: igual en <a href="https://www.espn.com.ar/futbol/argentina/nota/_/id/17668263/boca-fixture-2027-apertura-clausura-partidos-resultados" target="_blank" rel="noopener">ESPN</a>, <a href="https://442.perfil.com/noticias/futbol/el-camino-de-boca-en-2027-fixture-completo-del-apertura-y-clausura-rival-de-la-copa-argentina-y-los-superclasicos.phtml" target="_blank" rel="noopener">442 Perfil</a>, Canal 26 y <a href="https://www.vavel.com/ar/futbol-argentino/2026/12/22/bocajuniors/1284939-se-sorteo-la-liga-profesional-el-calendario-de-boca-para-la-temporada-2027.html" target="_blank" rel="noopener">VAVEL</a> (22/12). Clausura: las fechas completas solo las publicó 442 Perfil; la de River también la dan ESPN y VAVEL. En la fecha 16, 442 dice solo "Gimnasia": deduzco que es el de La Plata, porque el de Mendoza figura en la 29. Recopa Sudamericana: <a href="https://www.lagaceta.com.ar/nota/1167450/deportes/bocapalmeiras-recopa-sudamericana-conmebol-confirmo-fechas-horarios.html" target="_blank" rel="noopener">La Gaceta</a> y <a href="https://www.mdzol.com/deportes/2026/12/17/conmebol-anuncio-los-dias-y-horarios-para-la-recopa-sudamericana-entre-boca-y-palmeiras-2002984.html" target="_blank" rel="noopener">MDZ</a> (17/12). Copa Argentina: <a href="https://lanumero12.com.ar/boca-atenas-de-rio-cuarto-copa-argentina-2027/" target="_blank" rel="noopener">La Número 12</a> y <a href="https://www.minutouno.com/deportes/la-confesion-del-tecnico-atenas-rio-cuarto-que-enfrentara-boca-la-copa-argentina-n6359144" target="_blank" rel="noopener">Minuto Uno</a>.</p>
-    </section>
-  </div>
-
-  <div class="cont" id="fx-jugados" hidden>
-    <section class="sec">
-      <div class="racha" id="racha" hidden></div>
-      <p class="sub">Tocá un partido para ver los goles, las fuentes y la formación.</p>
-      <div id="historial-lista">
-      <details class="jugado" data-jugado="20261206" data-res="p">
-        <summary>
-          <div class="dia"><small>Dom</small><b>6/12</b></div>
-          <div><span class="cual">Torneo Clausura, semifinal</span><span class="tanteo">Rosario Central <i>2 – 0</i> Boca</span></div>
-          <div class="fin"><span class="res p" aria-label="Perdió">P</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Di María (11', de penal, por una falta de Montero a Copetti que marcó el VAR) y Vicente Pizarro (5' del segundo tiempo, después de un mal despeje de Ayrton Costa).</dd>
-            <dt>Cancha</dt><dd>Gigante de Arroyito, Rosario. Árbitro: Facundo Tello.</dd>
-            <dt>Qué fue</dt><dd>Boca quedó afuera del Clausura y terminó su temporada oficial con 3 títulos: Liga, Sudamericana y Copa Argentina. Central juega la final con River.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.c5n.com/deportes/rosario-central-boca-semifinal-torneo-clausura-vivo-resultado-goles-resumen-6-diciembre-2026" target="_blank" rel="noopener">C5N</a> (minuto a minuto, 07/12), <a href="https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89" target="_blank" rel="noopener">Noticias Argentinas</a>.</p>
-        </div>
-      </details>
-
-      <details class="jugado campeon" data-jugado="20261202" data-res="g">
-        <summary>
-          <div class="dia"><small>Mié</small><b>2/12</b></div>
-          <div><span class="cual">Copa Argentina, final</span><span class="tanteo">Boca <i>3 – 0</i> Platense</span><span class="copa-tag">Campeón</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Villa (19'), Velasco (81') y Bareiro (94').</dd>
-            <dt>Cancha</dt><dd>Estadio Madre de Ciudades, Santiago del Estero.</dd>
-            <dt>Qué fue</dt><dd>Tercer título del año, después de la Liga y la Sudamericana. Es el título número 77 de su historia. A Platense lo dirige Martín Palermo.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/" target="_blank" rel="noopener">La Nación</a> (02/12), <a href="https://www.infobae.com/deportes/2026/11/25/se-confirmo-la-sede-hora-y-fecha-de-la-final-de-la-copa-argentina-entre-boca-juniors-y-platense-cuantos-millones-recibira-el-campeon/" target="_blank" rel="noopener">Infobae</a> (cancha), <a href="https://442.perfil.com/noticias/futbol/martin-palermo-llevo-a-platense-a-la-final-de-la-copa-argentina-y-palpito-un-posible-cruce-con-boca.phtml" target="_blank" rel="noopener">442</a> (Palermo).</p>
-        </div>
-      </details>
-
-      <details class="jugado" data-jugado="20261129" data-res="g">
-        <summary>
-          <div class="dia"><small>Dom</small><b>29/11</b></div>
-          <div><span class="cual">Clausura, cuartos de final</span><span class="tanteo">Boca <i>1 – 0</i> Gimnasia</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Enner Valencia, en el alargue. Habían terminado 0-0 en los 90.</dd>
-            <dt>Cancha</dt><dd>La Bombonera.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.ellitoral.com/deportes/boca-gimnasialaplata-ennervalencia-torneoclausura2026-labombonera-rodolfoarruabarrena-nelsoninsfran-alvaromontero_0_RPigqgdNIm.html" target="_blank" rel="noopener">El Litoral</a>, <a href="https://es-us.noticias.yahoo.com/deportes/cuadro-semifinales-torneo-clausura-2026-020253631.html" target="_blank" rel="noopener">La Nación</a>.</p>
-        </div>
-      </details>
-
-      <details class="jugado" data-jugado="20261125" data-res="g">
-        <summary>
-          <div class="dia"><small>Mié</small><b>25/11</b></div>
-          <div><span class="cual">Clausura, octavos de final</span><span class="tanteo">Boca <i>2 – 0</i> Independiente Rivadavia</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Paredes y Merentiel.</dd>
-            <dt>Cancha</dt><dd>La Bombonera.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.elonce.com/deportes/con-gol-de-paredes-boca-le-gana-a-independiente-rivadavia-en-la-bombonera.htm" target="_blank" rel="noopener">Elonce</a>, <a href="https://bolavip.com/ar/futbolargentino/boca-vs-independiente-rivadavia-en-vivo-y-online-por-los-octavos-del-torneo-clausura-2026-minuto-a-minuto" target="_blank" rel="noopener">Bolavip</a>.</p>
-        </div>
-      </details>
-
-      <details class="jugado campeon" data-jugado="20261121" data-res="g">
-        <summary>
-          <div class="dia"><small>Sáb</small><b>21/11</b></div>
-          <div><span class="cual">Copa Sudamericana, final</span><span class="tanteo">Boca <i>2 – 0</i> Atlético Mineiro</span><span class="copa-tag">Campeón de América</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Ascacíbar en el primer tiempo y Merentiel en el segundo.</dd>
-            <dt>Cancha</dt><dd>Estadio Metropolitano Roberto Meléndez, Barranquilla (Colombia).</dd>
-            <dt>Qué fue</dt><dd>Boca volvió a ganar un título internacional después de 18 años.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.cronista.com/deportes/boca-campeon-de-la-sudamericana-vencio-a-atletico-mineiro-y-corto-una-sequia-internacional-de-18-anos/" target="_blank" rel="noopener">El Cronista</a> (22/11), <a href="https://www.si.com/mx/internacional/boca-es-campeon-de-la-copa-sudamericana-tras-vencer-2-0-al-atletico-mineiro" target="_blank" rel="noopener">SI</a>.</p>
-        </div>
-      </details>
-
-      <details class="jugado" data-jugado="20261114" data-res="g">
-        <summary>
-          <div class="dia"><small>Sáb</small><b>14/11</b></div>
-          <div><span class="cual">Copa Argentina, semifinal</span><span class="tanteo">Boca <i>3 – 0</i> Banfield</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Cancha</dt><dd>Mendoza.</dd>
-            <dt>Dato</dt><dd>Gol de Lozano; gol y asistencia de Villa.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://bolavip.com/ar/copa-argentina/boca-vs-banfield-semifinal-copa-argentina-minuto-a-minuto-resumen-goles" target="_blank" rel="noopener">Bolavip</a>, <a href="https://diariopanorama.com/noticia/569991/copa-argentina-confirmaron-donde-se-jugara-semifinal-entre-boca-banfield-cuando-sera-partido" target="_blank" rel="noopener">Diario Panorama</a>.</p>
-        </div>
-      </details>
-
-      <details class="jugado campeon" data-jugado="20261107" data-res="g">
-        <summary>
-          <div class="dia"><small>Sáb</small><b>7/11</b></div>
-          <div><span class="cual">Torneo Clausura</span><span class="tanteo">Boca <i>1 – 0</i> Defensa y Justicia</span><span class="copa-tag">Campeón de Liga</span></div>
-          <div class="fin"><span class="res g" aria-label="Ganó">G</span><svg class="flecha" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6"/></svg></div>
-        </summary>
-        <div class="cuerpo">
-          <dl>
-            <dt>Goles</dt><dd>Enner Valencia, en el minuto 6 de descuento.</dd>
-            <dt>Qué fue</dt><dd>Con ese triunfo ganó la Tabla Anual 2026 y fue campeón de Liga.</dd>
-          </dl>
-          <p class="fte">Fuentes: <a href="https://www.c5n.com/deportes/liga-profesional-campeon-tabla-anual-boca-argentinos-rosario-central-sabado-7-noviembre-2026" target="_blank" rel="noopener">C5N</a>, <a href="https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml" target="_blank" rel="noopener">442 Perfil</a> (07/11).</p>
-        </div>
-      </details>
-
-    
-      </div>
-    </section>
-  </div>
-</div>
-
-<!-- ============ NOTICIAS ============ -->
-<div class="vista" id="v-noticias" hidden>
-  <div class="portada"><div class="portada-in">
-    <h2>Todo Boca</h2>
-    <p>Pases, plata, política y puteríos. Cada noticia dice qué tan firme es.</p>
-  </div></div>
-  <div class="cont dos">
-    <section class="sec todo">
-      <div class="filtros" role="group" aria-label="Filtrar noticias" id="nt-filtros">
-        <button class="chip" data-nt="todo" aria-pressed="true">Todo</button>
-        <button class="chip" data-nt="mercado" aria-pressed="false">Mercado de pases</button>
-        <button class="chip" data-nt="club" aria-pressed="false">Plata y obras</button>
-        <button class="chip" data-nt="politica" aria-pressed="false">Política</button>
-        <button class="chip" data-nt="polemica" aria-pressed="false">Puteríos</button>
-        <button class="chip" data-nt="equipo" aria-pressed="false">Equipo</button>
-      </div>
-    </section>
-    <section class="sec">
-      <h2>Lo importante</h2>
-      <div id="notas"></div>
-      <button class="agendar" id="notas-mas" type="button" hidden>Ver las demás</button>
-    </section>
-    <section class="sec">
-      <div><h2>Titulares del momento</h2><p class="sub" id="feed-act">Se juntan solos, varias veces por día.</p></div>
-      <div id="feed"><p class="vacio">Buscando titulares…</p></div>
-      <button class="agendar" id="feed-mas" type="button" hidden>Ver más titulares</button>
-    </section>
-    <section class="sec todo" id="sec-mercado">
-      <h2>Mercado de pases</h2>
-      <div class="pases" id="mercado"></div>
-    </section>
-  </div>
-</div>
-
-<!-- ============ PLANTEL ============ -->
-<div class="vista" id="v-plantel" hidden>
-  <div class="portada"><div class="portada-in">
-    <h2>Plantel</h2>
-    <p>DT: Rodolfo Arruabarrena. Vuelven a entrenar el 2 de enero (<a href="https://bolavip.com/ar/boca/boca-hoy-el-fixture-del-torneo-2027-y-la-copa-argentina-paredes-olimpia-de-oro-dybala-y-mas" target="_blank" rel="noopener">Bolavip</a>, 22/12).</p>
-  </div></div>
-  <div class="cont">
-    <section class="sec">
-      <a class="jugar" href="#juego"><span><b>¿Quién es?</b>Jugá a reconocer al plantel por la cara</span><i aria-hidden="true">?</i></a>
-      <input class="buscar" id="buscar" type="search" placeholder="Buscar por nombre o número" autocomplete="off" aria-label="Buscar jugador">
-      <div class="filtros" role="group" aria-label="Filtrar por puesto" id="pl-filtros">
-        <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
-        <button class="chip" data-f="ARQ" aria-pressed="false">Arqueros</button>
-        <button class="chip" data-f="DEF" aria-pressed="false">Defensores</button>
-        <button class="chip" data-f="MED" aria-pressed="false">Mediocampistas</button>
-        <button class="chip" data-f="DEL" aria-pressed="false">Delanteros</button>
-      </div>
-      <div id="plantel"></div>
-      <p class="fte">Es el plantel con el que terminó 2026. Número y puesto: <a href="https://revistasoloboca.com.ar/plantel/" target="_blank" rel="noopener">Revista Solo Boca</a>. Edad y país: <a href="https://www.espn.com/soccer/team/squad/_/id/5/league/CONMEBOL.LIBERTADORES/season/2026" target="_blank" rel="noopener">ESPN</a>.</p>
-    </section>
-  </div>
-</div>
-
-<!-- ============ JUEGO ============ -->
-<div class="vista" id="v-juego" hidden>
-  <div class="cont">
-    <section class="juego" id="juego">
-      <h2>¿Quién es?</h2>
-      <div id="j-cami"></div>
-      <div class="pista" id="j-pista">Cargando…</div>
-      <div class="ops" id="j-ops"></div>
-      <button class="btn" id="j-sig" type="button">Otro jugador</button>
-      <div class="score" id="j-score">Aciertos: 0 de 0</div>
-      <a href="#plantel">Volver al plantel</a>
-    </section>
-  </div>
-</div>
-
-<!-- ============ CLUB ============ -->
-<div class="vista" id="v-club" hidden>
-  <div class="portada"><div class="portada-in">
-    <div class="gran"><b>77</b><span>títulos oficiales,<br>54 de ellos nacionales</span></div>
-    <p>Según la tabla de <a href="https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/" target="_blank" rel="noopener">La Nación</a> después de la Copa Argentina 2026.</p>
-  </div></div>
-  <div class="cont">
-    <section class="sec">
-      <h2>La vitrina</h2>
-      <ul class="vitrina">
-        <li><span class="num">6</span><div><b>Copa Libertadores</b><small>1977, 1978, 2000, 2001, 2003, 2007</small></div></li>
-        <li><span class="num">3</span><div><b>Intercontinental</b><small>1977, 2000, 2003</small></div></li>
-        <li><span class="num">3</span><div><b>Copa Sudamericana</b><small>2004, 2005, 2026</small></div></li>
-        <li><span class="num">4</span><div><b>Recopa Sudamericana</b><small>1990, 2005, 2006, 2008</small></div></li>
-        <li><span class="num">1</span><div><b>Supercopa Sudamericana</b><small>1989</small></div></li>
-        <li><span class="num">1</span><div><b>Copa Máster de Supercopa</b><small>1992</small></div></li>
-        <li><span class="num">1</span><div><b>Copa de Oro</b><small>1993</small></div></li>
-        <li><span class="num">29</span><div><b>Ligas de Primera</b><small>Era profesional, hasta 2022. Aparte, la Tabla Anual 2026</small></div></li>
-        <li><span class="num">5</span><div><b>Copa Argentina</b><small>1969, 2011-12, 2014-15, 2019-20, 2026</small></div></li>
-        <li><span class="num">2</span><div><b>Copa de la Liga</b><small>2020, 2022</small></div></li>
-        <li><span class="num">2</span><div><b>Supercopa Argentina</b><small>2018, 2022</small></div></li>
-      </ul>
-      <p class="fte">Base: <a href="https://futdados.com/arg/todos-los-titulos-de-boca-historia/" target="_blank" rel="noopener">Futdados</a> (21/08/2026). La Sudamericana y la Copa Argentina de 2026 las sumé yo (<a href="https://www.cronista.com/deportes/boca-campeon-de-la-sudamericana-vencio-a-atletico-mineiro-y-corto-una-sequia-internacional-de-18-anos/" target="_blank" rel="noopener">El Cronista</a> y La Nación).</p>
-    </section>
-
-    <section class="sec">
-      <h2>La plata: casi la mitad va a la Bombonera</h2>
-      <p>De los $41.767 millones que el club presupuestó para obras en 2026/27, así se reparten:</p>
-      <ul class="barras">
-        <li><div><b>Bombonera, primera etapa</b><span>$19.606 M</span></div><i style="width:100%"></i></li>
-        <li><div><b>Casa Amarilla y microestadio</b><span>$12.325 M</span></div><i style="width:62.9%"></i></li>
-        <li><div><b>Hotel de Ezeiza y otras obras</b><span>$7.016 M</span></div><i style="width:35.8%"></i></li>
-        <li><div><b>Sin detallar</b><span>$2.820 M</span></div><i style="width:14.4%"></i></li>
-      </ul>
-      <div class="plata">
-        <div><b>$15.519 M</b><span>de superávit en el último balance (julio 2025 a junio 2026), unos US$ 10,7 millones</span></div>
-        <div><b>$239.392 M</b><span>de ingresos previstos para 2026/27</span></div>
-        <div><b>80.000</b><span>hinchas es la capacidad a la que apunta la obra grande</span></div>
-        <div><b>Sin fecha</b><span>el anuncio de esa obra: se postergó y falta la aprobación de la Ciudad</span></div>
-      </div>
-      <p class="fte">Fuentes: <a href="https://www.ambito.com/negocios/boca-cerro-su-balance-ganancias-millonarias-y-prepara-una-fuerte-inversion-la-bombonera-n6339409" target="_blank" rel="noopener">Ámbito</a> (29/10), <a href="https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-boca-juniors-sobre-el-anuncio-de-la-ampliacion-de-la-bombonera/" target="_blank" rel="noopener">Infobae</a> (21/12). M = millones de pesos. Es lo presupuestado, no lo ya gastado.</p>
-    </section>
-
-    <section class="sec">
-      <h2>Cómo fue el 2026</h2>
-      <ul class="linea-t">
-        <li><b>9 may</b><span>Afuera del Apertura en octavos: 2-3 con Huracán en la Bombonera.</span></li>
-        <li><b>Junio</b><span>Se va Claudio Úbeda (día 2) y asume Rodolfo Arruabarrena (día 18).</span></li>
-        <li><b>Julio</b><span>Llegan Álvaro Montero y Sebastián Villa. Lucas Janson se va a préstamo a Gimnasia.</span></li>
-        <li><b>7 nov</b><span><strong>Campeón de Liga.</strong> Gana la Tabla Anual con el gol de Enner Valencia a Defensa y Justicia, en el minuto 6 de descuento.</span></li>
-        <li><b>21 nov</b><span><strong>Campeón de la Sudamericana.</strong> 2-0 a Atlético Mineiro en Barranquilla. Entró a esa copa por terminar tercero en su grupo de la Libertadores, y dejó afuera a O'Higgins, Recoleta, São Paulo y Vasco da Gama.</span></li>
-        <li><b>2 dic</b><span><strong>Campeón de la Copa Argentina.</strong> 3-0 a Platense.</span></li>
-        <li><b>6 dic</b><span>Afuera del Clausura en semifinales: 0-2 con Central.</span></li>
-      </ul>
-      <table>
-        <thead><tr><th>Tabla Anual 2026</th><th class="n">Puntos</th></tr></thead>
-        <tbody>
-          <tr class="boca"><td>Boca</td><td class="n">63</td></tr>
-          <tr><td>Rosario Central</td><td class="n">62</td></tr>
-          <tr><td>Argentinos Juniors</td><td class="n">60</td></tr>
-        </tbody>
-      </table>
-      <p class="fte">Boca: 32 partidos, 17 ganados, 12 empatados y 3 perdidos; 46 goles a favor y 23 en contra (<a href="https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml" target="_blank" rel="noopener">442 Perfil</a>, 07/11). El resto: <a href="https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season" target="_blank" rel="noopener">Wikipedia</a>, <a href="https://diariopanorama.com/noticia/570168/boca-finalista-con-golazo-agonico-paredes-xeneize-se-hizo-fuerte-maracana-elimino-vasco-da-gama" target="_blank" rel="noopener">Diario Panorama</a> y las notas de cada partido en el historial.</p>
-    </section>
-
-    <section class="sec">
-      <h2>Cómo se juega cada torneo</h2>
-      <div class="reglas">
-        <details class="regla"><summary>Apertura y Clausura 2027</summary><p>Dos torneos por año, de 15 fechas cada uno. Desde 2027 no hay más zonas A y B. Los 16 mejores pasan a los playoffs. Fuente: <a href="https://www.canal26.com/deportes/2026/12/22/torneo-apertura-2027-fixture-completo-fechas-de-todos-los-partidos-y-cuando-se-juega-el-superclasico/" target="_blank" rel="noopener">Canal 26</a>.</p></details>
-        <details class="regla"><summary>Tabla Anual</summary><p>Suma los puntos de los dos torneos. En 2026, el primero fue campeón de Liga, y la tabla repartió lugares para las copas del año siguiente. Fuente: <a href="https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol" target="_blank" rel="noopener">Wikipedia</a>.</p></details>
-        <details class="regla"><summary>Copa Argentina</summary><p>Eliminación directa con 64 equipos de todas las categorías, a un partido, en cancha neutral y con penales si empatan. El campeón va a la Libertadores. Fuente: <a href="https://www.canal26.com/deportes/2026/12/22/se-sorteo-la-copa-argentina-2027-como-quedo-el-cuadro-todos-los-partidos-y-cuando-juegan-boca-y-river/" target="_blank" rel="noopener">Canal 26</a>.</p></details>
-        <details class="regla"><summary>Libertadores y Sudamericana</summary><p>Las dos copas de clubes de Sudamérica. La Libertadores es la más importante. El tercero de cada grupo de la Libertadores pasa a la Sudamericana, como le pasó a Boca en 2026.</p></details>
-      </div>
-    </section>
-
-    <section class="sec">
-      <h2>El club</h2>
-      <ul class="linea-t">
-        <li><b>Nació</b><span>El 3 de abril de 1905, en La Boca.</span></li>
-        <li><b>Cancha</b><span>Alberto J. Armando, la Bombonera.</span></li>
-        <li><b>Preside</b><span>Juan Román Riquelme (<a href="https://elgrafico.com.ar/articulo/la-jornada-esta-aqui/72599/se-realizo-el-traspaso-de-mando-y-riquelme-es-el-nuevo-presidente-de-boca" target="_blank" rel="noopener">El Gráfico</a>). Hay elecciones en 2027.</span></li>
-        <li><b>Dirige</b><span>Rodolfo Arruabarrena, en su segundo ciclo (<a href="https://www.primicias.ec/deportes/futbol/boca-juniors-posibilidad-ganar-cinco-titulos-copa-sudamericana-arruabarrena-135517/" target="_blank" rel="noopener">Primicias</a>).</span></li>
-      </ul>
-      <p class="fte">Fundación y cancha: <a href="https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors" target="_blank" rel="noopener">Wikipedia</a>.</p>
-    </section>
-  </div>
-</div>
-
-<footer>Página de un hincha, no oficial. Se revisa todas las mañanas.</footer>
-</main>
-
-<nav aria-label="Secciones"><div class="in">
-  <a href="#hoy" data-v="hoy"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg>Inicio</a>
-  <a href="#fixture" data-v="fixture"><svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M4 10.5h16M8.5 3v4M15.5 3v4"/></svg>Fixture</a>
-  <a href="#noticias" data-v="noticias"><svg viewBox="0 0 24 24"><path d="M4 5h13v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-2 2M7.5 9h6M7.5 12.5h6M7.5 16h4"/></svg>Noticias</a>
-  <a href="#plantel" data-v="plantel"><svg viewBox="0 0 24 24"><path d="M8 3.5l-5 3 2 5 2-1v10h10v-10l2 1 2-5-5-3c-.5 1.5-2 2.5-4 2.5s-3.500-1-4-2.500z"/></svg>Plantel</a>
-  <a href="#club" data-v="club"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.500 20h7M10 17h4"/></svg>Club</a>
-</div></nav>
-
 <script>
 /* ===================== DATOS (esto es lo que se actualiza) ===================== */
+const ACTUALIZADO = "2026-12-27T08:37:00-03:00"; // día y hora de la última revisión (hora argentina)
+
 // d: día · c: torneo · n: fecha o instancia · r: rival · l: L local, V visitante, N neutral · utc y lugar: cuando se confirmen
+// opcionales: tv:["canal", "link"] · fijo:true (el día se corrigió a mano) · post:true (postergado sin fecha)
 const FIXTURE = [
   {d:"2027-01-20", c:"Copa Argentina", n:"32avos de final", r:"Atenas de Río Cuarto", l:"N", nota:"Sede: San Luis o Salta"},
   {d:"2027-01-24", c:"Apertura", n:"Fecha 1", r:"Estudiantes", l:"V"},
@@ -794,7 +136,64 @@ const FIXTURE = [
 ];
 const CLASICOS = ["River","Racing","Independiente","San Lorenzo"];
 
+// Lo que todavía no se sabe del fixture: [de qué, texto]
+const FALTA_DEFINIR = [
+  ["Horarios", "Solo la Recopa Sudamericana con Palmeiras tiene hora. Las fechas del torneo son las del sorteo y el día puede moverse."],
+  ["Libertadores", "Los grupos se sortean el 17 de marzo y Boca es cabeza de serie. [Yoxeneize](https://yoxeneize.com/2026/12/18/cuando-sortea-fase-grupos-libertadores-espera-boca/), 18/12. Empieza el 6 o el 7 de abril, según [ESPN](https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17643590/libertadores-2027-bombos-para-sorteo-fase-grupos) o [La Número 12](https://lanumero12.com.ar/boca-libertadores-2027-calendario-rivales/)."],
+  ["Triangular", "La Recopa de Campeones con Central y Estudiantes se sacó de enero y no tiene fecha nueva. [Guía en La Pampa](https://guiaenlapampa.com.ar/nota/el-triangular-entre-boca-central-y-estudiantes-se-aplazo-y-sin-fecha-ya-no-sera-en-enero), 11/12."],
+  ["River", "Además de los dos de la liga, hay dos superclásicos más por la Supercopa Argentina y la Supercopa Internacional, sin fecha. [Bolavip](https://bolavip.com/ar/boca/boca-hoy-el-fixture-del-torneo-2027-y-la-copa-argentina-paredes-olimpia-de-oro-dybala-y-mas), 22/12."],
+  ["Playoffs", "El Apertura termina el 6 de junio y el Clausura, el 12 de diciembre. [Canal 26](https://www.canal26.com/deportes/2026/12/22/torneo-apertura-2027-fixture-completo-fechas-de-todos-los-partidos-y-cuando-se-juega-el-superclasico/), 22/12."]
+];
+const FIXTURE_FUENTE = "Apertura: igual en [ESPN](https://www.espn.com.ar/futbol/argentina/nota/_/id/17668263/boca-fixture-2027-apertura-clausura-partidos-resultados), [442 Perfil](https://442.perfil.com/noticias/futbol/el-camino-de-boca-en-2027-fixture-completo-del-apertura-y-clausura-rival-de-la-copa-argentina-y-los-superclasicos.phtml), Canal 26 y [VAVEL](https://www.vavel.com/ar/futbol-argentino/2026/12/22/bocajuniors/1284939-se-sorteo-la-liga-profesional-el-calendario-de-boca-para-la-temporada-2027.html) (22/12). Clausura: las fechas completas solo las publicó 442 Perfil; la de River también la dan ESPN y VAVEL. En la fecha 16, 442 dice solo \"Gimnasia\": deduzco que es el de La Plata, porque el de Mendoza figura en la 29. Recopa Sudamericana: [La Gaceta](https://www.lagaceta.com.ar/nota/1167450/deportes/bocapalmeiras-recopa-sudamericana-conmebol-confirmo-fechas-horarios.html) y [MDZ](https://www.mdzol.com/deportes/2026/12/17/conmebol-anuncio-los-dias-y-horarios-para-la-recopa-sudamericana-entre-boca-y-palmeiras-2002984.html) (17/12). Copa Argentina: [La Número 12](https://lanumero12.com.ar/boca-atenas-de-rio-cuarto-copa-argentina-2027/) y [Minuto Uno](https://www.minutouno.com/deportes/la-confesion-del-tecnico-atenas-rio-cuarto-que-enfrentara-boca-la-copa-argentina-n6359144).";
+
+// Partidos jugados, el más nuevo arriba. torneo: "Copa Argentina, final" · local/gl/visitante/gv: como se leen · l: L local, V visitante, N neutral
+// res: g, e o p (sin contar penales) · pen:"4-3" si hubo penales (primero los de Boca) · titulo: solo si salió campeón
+// corto: una línea para Inicio (opcional) · detalle: [título, texto] · fuente: [nombre, link, aclaración opcional]
+const JUGADOS = [
+  {d:"2026-12-06", torneo:"Torneo Clausura, semifinal", local:"Rosario Central", gl:2, visitante:"Boca", gv:0, l:"V", res:"p",
+   corto:"Goles de Di María, de penal, y Pizarro.",
+   detalle:[["Goles", "Di María (11', de penal, por una falta de Montero a Copetti que marcó el VAR) y Vicente Pizarro (5' del segundo tiempo, después de un mal despeje de Ayrton Costa)."],
+     ["Cancha", "Gigante de Arroyito, Rosario. Árbitro: Facundo Tello."],
+     ["Qué fue", "Boca quedó afuera del Clausura y terminó su temporada oficial con 3 títulos: Liga, Sudamericana y Copa Argentina. Central pasó a la final, con River."]],
+   fuente:[["C5N", "https://www.c5n.com/deportes/rosario-central-boca-semifinal-torneo-clausura-vivo-resultado-goles-resumen-6-diciembre-2026", "minuto a minuto, 07/12"],
+     ["Noticias Argentinas", "https://noticiasargentinas.com/deportes/torneo-clausura--boca--que-va-por-la-quintuple-corona--visita-a-rosario-central-por-un-lugar-en-la-final_a6b13fed0201e707c67136b89"]]},
+  {d:"2026-12-02", torneo:"Copa Argentina, final", local:"Boca", gl:3, visitante:"Platense", gv:0, l:"N", res:"g", titulo:"Campeón",
+   detalle:[["Goles", "Villa (19'), Velasco (81') y Bareiro (94')."],
+     ["Cancha", "Estadio Madre de Ciudades, Santiago del Estero."],
+     ["Qué fue", "Tercer título del año, después de la Liga y la Sudamericana. Es el título número 77 de su historia. A Platense lo dirige Martín Palermo."]],
+   fuente:[["La Nación", "https://www.lanacion.com.ar/deportes/futbol/asi-quedo-la-tabla-historica-de-campeones-del-futbol-argentino-tras-el-titulo-de-boca-en-la-copa-nid02122026/", "02/12"],
+     ["Infobae", "https://www.infobae.com/deportes/2026/11/25/se-confirmo-la-sede-hora-y-fecha-de-la-final-de-la-copa-argentina-entre-boca-juniors-y-platense-cuantos-millones-recibira-el-campeon/", "cancha"],
+     ["442", "https://442.perfil.com/noticias/futbol/martin-palermo-llevo-a-platense-a-la-final-de-la-copa-argentina-y-palpito-un-posible-cruce-con-boca.phtml", "Palermo"]]},
+  {d:"2026-11-29", torneo:"Clausura, cuartos de final", local:"Boca", gl:1, visitante:"Gimnasia", gv:0, l:"L", res:"g",
+   detalle:[["Goles", "Enner Valencia, en el alargue. Habían terminado 0-0 en los 90."],
+     ["Cancha", "La Bombonera."]],
+   fuente:[["El Litoral", "https://www.ellitoral.com/deportes/boca-gimnasialaplata-ennervalencia-torneoclausura2026-labombonera-rodolfoarruabarrena-nelsoninsfran-alvaromontero_0_RPigqgdNIm.html"],
+     ["La Nación", "https://es-us.noticias.yahoo.com/deportes/cuadro-semifinales-torneo-clausura-2026-020253631.html"]]},
+  {d:"2026-11-25", torneo:"Clausura, octavos de final", local:"Boca", gl:2, visitante:"Independiente Rivadavia", gv:0, l:"L", res:"g",
+   detalle:[["Goles", "Paredes y Merentiel."],
+     ["Cancha", "La Bombonera."]],
+   fuente:[["Elonce", "https://www.elonce.com/deportes/con-gol-de-paredes-boca-le-gana-a-independiente-rivadavia-en-la-bombonera.htm"],
+     ["Bolavip", "https://bolavip.com/ar/futbolargentino/boca-vs-independiente-rivadavia-en-vivo-y-online-por-los-octavos-del-torneo-clausura-2026-minuto-a-minuto"]]},
+  {d:"2026-11-21", torneo:"Copa Sudamericana, final", local:"Boca", gl:2, visitante:"Atlético Mineiro", gv:0, l:"N", res:"g", titulo:"Campeón de la Sudamericana",
+   detalle:[["Goles", "Ascacíbar en el primer tiempo y Merentiel en el segundo."],
+     ["Cancha", "Estadio Metropolitano Roberto Meléndez, Barranquilla (Colombia)."],
+     ["Qué fue", "Boca volvió a ganar un título internacional después de 18 años."]],
+   fuente:[["El Cronista", "https://www.cronista.com/deportes/boca-campeon-de-la-sudamericana-vencio-a-atletico-mineiro-y-corto-una-sequia-internacional-de-18-anos/", "22/11"],
+     ["SI", "https://www.si.com/mx/internacional/boca-es-campeon-de-la-copa-sudamericana-tras-vencer-2-0-al-atletico-mineiro"]]},
+  {d:"2026-11-14", torneo:"Copa Argentina, semifinal", local:"Boca", gl:3, visitante:"Banfield", gv:0, l:"N", res:"g",
+   detalle:[["Cancha", "Mendoza."],
+     ["Dato", "Gol de Lozano; gol y asistencia de Villa."]],
+   fuente:[["Bolavip", "https://bolavip.com/ar/copa-argentina/boca-vs-banfield-semifinal-copa-argentina-minuto-a-minuto-resumen-goles"],
+     ["Diario Panorama", "https://diariopanorama.com/noticia/569991/copa-argentina-confirmaron-donde-se-jugara-semifinal-entre-boca-banfield-cuando-sera-partido"]]},
+  {d:"2026-11-07", torneo:"Torneo Clausura", local:"Boca", gl:1, visitante:"Defensa y Justicia", gv:0, l:"L", res:"g", titulo:"Campeón de Liga",
+   detalle:[["Goles", "Enner Valencia, en el minuto 6 de descuento."],
+     ["Qué fue", "Con ese triunfo ganó la Tabla Anual 2026 y fue campeón de Liga."]],
+   fuente:[["C5N", "https://www.c5n.com/deportes/liga-profesional-campeon-tabla-anual-boca-argentinos-rosario-central-sabado-7-noviembre-2026"],
+     ["442 Perfil", "https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml", "07/11"]]}
+];
+
 // est + tono: "si" (firme), "casi" (en marcha), "no" (se cayó o está trabado), "" (neutro)
+// fir (opcional): qué tan firme es, de 1 a 4 (1 versión, 2 negociando, 3 casi cerrado, 4 confirmado). Si no está, la app lo deduce de est y tono.
 const NOTAS = [
   {cat:"mercado", f:"26/12", est:"Se espera otra oferta", tono:"casi", t:"Boca le puso precio a Merentiel: 8 millones",
    x:"Quiere ocho millones de dólares limpios. Ya rechazó unos 4 millones de México: la mayoría de los medios dice que fue Tigres y El Liberal nombra al América. Tiene contrato hasta diciembre de 2027.",
@@ -854,7 +253,7 @@ const MERCADO = {
     {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Tire y afloje", tono:"casi", x:"Boca ofrece US$ 4 millones, sin jugadores. Estudiantes quiere además a Milton Giménez.", s:"pbh"},
     {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Argentinos pide US$ 7 millones y Boca quiere pagar menos.", s:"pbh"},
     {j:"Mateo Del Blanco", de:"Lateral izquierdo, Estrasburgo", est:"Negociando", tono:"casi", x:"Boca lo quiere a préstamo. Falta el sí del club francés.", s:"uno"},
-    {j:"Rodolfo Rotondi", de:"Extremo izquierdo, Cruz Azul", est:"Alternativa", tono:"", x:"Sería el plan B si no sale Palacios. Sin oferta; la cláusula rondaría los US$ 11 millones.", s:"rot"},
+    {j:"Carlos Rotondi", de:"Extremo izquierdo, Cruz Azul", est:"Alternativa", tono:"", x:"Sería el plan B si no sale Palacios. Sin oferta; la cláusula rondaría los US$ 11 millones.", s:"rot"},
     {j:"Matías Galarza", de:"Mediocampista, Talleres", est:"Trabado", tono:"no", x:"Talleres reclama primero una deuda por Pavón.", s:"lib"}
   ],
   salen: [
@@ -870,9 +269,7 @@ const MERCADO = {
     {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Tiene precio", tono:"casi", x:"Boca rechazó unos US$ 4 millones de México y pide 8 limpios.", s:"lib8"}
   ]
 };
-/* =================== FIN DE DATOS =================== */
 
-const ESPN = q => "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(q + " Boca Juniors 2026");
 const P = [
   // [num, nombre, puesto, edad, país, dato]
   [1,"Álvaro Montero","ARQ",31,"Colombia","Llegó en julio desde Vélez"],
@@ -881,7 +278,7 @@ const P = [
   [2,"Lautaro Di Lollo","DEF",22,"Argentina",""],
   [3,"Lautaro Blanco","DEF",27,"Argentina",""],
   [4,"Nicolás Figal","DEF",32,"Argentina",""],
-  [17,"Leandro Lozano","DEF",27,"Uruguay","Gol en la semi vs Banfield"],
+  [17,"Leandro Lozano","DEF",28,"Uruguay","Gol en la semi vs Banfield"],
   [24,"Dylan Gorosito","DEF",20,"Argentina",""],
   [26,"Marco Pellegrino","DEF",24,"Argentina",""],
   [32,"Ayrton Costa","DEF",27,"Argentina",""],
@@ -892,7 +289,7 @@ const P = [
   [7,"Carlos Palacios","MED",26,"Chile",""],
   [8,"Tomás Belmonte","MED",28,"Argentina",""],
   [10,"Tomás Aranda","MED",19,"Argentina",""],
-  [15,"Williams Alarcón","MED",25,"Chile",""],
+  [15,"Williams Alarcón","MED",26,"Chile",""],
   [18,"Milton Delgado","MED",21,"Argentina",""],
   [20,"Alan Velasco","MED",24,"Argentina",""],
   [23,"Camilo Rey Domenech","MED",20,"Argentina",""],
@@ -906,540 +303,109 @@ const P = [
   [16,"Miguel Merentiel","DEL",30,"Uruguay","Gol en la final de la Sudamericana (21/11)"],
   [19,"Leonel Flores","DEL",19,"Argentina",""],
   [22,"Sebastián Villa","DEL",30,"Colombia","Gol y asistencia en la semi vs Banfield"],
-  [28,"Adam Bareiro","DEL",30,"Paraguay","Vuelve tras 6 meses lesionado"],
+  [28,"Adam Bareiro","DEL",30,"Paraguay","Gol en la final de la Copa Argentina (02/12)"],
   [44,"Rodrigo Bacidalupe","DEL",19,"Argentina",""]
 ];
-const FOTO = {12:177230,30:5903,1:2481,3:289444,32:288750,2:369412,4:6082,24:414484,42:560376,17:51332,26:212842,46:606034,15:11424,10:510587,25:26305,6:1484,8:6209,40:628475,27:5791,7:11463,18:459876,5:271,23:414378,53:492746,20:6092,11:2521,44:560377,28:35551,19:510586,9:59229,16:6327,13:35533,22:2494};
-function cami(p){
-  const id = FOTO[p[0]];
-  if (!id) return `<div class="cami" aria-hidden="true"><b>${p[0]}</b></div>`;
-  return `<div class="cami foto"><img src="https://media.api-sports.io/football/players/${id}.png" alt="Foto de ${esc(p[1])}" loading="lazy" onerror="this.parentNode.classList.remove('foto');this.remove()"><b>${p[0]}</b></div>`;
-}
-const NOM = {ARQ:"Arqueros",DEF:"Defensores",MED:"Mediocampistas",DEL:"Delanteros"};
-const PUESTO1 = {ARQ:"Arquero",DEF:"Defensor",MED:"Mediocampista",DEL:"Delantero"};
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Foto de cada jugador, nombre: id de api-sports (ver "Llega un refuerzo")
+const FOTO = {"Leandro Brey":177230, "Javier García":5903, "Álvaro Montero":2481, "Lautaro Blanco":289444, "Ayrton Costa":288750, "Lautaro Di Lollo":369412, "Nicolás Figal":6082, "Dylan Gorosito":414484, "Facundo Herrera":560376, "Leandro Lozano":51332, "Marco Pellegrino":212842, "Matías Satas":606034, "Williams Alarcón":11424, "Tomás Aranda":510587, "Santiago Ascacíbar":26305, "Rodrigo Battaglia":1484, "Tomás Belmonte":6209, "Lautaro Bianco":628475, "Malcom Braida":5791, "Carlos Palacios":11463, "Milton Delgado":459876, "Leandro Paredes":271, "Camilo Rey Domenech":414378, "Joaquín Ruiz":492746, "Alan Velasco":6092, "Ángel Romero":2521, "Rodrigo Bacidalupe":560377, "Adam Bareiro":35551, "Leonel Flores":510586, "Milton Giménez":59229, "Miguel Merentiel":6327, "Enner Valencia":35533, "Sebastián Villa":2494};
+const PLANTEL_INFO = {dt:"Rodolfo Arruabarrena", vuelta:{hasta:"2027-01-02", texto:"Vuelven a entrenar el 2 de enero ([Bolavip](https://bolavip.com/ar/boca/boca-hoy-el-fixture-del-torneo-2027-y-la-copa-argentina-paredes-olimpia-de-oro-dybala-y-mas), 22/12)."},
+  fuente:"Es el plantel con el que terminó 2026. Número y puesto: [Revista Solo Boca](https://revistasoloboca.com.ar/plantel/). Edad y país: [ESPN](https://www.espn.com/soccer/team/squad/_/id/5/league/CONMEBOL.LIBERTADORES/season/2026)."};
 
-const porNum = n => P.find(p => p[0] === n);
-const sinTilde = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-let filtro = "todos";
-function pintarPlantel(){
-  const cont = document.getElementById("plantel");
-  const q = sinTilde((document.getElementById("buscar") || {}).value || "").trim();
-  let html = "";
-  for (const g of ["ARQ","DEF","MED","DEL"]){
-    if (!q && filtro !== "todos" && filtro !== g) continue;
-    const js = P.filter(p => p[2] === g && (!q || sinTilde(p[1]).includes(q) || String(p[0]) === q)).sort((a,b) => a[0]-b[0]);
-    if (!js.length) continue;
-    html += `<div class="grupo">${NOM[g]}</div><div class="grid">` + js.map(p => `
-      <button type="button" class="jug" data-n="${p[0]}">
-        ${cami(p)}
-        <span class="nom">${esc(p[1])}</span>
-        <div class="dat">${p[3] ? p[3] + " años, " : ""}${esc(p[4])}</div>
-        ${(m => m ? `<span class="tag">${esc(m.est)}</span>` : "")(MERCADO.salen.find(m => m.camiseta === p[0]))}
-      </button>`).join("") + `</div>`;
-  }
-  cont.innerHTML = html || '<p class="vacio">No encontré a nadie con ese nombre.</p>';
-}
-document.querySelectorAll("#pl-filtros .chip").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll("#pl-filtros .chip").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
-  filtro = b.dataset.f; pintarPlantel();
-}));
-document.getElementById("buscar").addEventListener("input", pintarPlantel);
-pintarPlantel();
-
-// Ficha del jugador (hoja que sube desde abajo)
-function ficha(n){
-  const p = porNum(n); if (!p) return;
-  const v = document.createElement("div"); v.className = "velo";
-  v.innerHTML = `<div class="hoja" role="dialog" aria-modal="true" aria-label="Ficha de ${esc(p[1])}">
-    <div class="asa"></div>${cami(p)}<h3>${esc(p[1])}</h3>
-    <div class="fila"><span class="pill">${PUESTO1[p[2]]}</span><span class="pill">Camiseta ${p[0]}</span>${p[3] ? `<span class="pill">${p[3]} años</span>` : ""}<span class="pill">${esc(p[4])}</span></div>
-    ${(m => m ? `<p><b>${esc(m.est)}.</b> ${esc(m.x)}</p><p class="fte">${link(...MF[m.s])}</p>` : "")(MERCADO.salen.find(m => m.camiseta === p[0]))}
-    ${p[5] ? `<p class="sub">${esc(p[5])}</p>` : ""}
-    <a class="link" href="${ESPN(p[1])}" target="_blank" rel="noopener">Ver más fotos en Google</a>
-    <button class="btn" type="button">Cerrar</button></div>`;
-  const cerrar = () => { v.remove(); if (!document.querySelector(".velo")) document.documentElement.style.overflow = ""; document.removeEventListener("keydown", tecla); window.removeEventListener("hashchange", cerrar); };
-  const tecla = e => { if (e.key === "Escape" && document.querySelector(".velo:last-of-type") === v) cerrar(); };
-  v.addEventListener("click", e => { if (e.target === v || e.target.classList.contains("btn")) cerrar(); });
-  document.addEventListener("keydown", tecla);
-  window.addEventListener("hashchange", cerrar);
-  document.documentElement.style.overflow = "hidden";
-  document.body.appendChild(v);
-  v.querySelector(".btn").focus();
-}
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-n]");
-  if (b && b.dataset.n !== "0") ficha(+b.dataset.n);
-});
-
-// Juego "¿Quién es?"
-let ok = 0, tot = 0, actual = null, resp = false;
-function mezclar(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
-function nueva(){
-  resp = false;
-  actual = P[Math.floor(Math.random()*P.length)];
-  document.getElementById("j-cami").innerHTML = cami(actual);
-  document.getElementById("j-pista").textContent = `${PUESTO1[actual[2]]}, ${actual[4]}${actual[3] ? ", " + actual[3] + " años" : ""}`;
-  const mismos = P.filter(p => p !== actual && p[2] === actual[2]);
-  const otros = mezclar(mismos.length >= 3 ? mismos : P.filter(p => p !== actual)).slice(0,3);
-  const ops = mezclar([actual, ...otros]);
-  const box = document.getElementById("j-ops");
-  box.innerHTML = "";
-  ops.forEach(p => {
-    const b = document.createElement("button");
-    b.className = "op"; b.type = "button"; b.textContent = p[1];
-    b.addEventListener("click", () => {
-      if (resp) return; resp = true; tot++;
-      if (p === actual){ ok++; b.classList.add("bien"); }
-      else { b.classList.add("mal"); [...box.children].find(x => x.textContent === actual[1]).classList.add("bien"); }
-      document.getElementById("j-score").textContent = `Aciertos: ${ok} de ${tot}`;
-      document.getElementById("j-pista").textContent = `Es ${actual[1]}, camiseta ${actual[0]}.` + (actual[5] ? " " + actual[5] + "." : "");
-    });
-    box.appendChild(b);
-  });
-}
-document.getElementById("j-sig").addEventListener("click", nueva);
-nueva();
-
-const $ = id => document.getElementById(id);
-const link = (n, u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`;
-const HOY = () => new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-const dia = d => new Date(d + "T12:00:00Z");
-const enUTC = (d, o) => dia(d).toLocaleDateString("es-AR", {timeZone:"UTC", ...o});
-const cond = p => p.l === "L" ? "Local" : p.l === "V" ? "Visitante" : "Neutral";
-const cruce = p => p.l === "V" ? `${p.r} vs Boca` : `Boca vs ${p.r}`;
-const horaAR = p => p.utc ? new Date(p.utc).toLocaleTimeString("es-AR",{timeZone:"America/Argentina/Buenos_Aires",hour:"2-digit",minute:"2-digit",hour12:false}) : "";
-
-// Escudos: las direcciones llegan junto con los titulares y el dibujo es de ESPN. Si un club no está, quedan sus iniciales.
-const norm = t => sinTilde(t).replace(/\(.*?\)/g, m => m).replace(/[^a-z0-9() ]/g,"").trim();
-const IDS = {river:16, "rosario central":17};
-const OTROS = {river:"river plate", racing:"racing club", estudiantes:"estudiantes de la plata", talleres:"talleres (cordoba)", velez:"velez sarsfield", newells:"newells old boys", "godoy cruz":"godoy cruz antonio tomba", argentinos:"argentinos juniors", "gimnasia (lp)":"gimnasia la plata", "gimnasia (mendoza)":"gimnasia (mendoza)", sarmiento:"sarmiento (junin)", "central cordoba":"central cordoba (santiago del estero)", union:"union (santa fe)", belgrano:"belgrano (cordoba)", instituto:"instituto (cordoba)"};
-let ESC = {};
-function urlEsc(r){ const k = norm(r); return ESC[k] || (OTROS[k] && ESC[OTROS[k]]) || (IDS[k] ? `https://a.espncdn.com/i/teamlogos/soccer/500/${IDS[k]}.png` : ""); }
-const iniciales = r => { const w = r.replace(/\(.*\)/,"").trim().split(/\s+/).filter(x => !/^(de|y|del)$/i.test(x)); return (w.length > 1 ? w.slice(0,3).map(x => x[0]).join("") : w[0].slice(0,3)).toUpperCase(); };
-function escudo(r){
-  const u = urlEsc(r), i = esc(iniciales(r));
-  return `<span class="esc${u ? " foto" : ""}" data-esc="${esc(r)}" aria-hidden="true">${u ? `<img src="${esc(u)}" alt="" loading="lazy" data-i="${i}" onerror="this.parentNode.classList.remove('foto');this.replaceWith(this.dataset.i)">` : i}</span>`;
-}
-function usarEscudos(e){
-  ESC = {}; for (const k in e) if (/^https:\/\/a\.espncdn\.com\//.test(e[k])) ESC[norm(k)] = e[k];
-  document.querySelectorAll(".esc[data-esc]:not(.foto)").forEach(s => { if (urlEsc(s.dataset.esc)) s.outerHTML = escudo(s.dataset.esc); });
-}
-
-// ---------- Fixture ----------
-const jugadosSet = new Set([...document.querySelectorAll("#historial-lista [data-jugado]")].map(x => x.dataset.jugado));
-const pendientes = () => FIXTURE.filter(p => p.d >= HOY() && !jugadosSet.has(p.d.replace(/-/g,"")));
-function filaPartido(p, conMes){
-  const sup = p.r === "River", cl = CLASICOS.includes(p.r);
-  const cuando = horaAR(p) ? horaAR(p) + " h" : "";
-  return `<div class="pt${sup ? " super" : ""}"><div class="dia"><small>${conMes === true ? enUTC(p.d,{month:"short"}).replace(".","") : enUTC(p.d,{weekday:"short"}).replace(".","")}</small><b>${+p.d.slice(8)}</b></div>${escudo(p.r)}
-    <div><strong>${sup ? "Superclásico" : esc(p.r)}</strong><span class="det">${esc(p.c)}, ${esc(p.n.toLowerCase())}${cl && !sup ? ". Clásico" : ""}${sup ? (p.l === "L" ? ". En la Bombonera" : ". En el Monumental") : ""}${p.nota ? ". " + esc(p.nota) : ""}</span></div>
-    <span class="cond${p.l === "L" ? " loc" : ""}">${cond(p)}${cuando ? "<br>" + cuando : ""}</span></div>`;
-}
-let fx = "todo";
-function pintarFixture(){
-  const ps = pendientes().filter(p => fx === "todo" || p.c.startsWith(fx) || (fx === "Copa" && /copa/i.test(p.c)) || (fx === "clasicos" && CLASICOS.includes(p.r)) || (fx === "local" && p.l === "L"));
-  let mes = "", h = "";
-  for (const p of ps){
-    const m = p.d.slice(0,7);
-    if (m !== mes){ if (mes) h += "</div>"; h += `<div class="grupo-mes"><div class="mes">${enUTC(p.d,{month:"long"})}</div>`; mes = m; }
-    h += filaPartido(p);
-  }
-  $("fx-lista").innerHTML = h ? h + "</div>" : '<p class="vacio">No quedan partidos de este tipo.</p>';
-}
-$("fx-filtros").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; marcar($("fx-filtros"), b); fx = b.dataset.fx; pintarFixture(); });
-function marcar(g, b){ g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false")); }
-function segmento(s){
-  document.querySelectorAll("[data-seg]").forEach(b => b.setAttribute("aria-pressed", b.dataset.seg === s ? "true" : "false"));
-  $("fx-proximos").hidden = s !== "proximos"; $("fx-jugados").hidden = s !== "jugados";
-}
-document.querySelectorAll("[data-seg]").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", b.dataset.seg === "jugados" ? "#historial" : "#fixture"); segmento(b.dataset.seg); }));
-
-// ---------- Inicio ----------
-(function(){
-  const ps = pendientes(), p = ps[0], sec = $("prox");
-  if (p){
-    const boca = `<span class="esc boca" role="img" aria-label="Boca"><img alt="" src="${document.querySelector(".escudo").src}"></span>`;
-    const a = p.l === "V" ? escudo(p.r) : boca, b = p.l === "V" ? boca : escudo(p.r);
-    const faltan = Math.round((dia(p.d) - dia(HOY())) / 864e5);
-    const falta = faltan === 0 ? "Es hoy" : faltan === 1 ? "Es mañana" : `Faltan ${faltan} días`;
-    const lugar = p.lugar || (p.l === "L" ? "La Bombonera" : p.nota || "");
-    sec.innerHTML = `<p class="prox-kick" id="prox-kick">Próximo partido</p><p class="prox-comp">${esc(p.c)}, ${esc(p.n.toLowerCase())}</p>
-      <div class="franja"><div class="franja-in">${a}<div class="fecha-g"><span>${+p.d.slice(8)}</span><small>${enUTC(p.d,{month:"long"})}</small></div>${b}</div></div>
-      <p class="equipos">${esc(cruce(p))}</p>
-      <p class="cuando"><span class="falta">${falta}.</span> ${enUTC(p.d,{weekday:"long"}).replace(/^./, c => c.toUpperCase())}${horaAR(p) ? ", " + horaAR(p) + " h (Argentina)" : ", horario a confirmar"}.${lugar ? " " + esc(lugar) + "." : ""}</p>
-      ${p.utc ? `<div class="horas" data-utc="${esc(p.utc)}" data-tit="${esc(cruce(p) + " (" + p.c + ")")}" data-lugar="${esc(lugar)}"><span class="hora">Argentina ${horaAR(p)}</span></div>` : ""}
-      <div id="cuenta" aria-live="off" hidden></div>`;
-    sec.hidden = false;
-  }
-  $("proximos").innerHTML = ps.slice(1,6).map(p => filaPartido(p, true)).join("") || '<p class="vacio">Todavía no hay más partidos confirmados.</p>';
-  const COPA = [
-    '<path d="M18 8h36v26a18 18 0 0 1-36 0z"/><path d="M18 14H6v8a14 14 0 0 0 14 14M54 14h12v8a14 14 0 0 1-14 14" fill="none" stroke="#002a7a" stroke-width="5"/><path d="M32 50h8v16h-8zM20 66h32v8H20zM14 74h44v12H14z"/><path d="M25 14h5v20a10 10 0 0 0 3 7 14 14 0 0 1-8-13z" fill="#ffc423" opacity=".55"/>',
-    '<path d="M22 4h28l-4 34c-1 9-5 14-10 14s-9-5-10-14z"/><path d="M33 50h6l3 16H30z"/><path d="M18 66h36v8H18zM12 74h48v12H12z"/><path d="M28 10h5l2 28c-3-2-4-5-4-8z" fill="#ffc423" opacity=".55"/>',
-    '<circle cx="36" cy="18" r="15"/><path d="M22 28c2 14 8 16 8 30h12c0-14 6-16 8-30z"/><path d="M22 58h28v8H22zM16 66h40v20H16z"/><path d="M27 12a11 11 0 0 1 8-6v5a7 7 0 0 0-4 4z" fill="#ffc423" opacity=".55"/>'];
-  $("copas26").innerHTML = [["Liga","Tabla Anual, 7 de noviembre"],["Sudamericana","2-0 a Mineiro, 21 de noviembre"],["Copa Argentina","3-0 a Platense, 2 de diciembre"]]
-    .map(([t, x], i) => `<li><svg viewBox="0 0 72 88" fill="#002a7a" aria-hidden="true">${COPA[i]}</svg><b>${t}</b>${x}</li>`).join("");
-})();
-
-// ---------- Noticias ----------
-const CAT = {mercado:"Mercado", club:"Plata y obras", politica:"Política", polemica:"Puteríos", equipo:"Equipo"};
-const notaHTML = (n, i) => `<article class="nota${i === 0 ? " uno" : ""}"><div class="nota-k"><span class="tag ${n.tono}">${esc(n.est)}</span>${CAT[n.cat]}, ${n.f}</div><h3>${esc(n.t)}</h3>${n.x ? `<p>${esc(n.x)}</p>` : ""}<p class="fte">${n.s.map(s => link(...s)).join(", ")}</p></article>`;
-let nt = "todo", feed = [], cuantos = 12, todas = false;
-function hace(t){ const m = Math.max(1, Math.round((Date.now() - new Date(t)) / 6e4)); return m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m/60)} h` : `hace ${Math.round(m/1440)} ${Math.round(m/1440) === 1 ? "día" : "días"}`; }
-function pintarNotas(){
-  const va = n => nt === "todo" || n.cat === nt;
-  const ns = NOTAS.filter(va), corta = !todas && ns.length > 6;
-  $("notas-mas").hidden = !corta;
-  $("notas").innerHTML = (corta ? ns.slice(0,5) : ns).map(notaHTML).join("") || '<p class="vacio">Nada importante por ahora.</p>';
-  $("sec-mercado").hidden = nt !== "todo" && nt !== "mercado";
-  const f = feed.filter(va);
-  $("feed").innerHTML = f.slice(0, cuantos).map(n => `<a class="titular" href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}<small>${esc(n.m)}, ${hace(n.f)}</small></a>`).join("")
-    || `<p class="sub">${feed.length ? "No hay titulares recientes de este tema." : "No pude traer los titulares. Probá de nuevo cuando tengas señal."}</p>`;
-  $("feed-mas").hidden = f.length <= cuantos;
-}
-$("notas-inicio").innerHTML = NOTAS.slice(0,3).map(notaHTML).join("");
-$("nt-filtros").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; marcar($("nt-filtros"), b); nt = b.dataset.nt; cuantos = 12; pintarNotas(); });
-$("notas-mas").addEventListener("click", () => { todas = true; pintarNotas(); });
-$("feed-mas").addEventListener("click", () => { cuantos += 15; pintarNotas(); });
-$("mercado").innerHTML = [["Pueden llegar", MERCADO.llegan], ["Pueden irse", MERCADO.salen]].map(([t, l]) => `<div><h3>${t}</h3>${l.map(p => `<div class="pase"><strong>${esc(p.j)}</strong><span class="tag ${p.tono}">${esc(p.est)}</span><span class="det">${esc(p.de)}. ${esc(p.x)} ${link(...MF[p.s])}</span></div>`).join("")}</div>`).join("");
-// Los titulares los junta GitHub varias veces por día y los deja en la rama "datos"
-const FEED = "https://raw.githubusercontent.com/franbrusa/BOCA/datos/noticias.json";
-function usarFeed(j){
-  if (!j || !Array.isArray(j.n)) return false;
-  feed = j.n.filter(n => n && /^https?:/.test(n.u) && n.t && CAT[n.cat]);
-  $("feed-act").textContent = `Se juntan solos, varias veces por día. Última vuelta: ${hace(j.t)}.`;
-  if (j.e) usarEscudos(j.e);
-  pintarNotas(); return true;
-}
-async function traerFeed(){
-  const j = await jget(FEED + "?v=" + Math.floor(Date.now()/3e5));
-  if (usarFeed(j)) try { localStorage.setItem("feed", JSON.stringify(j)); } catch(e){}
-  else if (!feed.length) pintarNotas();
-}
-try { usarFeed(JSON.parse(localStorage.getItem("feed"))); } catch(e){}
-pintarFixture();
-
-// Hora del celu, agendar y cuenta regresiva
-const fmtH = d => d.toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit",hour12:false});
-const zona = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e){ return ""; } })();
-const zonaCorta = zona.includes("Argentina") ? "" : (zona.split("/").pop() || "").replace(/_/g," ");
-function ics(t, tit, lugar){
-  const f = d => d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
-  const a = new Date(t), b = new Date(a.getTime() + 2*3600e3);
-  const txt = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Boca//ES","BEGIN:VEVENT","UID:" + f(a) + "@tablero-boca","DTSTAMP:" + f(new Date()),"DTSTART:" + f(a),"DTEND:" + f(b),"SUMMARY:" + tit,"LOCATION:" + lugar,"BEGIN:VALARM","TRIGGER:-PT1H","ACTION:DISPLAY","DESCRIPTION:" + tit,"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
-  return "data:text/calendar;charset=utf-8," + encodeURIComponent(txt);
-}
-document.querySelectorAll(".horas[data-utc]").forEach(h => {
-  const d = new Date(h.dataset.utc);
-  const yaEsta = [...h.querySelectorAll(".hora")].some(x => x.textContent.endsWith(fmtH(d)));
-  if (zonaCorta && !yaEsta){
-    const s = document.createElement("span"); s.className = "hora tuya";
-    s.textContent = "Tu hora " + fmtH(d); h.prepend(s);
-  }
-  if (d > new Date()){
-    const a = document.createElement("a"); a.className = "agendar";
-    a.href = ics(h.dataset.utc, h.dataset.tit, h.dataset.lugar);
-    a.download = "boca.ics"; a.textContent = "+ Agendar en el calendario";
-    h.after(a);
-  }
-});
-const PARTIDOS = [...new Set([...document.querySelectorAll(".horas[data-utc]")].map(h => h.dataset.utc + "|" + h.dataset.tit + "|" + (h.dataset.lugar || "")))]
-  .map(x => { const [t, tit, lugar] = x.split("|"); return {t: new Date(t), tit, lugar}; }).sort((a,b) => a.t - b.t);
-function cuenta(){
-  const el = document.getElementById("cuenta"), sec = document.getElementById("prox"); if (!el || !sec) return;
-  const h = sec.querySelector(".horas[data-utc]"), t = h ? new Date(h.dataset.utc) : null;
-  const hoyVisible = !document.getElementById("partido").hidden;
-  if (!t || t <= new Date() || hoyVisible){
-    el.hidden = true;
-    if (t && Date.now() - t > 2.5*36e5){ sec.classList.add("jugado"); document.getElementById("prox-kick").textContent = "Ya se jugó, falta cargar el resultado"; }
-    else if (t && t <= new Date()) document.getElementById("prox-kick").textContent = "Se está jugando";
-    else if (hoyVisible) document.getElementById("prox-kick").textContent = "Hoy juega Boca";
-    return;
-  }
-  let ms = t - new Date();
-  const dd = Math.floor(ms/864e5); ms -= dd*864e5;
-  const hh = Math.floor(ms/36e5); ms -= hh*36e5;
-  const mm = Math.floor(ms/6e4);
-  el.hidden = false;
-  el.innerHTML = `<div class="cuenta" role="img" aria-label="Faltan ${dd} días, ${hh} horas y ${mm} minutos"><div><b>${dd}</b><span>${dd === 1 ? "día" : "días"}</span></div><div><b>${hh}</b><span>${hh === 1 ? "hora" : "horas"}</span></div><div><b>${mm}</b><span>min</span></div></div>`;
-}
-cuenta(); setInterval(cuenta, 30000);
-// ---------- ESPN: partido de hoy, marcador en vivo y formaciones ----------
-// El celu le pide los datos a ESPN (resultado, titulares, suplentes, cambios, goles y tarjetas).
-// Si ESPN no contesta, la página deja un link para verlo allá.
-const LIGAS = ["arg.1","arg.copa","conmebol.sudamericana","conmebol.libertadores","conmebol.recopa"];
-const ESPN_API = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
-const ESPN_BOCA = "https://www.espn.com/soccer/team/_/id/5";
-const ymd = (t, tz) => new Intl.DateTimeFormat("en-CA",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(t).replace(/-/g,"");
-const fechaESPN = t => ymd(t, "America/New_York");
-const hoyAR = () => ymd(new Date(), "America/Argentina/Buenos_Aires");
-function jget(u){ return fetch(u, {cache:"no-store"}).then(r => r.ok ? r.json() : null).catch(() => null); }
-const ligaDe = {};
-async function eventoBoca(fecha, cerca){
-  const ligas = ligaDe[fecha] ? [ligaDe[fecha]] : LIGAS;
-  const res = await Promise.all(ligas.map(l => jget(`${ESPN_API}${l}/scoreboard?dates=${fecha}`).then(j => ({l, j}))));
-  for (const {l, j} of res){
-    const ev = ((j && j.events) || []).find(e => /boca juniors/i.test(e.name || "") && (!cerca || Math.abs(new Date(e.date) - cerca) < 6*36e5));
-    if (ev){ ligaDe[fecha] = l; return {ev, liga: l}; }
-  }
-  return null;
-}
-const resumen = (liga, id) => jget(`${ESPN_API}${liga}/summary?event=${id}`);
-const linkESPN = ev => (ev && ev.links && ev.links[0] && ev.links[0].href) || ESPN_BOCA;
-function equipos(ev){
-  const cs = (ev && ev.competitions && ev.competitions[0] && ev.competitions[0].competitors) || [];
-  const boca = cs.find(c => /boca juniors/i.test((c.team && c.team.displayName) || "")) || cs[0] || {};
-  const riv = cs.find(c => c !== boca) || {};
-  return {boca, riv, nomRiv: ((riv.team && (riv.team.displayName || riv.team.shortDisplayName)) || "Rival").trim()};
-}
-
-// Formación: cancha con los titulares de Boca, suplentes y la del rival
-const PARTICULA = /^(di|de|da|del|dos|van|von)$/i;
-function apellido(nom){ const w = String(nom).trim().split(/\s+/); return w.length > 2 && PARTICULA.test(w[w.length-2]) ? w.slice(-2).join(" ") : w[w.length-1]; }
-const posDe = j => ((j.position && j.position.abbreviation) || "").toUpperCase();
-function linea(a){ // 0 arquero, 1 defensa, 2 volante central, 3 medio, 4 enganche, 5 delantero
-  if (a === "G" || a === "GK") return 0;
-  if (/^(CD|CB|SW|D|RB|LB|RWB|LWB)(-|$)/.test(a)) return 1;
-  if (/^DM/.test(a)) return 2;
-  if (/^(CM|M|RM|LM)(-|$)/.test(a)) return 3;
-  if (/^AM/.test(a)) return 4;
-  return 5;
-}
-function lado(a){ if (/^L/.test(a)) return 0; if (/-L$/.test(a)) return 1; if (/-R$/.test(a)) return 3; if (/^R/.test(a)) return 4; return 2; }
-function filasDe(r){
-  const tit = (r.roster || []).filter(j => j.starter);
-  const orden = (a,b) => linea(posDe(a)) - linea(posDe(b)) || lado(posDe(a)) - lado(posDe(b)) || (+a.formationPlace||0) - (+b.formationPlace||0);
-  const arq = tit.filter(j => linea(posDe(j)) === 0);
-  const resto = tit.filter(j => linea(posDe(j)) !== 0).sort(orden);
-  const nums = String(r.formation || "").split("-").map(Number).filter(n => n > 0);
-  let filas = [];
-  if (nums.length && nums.reduce((a,b) => a + b, 0) === resto.length){
-    let i = 0; for (const n of nums){ filas.push(resto.slice(i, i + n)); i += n; }
-  } else {
-    const g = {}; resto.forEach(j => (g[linea(posDe(j))] = g[linea(posDe(j))] || []).push(j));
-    filas = Object.keys(g).sort((a,b) => a - b).map(k => g[k]);
-  }
-  filas = filas.map(f => f.slice().sort((a,b) => lado(posDe(a)) - lado(posDe(b)) || (+a.formationPlace||0) - (+b.formationPlace||0)));
-  return [...filas.reverse(), arq].filter(f => f.length); // arriba los delanteros, abajo el arquero
-}
-function nuestro(j){ // el jugador de nuestro plantel con ese número, si el apellido coincide
-  const p = porNum(+j.jersey);
-  return p && sinTilde(apellido(p[1])) === sinTilde(apellido(j.athlete.displayName)) ? p : null;
-}
-function marcasDe(j){
-  const pl = j.plays || [];
-  const cambios = pl.filter(x => x.substitution).map(x => (x.clock && x.clock.displayValue) || "");
-  return { goles: pl.filter(x => x.didScore && !x.ownGoal).length, amarilla: pl.some(x => x.yellowCard), roja: pl.some(x => x.redCard),
-    entro: j.subbedIn ? cambios[0] || "" : null, salio: j.subbedOut ? cambios[cambios.length - 1] || "" : null };
-}
-const PELOTA = '<svg class="pelota" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.6"/><path d="M8 4.8l3 2.2-1.15 3.5h-3.7L5 7z"/></svg>';
-function marcasHTML(m, conSalida){
-  let h = "";
-  for (let i = 0; i < m.goles; i++) h += `<span class="gol" role="img" aria-label="Gol">${PELOTA}</span>`;
-  if (m.amarilla) h += '<i class="tarjeta" role="img" aria-label="Amarilla"></i>';
-  if (m.roja) h += '<i class="tarjeta roja" role="img" aria-label="Roja"></i>';
-  if (conSalida && m.salio) h += `<span class="cambio" aria-label="Salió a los ${esc(m.salio)}">↓${esc(m.salio)}</span>`;
-  return h;
-}
-const nombreDe = (j, esBoca) => { const p = esBoca ? nuestro(j) : null; return p ? p[1] : j.athlete.displayName; };
-function pjHTML(j){
-  const p = nuestro(j), m = marcasDe(j);
-  const cara = p ? cami(p) : `<div class="cami" aria-hidden="true"><b>${esc(j.jersey || "")}</b></div>`;
-  const dentro = `${cara}<span>${esc(apellido(nombreDe(j, true)))}</span><small class="marcas">${marcasHTML(m, true)}</small>`;
-  return p ? `<button type="button" class="pj" data-n="${p[0]}">${dentro}</button>` : `<div class="pj">${dentro}</div>`;
-}
-function filaJug(j, esBoca){
-  const p = esBoca ? nuestro(j) : null, m = marcasDe(j);
-  const nom = p ? `<button type="button" class="link-jug" data-n="${p[0]}">${esc(p[1])}</button>` : esc(nombreDe(j, esBoca));
-  const cuando = [m.entro !== null ? "Entró " + m.entro : "", m.salio !== null ? "salió " + m.salio : ""].filter(Boolean).join(" · ");
-  return `<li><span class="num">${esc(j.jersey || "")}</span><span class="quien">${nom}${marcasHTML(m, false)}</span><span class="cuando">${esc(cuando)}</span></li>`;
-}
-function bancoHTML(r, esBoca, pre){
-  const sup = (r.roster || []).filter(j => !j.starter);
-  if (!sup.length) return '<p class="sub">ESPN no cargó los suplentes.</p>';
-  if (pre) return `<ul class="banco">${sup.map(j => filaJug(j, esBoca)).join("")}</ul>`;
-  const min = j => parseInt(marcasDe(j).entro, 10) || 0;
-  const entraron = sup.filter(j => j.subbedIn).sort((a,b) => min(a) - min(b));
-  const no = sup.filter(j => !j.subbedIn);
-  return (entraron.length ? `<ul class="banco">${entraron.map(j => filaJug(j, esBoca)).join("")}</ul>` : '<p class="sub">Todavía no hubo cambios.</p>')
-    + (no.length ? `<p class="no-entraron"><b>No entraron:</b> ${no.map(j => esc(nombreDe(j, esBoca)) + " (" + esc(j.jersey || "") + ")").join(", ")}</p>` : "");
-}
-function formacionHTML(sum, ev){
-  const R = (sum && sum.rosters) || [];
-  const boca = R.find(r => /boca juniors/i.test((r.team && r.team.displayName) || ""));
-  const riv = R.find(r => r !== boca);
-  if (!boca || !(boca.roster || []).some(j => j.starter)) return null;
-  const st = (ev && ev.status && ev.status.type) || {};
-  const pre = st.state === "pre";
-  const cancha = `<div class="cancha">${filasDe(boca).map(f => `<div class="linea">${f.map(pjHTML).join("")}</div>`).join("")}</div>`;
-  let rival = "";
-  if (riv && (riv.roster || []).some(j => j.starter)){
-    const nomR = (riv.team && riv.team.displayName) || "el rival";
-    const titR = riv.roster.filter(j => j.starter).sort((a,b) => linea(posDe(a)) - linea(posDe(b)) || lado(posDe(a)) - lado(posDe(b)));
-    rival = `<details class="rival"><summary>Formación de ${esc(nomR)}${riv.formation ? " (" + esc(riv.formation) + ")" : ""}</summary>
-      <div class="form-tit">Titulares</div><ul class="banco">${titR.map(j => filaJug(j, false)).join("")}</ul>
-      <div class="form-tit">Suplentes</div>${bancoHTML(riv, false, pre)}</details>`;
-  }
-  return `<div class="formacion">
-    <div class="form-tit">Titulares de Boca${boca.formation ? ` <span class="pill">${esc(boca.formation)}</span>` : ""}</div>
-    ${cancha}
-    <div class="form-tit">${pre ? "Suplentes" : "Los que entraron"}</div>
-    ${bancoHTML(boca, true, pre)}
-    ${rival}
-    <p class="fte">Formación, cambios, goles y tarjetas: <a href="${esc(linkESPN(ev))}" target="_blank" rel="noopener">ESPN</a>. Tocá un jugador de Boca para ver su ficha.</p>
-  </div>`;
-}
-function resultadoTxt(ev){
-  const {boca, riv, nomRiv} = equipos(ev);
-  const st = (ev && ev.status && ev.status.type) || {};
-  if (st.state !== "in" && st.state !== "post") return `Boca vs ${nomRiv}`;
-  const pen = boca.shootoutScore != null && riv.shootoutScore != null ? ` (penales ${boca.shootoutScore}-${riv.shootoutScore})` : "";
-  return `Boca ${boca.score ?? "0"} – ${riv.score ?? "0"} ${nomRiv}${pen}`;
-}
-
-// Hoja con la formación de un partido (se abre con "Ver formación")
-async function abrirFormacion(fecha, titulo){
-  const v = document.createElement("div"); v.className = "velo";
-  v.innerHTML = `<div class="hoja" role="dialog" aria-modal="true" aria-label="Formación de Boca"><div class="asa"></div>
-    <div class="sub">${esc(titulo)}</div><h3 class="form-res">Formación</h3>
-    <div class="form-cuerpo"><p class="vacio">Buscando la formación en ESPN…</p></div>
-    <button class="btn cerrar" type="button">Cerrar</button></div>`;
-  const cerrar = () => { v.remove(); if (!document.querySelector(".velo")) document.documentElement.style.overflow = ""; document.removeEventListener("keydown", tecla); window.removeEventListener("hashchange", cerrar); };
-  const tecla = e => { if (e.key === "Escape" && document.querySelector(".velo:last-of-type") === v) cerrar(); };
-  v.addEventListener("click", e => { if (e.target === v || e.target.classList.contains("cerrar")) cerrar(); });
-  document.addEventListener("keydown", tecla);
-  window.addEventListener("hashchange", cerrar);
-  document.documentElement.style.overflow = "hidden";
-  document.body.appendChild(v);
-  v.querySelector(".cerrar").focus();
-  const r = await eventoBoca(fecha);
-  let html;
-  if (!r) html = `<p class="vacio">No pude traer la formación. Puede ser la conexión o que ESPN no tenga este partido.</p><a class="agendar" href="${ESPN_BOCA}" target="_blank" rel="noopener">Ver Boca en ESPN</a>`;
-  else {
-    v.querySelector(".form-res").textContent = resultadoTxt(r.ev);
-    const sum = await resumen(r.liga, r.ev.id);
-    html = (sum && formacionHTML(sum, r.ev)) || `<p class="vacio">ESPN todavía no publicó la formación. Suele salir una hora antes del partido.</p><a class="agendar" href="${esc(linkESPN(r.ev))}" target="_blank" rel="noopener">Ver el partido en ESPN</a>`;
-  }
-  if (v.isConnected) v.querySelector(".form-cuerpo").innerHTML = html;
-}
-// Botón "Ver formación" en cada partido jugado (los que tienen data-jugado="AAAAMMDD")
-function ponerBotonesFormacion(){
-  const hoy = hoyAR();
-  document.querySelectorAll("[data-jugado]").forEach(c => {
-    if (c.querySelector(".form-btn") || c.dataset.jugado > hoy) return;
-    const tit = c.dataset.tit || [...c.querySelectorAll(".cual,.tanteo")].map(x => x.textContent.trim()).join(": ") || "Partido de Boca";
-    const b = document.createElement("button");
-    b.type = "button"; b.className = "agendar form-btn"; b.dataset.fecha = c.dataset.jugado; b.dataset.tit = tit; b.textContent = "Ver formación";
-    (c.querySelector(".cuerpo") || c.querySelector(".abajo") || c).appendChild(b);
-  });
-}
-// Racha: cuenta sola los partidos del Historial
-(function(){
-  const el = document.getElementById("racha"), js = [...document.querySelectorAll("#historial-lista [data-jugado][data-res]")];
-  if (!el || !js.length) return;
-  const n = r => js.filter(j => j.dataset.res === r).length, g = n("g"), e = n("e"), p = n("p");
-  let seguidos = 0; for (const j of js){ if (j.dataset.res !== "g") break; seguidos++; }
-  const partes = [`${g} ${g === 1 ? "ganado" : "ganados"}`, e ? `${e} ${e === 1 ? "empatado" : "empatados"}` : "", p ? `${p} ${p === 1 ? "perdido" : "perdidos"}` : ""].filter(Boolean).join(", ");
-  el.innerHTML = `<div class="racha-n">${seguidos > 1 ? seguidos : g}</div><div class="racha-t"><strong>${seguidos > 1 ? "triunfos seguidos" : "ganados"}</strong>
-    <div class="racha-d" role="img" aria-label="${esc(partes)}">${js.slice().reverse().map(j => `<span class="res ${j.dataset.res}">${j.dataset.res.toUpperCase()}</span>`).join("")}</div>
-    <span class="sub">De los ${js.length} partidos cargados acá: ${esc(partes)}.</span></div>`;
-  el.hidden = false;
-})();
-document.addEventListener("click", e => { const b = e.target.closest(".form-btn"); if (b) abrirFormacion(b.dataset.fecha, b.dataset.tit); });
-ponerBotonesFormacion();
-
-// Tarjeta "Hoy juega Boca": cuenta regresiva, formación (sale ~1 hora antes) y marcador en vivo
-let finVivo = false, timerVivo = null;
-function partidoDeHoy(){
-  const ahora = Date.now();
-  return PARTIDOS.find(p => ahora >= p.t - 12*36e5 && ahora < +p.t + 12*36e5) || null;
-}
-function pintarPartido(p, ev, sum){
-  const box = document.getElementById("partido"); if (!box) return;
-  const lugar = p.lugar ? ", " + esc(p.lugar) : "";
-  let kick, cuerpo = "", pie = "", clase = "";
-  const comp = ev && ev.competitions && ev.competitions[0];
-  const st = (ev && ev.status && ev.status.type) || {};
-  if (comp && (st.state === "in" || st.state === "post")){
-    const {boca, riv, nomRiv} = equipos(ev);
-    const pen = boca.shootoutScore != null && riv.shootoutScore != null ? `<div class="pen">Penales: Boca ${esc(boca.shootoutScore)} – ${esc(riv.shootoutScore)} ${esc(nomRiv)}</div>` : "";
-    if (st.state === "in"){
-      clase = "envivo";
-      const ent = st.name === "STATUS_HALFTIME" || st.shortDetail === "HT";
-      kick = `<span class="dot vivo"></span>${ent ? "Entretiempo" : "En vivo, " + esc((ev.status && ev.status.displayClock) || st.shortDetail || "")}`;
-    } else {
-      finVivo = true;
-      kick = `<span class="dot ok"></span>Terminó`;
-    }
-    cuerpo = `<div class="marcador"><div class="eq">Boca</div><div class="goles">${esc(boca.score ?? "0")} – ${esc(riv.score ?? "0")}</div><div class="eq">${esc(nomRiv)}</div></div>${pen}`;
-    pie = st.state === "in" ? `<p class="fte">Marcador de ESPN. Se actualiza solo cada minuto.</p>` : `<p class="fte">Marcador de ESPN. El resto de la info se actualiza mañana a la mañana.</p>`;
-  } else if (Date.now() >= +p.t){
-    const pasada = Date.now() - p.t > 2.5*36e5;
-    if (ev){ clase = "envivo"; kick = `<span class="dot vivo"></span>Por empezar`; }
-    else if (pasada){ kick = `<span class="dot ok"></span>Ya se jugó`; pie = `<p class="fte">El resultado llega con la actualización de mañana a la mañana.</p>`; }
-    else { clase = "envivo"; kick = `<span class="dot vivo"></span>Se está jugando`; pie = `<p class="fte">No pude traer el marcador. Abrilo en ESPN.</p>`; }
-  } else {
-    const ms = p.t - Date.now(), hh = Math.floor(ms/36e5), mm = Math.floor((ms - hh*36e5)/6e4);
-    kick = `<span class="dot oro"></span>Hoy juega Boca`;
-    cuerpo = `<div class="falta">Empieza en ${hh ? hh + " h " : ""}${mm} min</div>`;
-  }
-  const form = sum ? formacionHTML(sum, ev) : null;
-  const rivAbierto = !!box.querySelector("details.rival[open]");
-  box.className = "partido " + clase;
-  box.innerHTML = `<div class="kick2">${kick}</div><h3>${esc(p.tit)}</h3>${cuerpo}<div class="sub">${fmtH(p.t)} en tu celu${lugar}</div>${pie}<a class="agendar" href="${esc(linkESPN(ev))}" target="_blank" rel="noopener">Seguilo en ESPN</a>${form || ""}`;
-  if (rivAbierto && box.querySelector("details.rival")) box.querySelector("details.rival").open = true;
-  box.hidden = false;
-  cuenta();
-}
-async function enVivo(){
-  const box = document.getElementById("partido"); if (!box) return;
-  const p = partidoDeHoy();
-  if (!p){ box.hidden = true; cuenta(); return; }
-  if (finVivo && box.dataset.ok) return; // ya mostró el resultado final: no vuelve a pedir
-  let ev = null, sum = null;
-  if (Date.now() >= p.t - 75*6e4){
-    const r = await eventoBoca(fechaESPN(p.t), p.t);
-    if (r){ ev = r.ev; sum = await resumen(r.liga, ev.id); }
-  }
-  pintarPartido(p, ev, sum);
-  if (finVivo) box.dataset.ok = "1";
-}
-enVivo(); timerVivo = setInterval(enVivo, 60000);
-
-
-// Arriba, la fecha de actualización en corto (el texto completo queda al mantener apretado)
-(function(){ const a = document.querySelector(".top .act"); if (!a) return; a.title = a.textContent; a.textContent = a.textContent.replace(/\/20\d\d/, "").replace(/\s*\(hora Argentina\)/, ""); })();
-// Pestañas: cada una recuerda por dónde ibas; si tocás la que ya está abierta, vuelve arriba
-const VISTAS = ["hoy","fixture","noticias","plantel","juego","club"];
-const ALIAS = {calendario:"fixture", historial:"fixture", titulos:"club", inicio:"hoy"};
-const EN_NAV = {juego:"plantel"};
-const pos = {}; let vistaActual = null;
-const vistaDe = h => { h = h.slice(1); h = ALIAS[h] || h; return VISTAS.includes(h) ? h : "hoy"; };
-function mostrar(){
-  const v = vistaDe(location.hash);
-  if (v === "fixture") segmento(location.hash === "#historial" ? "jugados" : "proximos");
-  if (v === vistaActual) return;
-  vistaActual = v;
-  VISTAS.forEach(x => document.getElementById("v-" + x).hidden = x !== v);
-  document.querySelectorAll("nav a").forEach(a => a.dataset.v === (EN_NAV[v] || v) ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
-  window.scrollTo(0, pos[v] || 0);
-}
-window.addEventListener("scroll", () => { if (vistaActual && !document.querySelector(".velo")) pos[vistaActual] = window.scrollY; }, {passive:true});
-document.querySelector("nav").addEventListener("click", e => {
-  const a = e.target.closest("a[data-v]");
-  if (a && a.dataset.v === vistaActual && location.hash !== "#historial"){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); }
-});
-window.addEventListener("hashchange", mostrar);
-let ocultaDesde = 0;
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden) ocultaDesde = Date.now();
-  else { traerFeed(); if (ocultaDesde && Date.now() - ocultaDesde > 20*60e3 && navigator.onLine !== false) location.reload(); }
-});
-if ("serviceWorker" in navigator && location.hostname.endsWith("github.io")) navigator.serviceWorker.register("sw.js").catch(() => {});
-mostrar();
-pintarNotas(); traerFeed();
-setInterval(traerFeed, 10*60e3);
+const CLUB_HOY = {
+  // En los textos: [nombre](link) arma un link y **palabra** la pone en negrita.
+  obras: {total:41767, periodo:"2026/27",
+    // en millones de pesos
+    partes: [["Bombonera, primera etapa", 19606], ["Casa Amarilla y microestadio", 12325], ["Hotel de Ezeiza y otras obras", 7016], ["Sin detallar", 2820]]},
+  plata: [
+    ["$15.519 M", "de superávit en el último balance (julio 2025 a junio 2026), unos US$ 10,7 millones"],
+    ["$239.392 M", "de ingresos previstos para 2026/27"],
+    ["80.000", "hinchas es la capacidad a la que apunta la obra grande"],
+    ["Sin fecha", "el anuncio de esa obra: se postergó y falta la aprobación de la Ciudad"]
+  ],
+  plataFuente: "Fuentes: [Ámbito](https://www.ambito.com/negocios/boca-cerro-su-balance-ganancias-millonarias-y-prepara-una-fuerte-inversion-la-bombonera-n6339409) (29/10), [Infobae](https://www.infobae.com/deportes/2026/12/21/la-decision-que-tomo-boca-juniors-sobre-el-anuncio-de-la-ampliacion-de-la-bombonera/) (21/12). M = millones de pesos. Es lo presupuestado, no lo ya gastado.",
+  anio2026: [
+    ["9 may", "Afuera del Apertura en octavos: 2-3 con Huracán en la Bombonera."],
+    ["Junio", "Se va Claudio Úbeda (día 2) y asume Rodolfo Arruabarrena (día 18)."],
+    ["Julio", "Llegan Álvaro Montero y Sebastián Villa. Lucas Janson se va a préstamo a Gimnasia."],
+    ["7 nov", "**Campeón de Liga.** Gana la Tabla Anual con el gol de Enner Valencia a Defensa y Justicia, en el minuto 6 de descuento."],
+    ["21 nov", "**Campeón de la Sudamericana.** 2-0 a Atlético Mineiro en Barranquilla. Entró a esa copa por terminar tercero en su grupo de la Libertadores, y dejó afuera a O'Higgins, Recoleta, São Paulo y Vasco da Gama."],
+    ["2 dic", "**Campeón de la Copa Argentina.** 3-0 a Platense."],
+    ["6 dic", "Afuera del Clausura en semifinales: 0-2 con Central."]
+  ],
+  anio2026Fuente: "En la Tabla Anual: 32 partidos, 17 ganados, 12 empatados y 3 perdidos; 46 goles a favor y 23 en contra ([442 Perfil](https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml), 07/11). El resto: [Wikipedia](https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season), [Diario Panorama](https://diariopanorama.com/noticia/570168/boca-finalista-con-golazo-agonico-paredes-xeneize-se-hizo-fuerte-maracana-elimino-vasco-da-gama) y las notas de cada partido en el historial.",
+  reglas: [
+    ["Apertura y Clausura 2027", "Dos torneos por año, de 15 fechas cada uno. Desde 2027 no hay más zonas A y B. Los 16 mejores pasan a los playoffs. Fuente: [Canal 26](https://www.canal26.com/deportes/2026/12/22/torneo-apertura-2027-fixture-completo-fechas-de-todos-los-partidos-y-cuando-se-juega-el-superclasico/)."],
+    ["Tabla Anual", "Suma los puntos de los dos torneos. En 2026, el primero fue campeón de Liga, y la tabla repartió lugares para las copas del año siguiente. Fuente: [Wikipedia](https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol)."],
+    ["Copa Argentina", "Eliminación directa con 64 equipos de todas las categorías, a un partido, en cancha neutral y con penales si empatan. El campeón va a la Libertadores. Fuente: [Canal 26](https://www.canal26.com/deportes/2026/12/22/se-sorteo-la-copa-argentina-2027-como-quedo-el-cuadro-todos-los-partidos-y-cuando-juegan-boca-y-river/)."],
+    ["Libertadores y Sudamericana", "Las dos copas de clubes de Sudamérica. La Libertadores es la más importante. El tercero de cada grupo de la Libertadores pasa a la Sudamericana, como le pasó a Boca en 2026."]
+  ],
+  club: [
+    ["Preside", "Juan Román Riquelme ([El Gráfico](https://elgrafico.com.ar/articulo/la-jornada-esta-aqui/72599/se-realizo-el-traspaso-de-mando-y-riquelme-es-el-nuevo-presidente-de-boca)). Hay elecciones en 2027."],
+    ["Dirige", "Rodolfo Arruabarrena, en su segundo ciclo ([Primicias](https://www.primicias.ec/deportes/futbol/boca-juniors-posibilidad-ganar-cinco-titulos-copa-sudamericana-arruabarrena-135517/))."]
+  ]
+};
+/* =================== FIN DE DATOS =================== */
 </script>
+<script defer src="datos/partidos.js?v=d78490c2"></script>
+<script defer src="js/camiseta.js?v=d78490c2"></script>
+<script defer src="js/base.js?v=d78490c2"></script>
+<script defer src="js/vivo.js?v=d78490c2"></script>
+<script defer src="js/inicio.js?v=d78490c2"></script>
+<script defer src="js/fixture.js?v=d78490c2"></script>
+<script defer src="js/noticias.js?v=d78490c2"></script>
+<script defer src="js/plantel.js?v=d78490c2"></script>
+<script defer src="js/buscar.js?v=d78490c2"></script>
+</head>
+<body>
+<div id="app">
+<header class="top"><div class="top-in">
+  <a class="marca-app" href="#inicio" aria-label="Boca, inicio"><img src="img/escudo.webp" alt="" width="96" height="96"><span><b>Boca</b><small id="actualizado"></small></span></a>
+  <button type="button" class="boton-icono" id="lupa" aria-label="Buscar" data-icono="lupa"></button>
+  <button type="button" class="boton-icono" id="tema" aria-label="Cambiar entre claro y oscuro"></button>
+  <button type="button" class="boton-icono" id="recargar" aria-label="Actualizar" data-icono="recargar"></button>
+</div></header>
+<p class="sin-red" id="sin-red" role="status" hidden>Estás sin conexión. Ves lo último que se guardó.</p>
 
+<main id="contenido" tabindex="-1">
+  <div class="vista" id="v-inicio" hidden></div>
+  <div class="vista" id="v-fixture" hidden>
+    <header class="azul cabeza"><div class="cont"><h1>Fixture</h1><nav class="segmentos" aria-label="Partes de Fixture"><a href="#fixture/viene">Lo que viene</a><a href="#fixture/jugados">Jugados</a><a href="#fixture/numeros">Números</a><a href="#fixture/tablas">Tablas</a></nav></div></header>
+    <section class="subvista" data-sub="viene" aria-label="Lo que viene" hidden></section>
+    <section class="subvista" data-sub="jugados" aria-label="Jugados" hidden></section>
+    <section class="subvista" data-sub="numeros" aria-label="Números" hidden></section>
+    <section class="subvista" data-sub="tablas" aria-label="Tablas" hidden></section>
+  </div>
+  <div class="vista" id="v-noticias" hidden></div>
+  <div class="vista" id="v-plantel" hidden>
+    <header class="azul cabeza"><div class="cont"><div class="cabeza-fila"><h1>Plantel</h1><a href="#juego" data-icono="juego">Juegos</a></div><nav class="segmentos" aria-label="Partes de Plantel"><a href="#plantel/jugadores">Jugadores</a><a href="#plantel/once">El once</a><a href="#plantel/goles">Goles</a></nav></div></header>
+    <section class="subvista" data-sub="jugadores" aria-label="Jugadores" hidden></section>
+    <section class="subvista" data-sub="once" aria-label="El once" hidden></section>
+    <section class="subvista" data-sub="goles" aria-label="Goles" hidden></section>
+  </div>
+  <div class="vista" id="v-club" hidden>
+    <section class="subvista" data-sub="" aria-label="El club" hidden></section>
+    <section class="subvista" data-sub="titulos" aria-label="Títulos" hidden></section>
+    <section class="subvista" data-sub="idolos" aria-label="Ídolos" hidden></section>
+    <section class="subvista" data-sub="historia" aria-label="Historia" hidden></section>
+    <section class="subvista" data-sub="camisetas" aria-label="Camisetas" hidden></section>
+    <section class="subvista" data-sub="river" aria-label="River" hidden></section>
+    <section class="subvista" data-sub="bombonera" aria-label="La Bombonera" hidden></section>
+    <section class="subvista" data-sub="cancha" aria-label="Ir a la cancha" hidden></section>
+    <section class="subvista" data-sub="hoy" aria-label="El club hoy" hidden></section>
+    <section class="subvista" data-sub="mas" aria-label="Más Boca" hidden></section>
+  </div>
+  <div class="vista" id="v-juego" hidden></div>
+  <noscript><p class="vacio cont">Para usar la app hay que tener JavaScript prendido.</p></noscript>
+  <footer class="pie">Página de un hincha, no oficial. Se revisa todas las mañanas.</footer>
+</main>
+
+<nav class="pestanas" aria-label="Secciones"><div>
+  <a href="#inicio" data-v="inicio" data-icono="inicio">Inicio</a>
+  <a href="#fixture" data-v="fixture" data-icono="fixture">Fixture</a>
+  <a href="#noticias" data-v="noticias" data-icono="noticias">Noticias</a>
+  <a href="#plantel" data-v="plantel" data-icono="plantel">Plantel</a>
+  <a href="#club" data-v="club" data-icono="club">Club</a>
+</div></nav>
+</div>
 </body>
 </html>

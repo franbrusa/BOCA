@@ -1,0 +1,113 @@
+/* Plantel (jugadores, once, goles) y ficha del jugador */
+.pla-tela{display:block}.pla-tela svg{display:block;width:100%;height:auto}
+
+/* Jugadores */
+.pla-cabecera{display:grid;gap:16px;padding-top:18px;padding-bottom:22px}
+.pla-destacado{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:16px;align-items:center;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.pla-destacado > span:last-child{display:grid;gap:14px}
+.pla-destacado .cifras{grid-template-columns:auto auto;justify-content:start;gap:0 24px}
+.pla-destacado .cifras > span,.pla-destacado .cifras span span{display:block}
+.pla-destacado .cifra{color:var(--oro)}
+.pla-dt{padding-top:14px;border-top:1px solid var(--linea)}
+.pla-barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 8px}.pla-barra .chips{grid-column:1/-1;min-width:0}
+.pla-barra:has(.pla-orden[hidden]){grid-template-columns:minmax(0,1fr)}
+.pla-orden select{width:auto;padding-right:8px;font-weight:600}
+.pla-res{display:grid;gap:34px;min-height:50vh;align-content:start}
+.pla-grupo{display:grid;gap:12px}
+.pla-grilla{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px}
+.pla-carta{display:block;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.pla-foto{position:relative;display:block;aspect-ratio:1;overflow:hidden;border-radius:var(--r);background:var(--papel)}
+.pla-foto .pla-tela{position:absolute;left:7%;right:7%;top:6%}
+.pla-foto:has(em) .pla-tela{left:14%;right:14%;top:3%}
+.pla-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;background:#dfe7f7;opacity:0}
+.pla-foto.con img{opacity:1}
+.pla-n{display:none;position:absolute;left:0;bottom:0;min-width:32px;padding:3px 6px 2px;background:var(--azul);color:var(--oro);font-size:1.375rem;line-height:1;font-weight:850;font-stretch:75%;text-align:center;font-variant-numeric:lining-nums}
+.con .pla-n{display:block}.pla-foto:has(em) .pla-n{bottom:23px}
+.pla-foto em{position:absolute;left:0;right:0;bottom:0;height:23px;padding:0 4px;background:var(--oro);color:var(--noche);font:700 .8125rem/23px "Archivo",sans-serif;font-stretch:80%;text-align:center;white-space:nowrap}
+.pla-carta strong{display:block;margin-top:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1.0625rem;line-height:1.15;font-weight:750;font-stretch:80%;color:var(--titulo)}
+.pla-carta small{display:block;font-size:.875rem;line-height:1.35;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.pla-pie{padding-top:18px;border-top:6px solid var(--oro)}
+.pla-salen li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--linea)}
+.pla-salen li:first-child{padding-top:4px}
+.pla-salen li > div{display:grid;gap:5px;justify-items:start}
+.pla-salen button{min-height:44px;margin:-11px 0;padding:0;border:0;background:none;color:var(--titulo);text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.pla-sin{display:block;width:56px;padding-top:2px}.pla-sin.chica{width:44px}
+
+/* Ficha */
+.pla-escena{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:0 4px;margin:0 -20px;padding:18px 6px 16px}
+.pla-grande{width:min(100%,290px);margin-inline:auto}
+.pla-escena .boton-icono{width:48px;height:88px}
+.pla-escena p{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px;padding:0 14px;font-size:1.0625rem;font-weight:600}
+.pla-escena p img{border-radius:50%;object-fit:cover;object-position:top;background:#dfe7f7;box-shadow:0 0 0 2px var(--oro)}
+.pla-cifras{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pla-mercado{display:grid;gap:6px;padding-left:14px;border-left:6px solid var(--oro)}
+.pla-ojo{display:block;font-size:.9375rem;color:var(--tinta-2)}
+.pla-comparar{display:grid;gap:10px;padding-top:18px;border-top:6px solid var(--oro);scroll-margin-top:10px}
+.pla-vs{display:grid;grid-template-columns:1fr 1fr;margin:10px 0 2px}.pla-vs > div{width:min(128px,82%);margin-inline:auto}
+.pla-duelo{display:grid;gap:12px;margin-top:12px}
+.pla-duelo li{display:grid;grid-template-columns:48px 1fr 1fr 48px;align-items:center;gap:3px 5px}
+.pla-duelo span{grid-column:1/-1;text-align:center;font-size:.875rem;color:var(--tinta-2)}
+.pla-duelo b{font-size:1.375rem;line-height:1.1;font-weight:600;font-stretch:75%;font-variant-numeric:tabular-nums}
+.pla-duelo b:last-child{text-align:right}.pla-duelo b.gana{font-weight:850;color:var(--titulo)}
+.pla-duelo i{display:flex;height:14px}.pla-duelo i.iz{justify-content:flex-end}
+.pla-duelo u{background:var(--marca-2);border-radius:0 3px 3px 0}.pla-duelo .iz u{border-radius:3px 0 0 3px}.pla-duelo .gana u{background:var(--marca)}
+
+/* El once */
+.pla-mesa label{display:grid;gap:7px}
+.pla-cancha{position:relative;margin:18px calc(var(--lado-d)*-1) 0 calc(var(--lado)*-1);aspect-ratio:390/520;overflow:hidden;background:repeating-linear-gradient(#003087 0 10%,#002a7a 10% 20%);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.pla-cancha > svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--celeste);stroke-opacity:.55;stroke-width:1.4}
+.pla-ficha{position:absolute;display:block;width:78px;margin:-37px 0 0 -39px;padding:0;border:0;background:none;color:#fff;cursor:grab;touch-action:pan-y}
+.pla-ficha .pla-tela{width:60px;margin-inline:auto;pointer-events:none}
+.pla-ficha > span:last-child{display:block;margin-top:1px;font-size:.875rem;line-height:1.1;font-weight:700;font-stretch:80%;white-space:nowrap;text-align:center;text-shadow:0 0 3px #001547,0 0 3px #001547,0 0 5px #001547}
+.pla-ficha.mueve{z-index:3;cursor:grabbing}.pla-ficha.mueve .pla-tela{transform:scale(1.14)}
+.pla-ficha:focus-visible{outline-color:var(--oro)}
+.pla-fila{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center;width:100%;min-height:64px;padding:7px 0;border:0;border-bottom:1px solid var(--linea);background:none;text-align:left;cursor:pointer}
+.pla-fila strong{display:block;font-weight:700;line-height:1.25}.pla-fila small{font-size:.875rem;color:var(--tinta-2)}
+.pla-imagen{display:block;width:100%;height:auto;border-radius:var(--r)}
+.pla-abajo .boton{flex:1 1 auto}.pla-abajo .pla-cifras{margin-top:10px}
+@media (min-width:860px){.pla-imagen{width:auto;max-width:100%;max-height:calc(100vh - 190px);margin-inline:auto}}
+
+/* Goles */
+.pla-goles > .segmentos{margin-top:12px}
+.pla-barras li + li{border-top:1px solid var(--linea)}
+.pla-barra-f{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:5px 12px;align-items:center;width:100%;padding:10px 0;border:0;background:none;text-align:left}
+button.pla-barra-f{cursor:pointer}
+.pla-barra-f > :first-child{grid-row:span 2}
+.pla-quien{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 9px}
+.pla-quien strong{font-weight:700;line-height:1.2}.pla-quien small{font-size:.875rem;color:var(--tinta-2)}
+.pla-barra-f > b{font-size:1.5rem;line-height:1;font-weight:850;font-stretch:75%;color:var(--titulo);font-variant-numeric:tabular-nums}
+.pla-barra-f i{grid-column:2/-1;display:flex;gap:2px;height:14px}
+.pla-barra-f.pista i{background:var(--linea);border-radius:0 3px 3px 0}
+.pla-barra-f u{background:var(--marca)}.pla-barra-f u.dos{background:var(--marca-2)}.pla-barra-f u:last-child{border-radius:0 3px 3px 0}
+.pla-asis{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding-top:16px;border-top:6px solid var(--oro)}
+.dos > .pla-corta{padding-top:16px}
+.pla-franja{margin:36px calc(var(--lado-d)*-1) 0 calc(var(--lado)*-1)}
+.pla-filas li{display:grid;grid-template-columns:62px minmax(0,1fr) 22px;gap:4px 10px;align-items:center;min-height:54px;padding:5px 0;border-top:1px solid var(--linea)}
+.pla-filas.anios li{grid-template-columns:46px minmax(0,1fr) 22px}
+.pla-filas b{font-size:1rem;font-weight:700;font-stretch:80%;color:var(--titulo)}
+.pla-filas div{display:flex;flex-wrap:wrap;gap:4px}
+.pla-filas li > span{text-align:right;font-weight:800;font-stretch:75%;font-size:1.25rem;color:var(--titulo);font-variant-numeric:tabular-nums}
+.pla-filas small{grid-column:2;font-size:.875rem;line-height:1.35;color:var(--tinta-2);padding-bottom:4px}
+.pla-q{width:44px;height:44px;padding:0;border:2px solid var(--marca);border-radius:2px;background:var(--marca);color:var(--fondo);font-size:1.25rem;line-height:1;font-weight:800;font-stretch:75%;font-variant-numeric:lining-nums;cursor:pointer}
+.pla-q.duda{background:transparent;border-style:dashed;color:var(--titulo)}
+@media (hover:hover){.pla-carta:hover strong,.pla-fila:hover strong,button.pla-barra-f:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.pla-q:hover{filter:brightness(1.2)}}
+@media (prefers-reduced-motion:no-preference){.pla-ficha{transition:left .3s,top .3s}.pla-ficha.mueve{transition:none}.pla-foto img{transition:opacity .2s}}
+
+@media (min-width:860px){
+  .pla-cabecera{padding-block:30px 34px}
+  .pla-destacado{grid-template-columns:300px minmax(0,1fr);gap:56px}.pla-destacado .t2{font-size:3.25rem;line-height:.96}.pla-destacado > span:last-child{gap:24px}
+  .pla-destacado .cifra{font-size:4rem}.pla-dt{padding-top:18px}
+  .pla-barra,.pla-barra:has(.pla-orden[hidden]){grid-template-columns:minmax(0,1fr) auto auto;align-items:center}.pla-barra .chips{grid-column:2;grid-row:1}.pla-orden{grid-column:3}
+  .pla-res{gap:44px}
+  .pla-grilla{grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 18px}
+  .pla-grupo{grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:start;padding-top:20px;border-top:2px solid var(--titulo)}
+  .pla-grupo .pla-grilla{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .pla-grupo h2{position:sticky;top:calc(var(--alto-top) + 20px)}
+  .pla-salen{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}.pla-salen li:first-child{padding-top:16px}
+  .pla-escena{margin:0 -28px;padding-inline:14px}
+  .pla-once{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-rows:auto 1fr;gap:0 64px;padding-top:40px}
+  .pla-once .pla-cancha{grid-column:2;grid-row:1/3;margin:0;border-radius:var(--r)}
+  .pla-once .seccion{padding-top:0}.pla-once .pla-abajo{padding-top:28px;align-content:start}
+  .pla-ficha{width:104px;margin:-50px 0 0 -52px}.pla-ficha .pla-tela{width:84px}.pla-ficha > span:last-child{font-size:1.0625rem}
+  .pla-franja{margin-inline:0;margin-top:56px}
+}

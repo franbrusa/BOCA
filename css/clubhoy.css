@@ -1,0 +1,164 @@
+/* Club: River, ir a la cancha, el club hoy, más Boca */
+.clh-banda{padding-bottom:40px;margin-top:44px}
+.cabeza + .clh-banda{margin-top:0}
+
+/* Los dos botones de la cabecera entran en una fila en el celu */
+.clh .cabeza .botones .boton{padding-inline:12px;font-stretch:92%}
+/* ---------- River ---------- */
+.clh-historial{display:flex;gap:4px;margin-top:14px}
+.clh-historial > div{display:flex;flex-direction:column}
+.clh-historial .cifra{font-size:clamp(4.25rem,20vw,8.5rem);letter-spacing:-.02em}
+.clh-historial .g .cifra{color:var(--oro)}
+.clh-historial .e .cifra{color:var(--celeste)}
+.clh-historial span{margin:8px 0 10px;font-size:.9375rem;font-weight:600}
+.clh-historial i{height:22px;border:2px solid transparent}
+.clh-historial .g i{background:var(--oro)}.clh-historial .e i{background:var(--celeste)}.clh-historial .p i{border-color:#fff}
+.clh-pasa{display:grid;gap:22px}
+.clh-ficha{display:grid;gap:12px;min-height:186px;align-content:start}
+.clh-tanteador{display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:center;text-align:center}
+.clh-tanteador div{display:grid;justify-items:center;gap:6px;font-weight:700;font-size:.9375rem}
+.clh-tanteador .esc{width:56px;height:56px;font-size:1.5rem}
+.clh-tanteador p{display:flex;align-items:center;justify-content:center;gap:14px}
+.clh-tanteador p b{font-size:5rem;line-height:.85;font-weight:850;font-stretch:75%;color:var(--titulo);font-variant-numeric:tabular-nums}
+.clh-tanteador p i{width:16px;height:5px;background:var(--oro)}
+.clh-tanteador p .clh-nose{font-size:2.5rem}
+.clh-ficha-txt{text-align:center}
+.clh-ficha-txt .sub{text-wrap:balance}
+.clh-tira{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));touch-action:pan-y;cursor:ew-resize;-webkit-user-select:none;user-select:none}
+.clh-col{display:grid;grid-template-rows:58px 58px auto;justify-items:center;padding:8px 0 7px;border-radius:2px}
+.clh-col.si{background:var(--papel);box-shadow:inset 0 -4px var(--oro)}
+.clh-col > span:not(.res){display:flex;flex-direction:column;gap:2px;width:100%;align-items:center}
+.clh-col .a{justify-content:flex-end;padding-bottom:3px;border-bottom:2px solid var(--linea-2)}
+.clh-col .z{padding-top:3px}
+.clh-col i{width:min(16px,74%);height:16px;border-radius:1px}
+.clh-col .b{background:var(--marca)}
+.clh-col .r{border:2px solid var(--linea-2)}
+.clh-col .res{width:20px;height:22px;margin-bottom:4px;font-size:.8125rem}
+.clh-anios{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin-top:6px;font-size:.8125rem;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.clh-anios span{margin-right:3px;padding-top:4px;border-top:1px solid var(--linea-2);white-space:nowrap}
+.clh-pie{display:flex;align-items:center;justify-content:space-between;margin-top:6px;color:var(--titulo)}
+.clh-pie .boton-icono:disabled{opacity:.3}
+.clh-comp{display:grid;gap:20px}
+.clh-comp li{display:grid;gap:7px}
+.clh-comp li p{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.clh-comp li p span{font-size:.9375rem;color:var(--tinta-2)}
+.clh-prox{margin-inline:0}
+
+/* ---------- Ir a la cancha ---------- */
+.clh-local{display:grid;gap:14px;justify-items:start}
+.clh-local > div{width:100%}
+.clh-lineas{display:grid;gap:18px}
+.clh-lineas span{display:block;margin-bottom:8px;font-weight:600}
+.clh-lineas p{display:flex;flex-wrap:wrap;gap:6px}
+.clh-lineas b{min-width:60px;padding:9px 8px 8px;background:var(--azul);color:#fff;border-bottom:5px solid var(--oro);border-radius:2px;font-size:1.75rem;line-height:1;font-weight:850;font-stretch:75%;text-align:center;font-variant-numeric:tabular-nums}
+.clh-oficial{border-top:1px solid var(--linea)}
+.clh-oficial a{display:grid;grid-template-columns:24px minmax(0,1fr) 18px;gap:14px;align-items:center;min-height:68px;padding:10px 0;border-bottom:1px solid var(--linea);color:var(--titulo);text-decoration:none}
+.clh-oficial strong{display:block;line-height:1.3}
+.clh-oficial small{display:block;font-size:.875rem;line-height:1.35;color:var(--tinta-2)}
+.clh-oficial + div{margin-top:-18px}
+.clh-puntos{display:grid;gap:12px}
+.clh-puntos ul{display:grid;gap:12px}
+.clh-puntos li{position:relative;padding-left:20px}
+.clh-puntos li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;background:var(--marca)}
+.clh-ojo{color:var(--tinta-2);font-size:.9375rem}
+.clh-dospartes{display:grid;gap:26px}
+.clh-datos{display:grid;gap:14px;align-content:start}
+.clh-abre{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px}
+.clh-abre strong{display:block;font-size:1.125rem;line-height:1.3;color:var(--titulo)}
+.clh-abre strong:empty{display:none}
+.clh-abre .icono{color:var(--titulo)}
+.clh-calc .segmentos button{flex:1 0 auto}
+.clh-precios li:not(.sub){display:grid;grid-template-columns:minmax(0,1fr) 44px 32px 44px;align-items:center;min-height:66px;border-bottom:1px solid var(--linea)}
+.clh-precios p{line-height:1.3}
+.clh-precios p span{display:block;color:var(--tinta-2)}
+.clh-precios li > b{text-align:center;font-size:1.5rem;font-weight:800;font-stretch:75%;color:var(--tinta-2)}
+.clh-precios li.si > b{color:var(--titulo)}
+.clh-precios .boton-icono{color:var(--titulo);border:1.5px solid var(--linea-2)}
+.clh-precios .boton-icono:disabled{opacity:.35;cursor:default}
+.clh-precios li.sub{padding-top:12px}
+.clh-total{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:76px;margin-top:14px;padding:12px 16px;background:var(--azul);color:#fff;border-top:6px solid var(--oro)}
+.clh-total .cifra{color:var(--oro);font-size:2.5rem}
+
+/* ---------- El club hoy ---------- */
+.clh-obras{display:grid;gap:22px}
+.clh-cien{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:3px}
+.clh-cien i{aspect-ratio:3/4;border-radius:1px;cursor:pointer}
+.clh-obras i.uno{background:var(--oro)}.clh-obras i.dos{background:var(--celeste)}.clh-obras i.tres{background:#fff}.clh-obras i.cuatro{border:1.5px solid var(--linea-2)}
+.clh-obras .no{opacity:.25}
+.clh-partes button{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid var(--linea);background:none;text-align:left;line-height:1.3;cursor:pointer}
+.clh-partes button.no{opacity:.55}
+.clh-partes i{width:16px;height:16px;border-radius:1px}
+.clh-partes b{font-size:1.125rem;font-weight:800;font-stretch:80%}
+.clh-plata{display:grid;gap:18px}
+.clh-plata li{display:grid;grid-template-columns:148px minmax(0,1fr);gap:12px}
+.clh-plata span{color:var(--tinta-2);line-height:1.4}
+.clh-plata .t2{font-variant-numeric:tabular-nums;white-space:nowrap}
+.clh-nota{display:grid;grid-template-columns:44px minmax(0,1fr) 18px;gap:12px;align-items:center;width:100%;min-height:72px;padding:13px 0;border:0;border-top:1px solid var(--linea);background:none;text-align:left;cursor:pointer}
+.clh-nota:last-child{border-bottom:1px solid var(--linea)}
+.clh-nota small{align-self:start;padding-top:2px;font-size:.875rem;color:var(--tinta-2)}
+.clh-nota strong{display:block;margin-bottom:6px;line-height:1.3}
+.clh-pol{display:grid;gap:10px;justify-items:start;padding-top:20px;border-top:6px solid var(--oro)}
+.clh-tit li{border-bottom:1px solid var(--linea)}
+.clh-tit a{display:block;padding:13px 0;color:var(--tinta);text-decoration:none}
+.clh-tit strong{display:block;font-weight:650;line-height:1.35}
+.clh-tit small{font-size:.875rem;color:var(--tinta-2)}
+
+/* ---------- Más Boca ---------- */
+.clh-quees{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px;padding-top:12px;border-top:6px solid var(--oro);margin-bottom:-6px}
+.clh-quees p:first-child{font-weight:700}
+.clh-ult{display:grid;gap:5px;padding-left:14px;border-left:6px solid var(--oro)}
+.clh-fem{padding-bottom:30px}
+.clh-fem .clh-quees{margin:0;padding:12px 0;border-color:var(--linea);border-width:1px}
+.clh-franja{margin-top:34px;background:var(--oro)}
+.clh-franja .cont{position:relative;display:flex;align-items:center;min-height:104px}
+.clh-franja h2{max-width:calc(100% - 128px);color:var(--noche);font-size:2rem;font-weight:900;line-height:.95}
+.clh-franja .copa-img{position:absolute;right:calc(var(--lado-d) - 14px);top:-46px;width:152px;height:auto}
+.clh-fem-t{display:grid;gap:18px;padding-top:28px}
+.clh-fem-t > div{display:grid;gap:12px;align-content:center}
+.clh-van{font-size:min(46vw,13rem);line-height:.76;font-weight:900;font-stretch:66%;letter-spacing:-.03em;color:var(--oro);margin-left:-.03em}
+.clh-res > div:last-child{display:grid;gap:12px;align-content:start}
+.clh-basquet .cont.dos > .seccion{padding-top:34px}
+.clh-parquet{position:relative;height:336px;font-stretch:85%;font-size:.9375rem;line-height:1.45}
+.clh-parquet svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:rgba(255,255,255,.34);stroke-width:2}
+.clh-parquet svg *{vector-effect:non-scaling-stroke}
+.clh-parquet .aro{stroke:var(--oro);stroke-width:3}
+.clh-parquet div{position:absolute;text-align:center}
+.clh-parquet b{display:block;color:var(--oro);font-weight:750}
+.clh-parquet span{display:block;white-space:nowrap}
+.clh-parquet .internos{left:33%;right:33%;top:40px}
+.clh-parquet .escoltas{left:2%;width:33%;top:214px}
+.clh-parquet .aleros{right:2%;width:33%;top:214px}
+.clh-parquet .bases{left:30%;right:30%;bottom:30px}
+
+@media (hover:hover){.clh-oficial a:hover strong,.clh-nota:hover strong,.clh-tit a:hover strong{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}}
+@media (min-width:860px){
+  .clh-fem{padding-bottom:0}
+  .clh-franja{margin-top:44px}
+  .clh-franja .cont{min-height:128px}
+  .clh-franja h2{max-width:none;font-size:min(3.75rem,5.2vw)}
+  .clh-franja .copa-img{right:16px;top:-84px;width:min(280px,23vw)}
+  .clh-fem .clh-fem-t{padding-right:min(300px,25vw)}
+  .clh-fem-t{grid-template-columns:auto minmax(0,440px);justify-content:start;gap:48px;padding-block:44px 48px}
+  .clh-van{font-size:min(19rem,25vw)}
+  .clh-res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 72px}
+  .clh-res .clh-quees{grid-column:1/-1}
+  .clh-banda{margin-top:64px;padding-bottom:56px}
+  .cabeza + .clh-banda{margin-top:0}
+  .clh-pasa{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:64px;align-items:center}
+  .clh-local{grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+  .clh-ficha{align-content:center}
+  .clh-tanteador{grid-template-columns:90px minmax(0,1fr) 90px}
+  .clh-tanteador .esc{width:72px;height:72px}
+  .clh-tanteador p b{font-size:7rem}
+  .clh-col{grid-template-rows:76px 76px auto}
+  .clh-col i{width:22px;height:21px}
+  .clh-col .res{width:26px;height:26px}
+  .clh-prox{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;padding-inline:12px}
+  .clh-dospartes{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}
+  .clh-tv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 72px}
+  .clh-dospartes > .clh-datos{gap:20px}
+  .clh-obras{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:56px;align-items:center}
+  .clh-plata{gap:22px}
+  .clh-plata li{grid-template-columns:184px minmax(0,1fr);gap:20px}
+  .clh-tit{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+}

@@ -1,0 +1,48 @@
+/* La Bombonera en 3D: el dibujo llega de borde a borde y los mandos quedan pegados abajo, siempre a mano */
+.bom-escena{position:relative;overflow:hidden;height:clamp(380px,calc(100vh - var(--alto-top) - var(--alto-nav) - 178px),760px);height:clamp(380px,calc(100dvh - var(--alto-top) - var(--alto-nav) - 178px),760px);--fondo:var(--noche)}
+.bom-tapa,.bom-lienzo{position:absolute;inset:0;width:100%;height:100%}
+.bom-tapa{background:url("../img/bombonera.webp") 50% 50%/cover}
+.bom-lienzo{display:block;opacity:0;transition:opacity .5s;touch-action:none;cursor:grab;outline-offset:-3px!important;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.bom-lienzo:active{cursor:grabbing}
+.bom-lista .bom-lienzo{opacity:1}
+.bom-titulo{position:absolute;left:0;top:0;padding:14px var(--lado-d) 0 var(--lado);pointer-events:none;text-shadow:0 1px 14px rgba(0,16,60,.55),0 0 3px rgba(0,16,60,.45)}
+.bom-titulo .volver{pointer-events:auto;margin-top:-6px}
+.bom-titulo h1{font-size:clamp(2.5rem,11vw,4.25rem)}
+.bom-zoom{position:absolute;right:var(--lado-d);top:12px;display:flex;flex-direction:column;background:var(--noche);border-radius:var(--r)}
+.bom-pista{text-wrap:balance;position:absolute;left:0;right:0;bottom:0;padding:26px var(--lado-d) 12px var(--lado);font-size:.9375rem;font-weight:600;color:#fff;text-shadow:0 0 6px #001547,0 1px 2px #001547,0 0 14px #001547;pointer-events:none}
+.bom-ficha{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:flex-start;gap:10px;padding:14px calc(var(--lado-d) - 10px) 16px var(--lado);background:var(--noche);border-top:6px solid var(--oro)}
+.bom-ficha > div{flex:1}
+.bom-ficha p{margin-top:5px;font-size:.9375rem;line-height:1.4}
+.bom-ficha .boton-icono{margin-top:-6px}
+.bom-mandos .cont{display:grid;gap:12px;padding-top:12px;padding-bottom:14px}
+.bom-vistas{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.bom-mandos .chip{border-color:transparent;background:rgba(157,188,255,.16);font-stretch:88%;padding-inline:4px}
+.bom-botones{display:grid;grid-template-columns:1.5fr 1fr;gap:10px}
+.bom-late{font-size:1.1875rem;font-weight:850;font-stretch:80%}
+.bom-hora{padding-inline:10px}
+.bom-aviso{font-size:.8125rem;color:var(--tinta-2)}
+.bom-pasos p{margin-top:3px}
+.bom-ir{min-height:44px;padding:0;border:0;background:none;color:var(--enlace);font-weight:600;font-size:.9375rem;text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;cursor:pointer}
+.bom-abajo .desplegable .pares{padding-bottom:18px}
+/* Respaldo sin 3D */
+.bom-sin3d .bom-escena{height:auto;display:flex;flex-direction:column;align-items:center;padding-bottom:12px}
+.bom-sin3d .bom-titulo{position:static;align-self:stretch;text-shadow:none}
+.bom-sin3d .bom-titulo{width:100%;max-width:1120px;margin-inline:auto}
+.bom-sin3d :is(.bom-ficha,.bom-pista){position:static;width:100%;max-width:560px;border-radius:0}
+.bom-sin3d .bom-pista{padding-top:4px;text-align:center}
+.bom-plano{display:block;width:min(100%,520px);max-height:72vh;padding:16px var(--lado)}
+.bom-plano .bom-filas{fill:none;stroke:#001547;stroke-width:.35;opacity:.45;pointer-events:none}
+.bom-plano .bom-s{cursor:pointer;stroke:var(--noche);stroke-width:.8;outline:none}
+.bom-plano .bom-s:is(.si,:focus-visible){stroke:#fff;stroke-width:2}
+@media (min-width:860px){
+  .bom-escena{height:clamp(440px,calc(100vh - var(--alto-top) - 116px),860px)}
+  .bom-titulo{left:max(0px,calc((100vw - 1120px)/2));padding-top:22px}
+  .bom-pista{left:max(0px,calc((100vw - 1120px)/2))}
+  .bom-ficha{left:max(20px,calc((100vw - 1120px)/2 + 20px));right:auto;bottom:20px;width:400px;border-radius:0 0 var(--r) var(--r)}
+  .bom-mandos .cont{grid-template-columns:auto auto;justify-content:space-between;align-items:center}
+  .bom-vistas{grid-template-columns:repeat(4,104px)}
+  .bom-botones{grid-template-columns:170px 150px}
+  .bom-aviso{grid-column:1/-1;margin-top:-4px}
+}
+@media (max-width:374px){.bom-botones{grid-template-columns:1fr 1fr}}
+@media (orientation:landscape) and (max-height:500px){.bom-escena{height:calc(100dvh - var(--alto-top) - var(--alto-nav) - 56px);min-height:170px}.bom-lienzo{touch-action:pan-y}.bom-titulo h1{font-size:2.25rem}}

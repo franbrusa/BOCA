@@ -1,1 +1,22 @@
-{"name":"Boca Juniors","short_name":"Boca","start_url":"./","display":"standalone","background_color":"#002a7a","theme_color":"#002a7a","lang":"es-AR","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "id": "./",
+  "name": "Boca Juniors",
+  "short_name": "Boca",
+  "description": "Todo Boca: el próximo partido, el fixture, las noticias, el plantel y la historia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#002a7a",
+  "theme_color": "#002a7a",
+  "lang": "es-AR",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ],
+  "shortcuts": [
+    {"name": "Fixture", "url": "./#fixture", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Noticias", "url": "./#noticias", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Plantel", "url": "./#plantel", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Títulos", "url": "./#club/titulos", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}

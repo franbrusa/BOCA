@@ -1,0 +1,21 @@
+/* El punto del partido en vivo y la formación */
+.punto-vivo{width:11px;height:11px;border-radius:50%;background:var(--oro);box-shadow:0 0 0 2px var(--noche)}
+.formacion{display:flex;flex-direction:column;gap:14px}
+.campo-juego{position:relative;display:flex;flex-direction:column;gap:14px;padding:20px 4px 18px;overflow:hidden;background:#23713f repeating-linear-gradient(180deg,rgba(255,255,255,.06) 0 44px,transparent 44px 88px)}
+.campo-juego::before{content:"";position:absolute;left:50%;top:-52px;width:104px;height:104px;margin-left:-52px;border:2px solid rgba(255,255,255,.5);border-radius:50%}
+.campo-juego::after{content:"";position:absolute;left:26%;right:26%;bottom:-2px;height:58px;border:2px solid rgba(255,255,255,.5)}
+.campo-juego > div{position:relative;z-index:1;display:flex;justify-content:space-evenly;gap:2px}
+.en-cancha{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1 1 0;max-width:86px;padding:0;border:0;background:none;color:#fff;font-size:.8125rem;font-weight:650;font-stretch:88%;line-height:1.15;text-align:center}
+button.en-cancha{cursor:pointer}
+.en-cancha > span:nth-child(2){overflow-wrap:anywhere;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.en-cancha .cara.con img{box-shadow:0 0 0 2px #fff}
+.en-cancha small{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px;min-height:14px;font-size:.8125rem;font-weight:500}
+.pelota{display:block;width:15px;height:15px}.pelota circle{fill:#fff;stroke:#001547;stroke-width:1.2}.pelota path{fill:#001547}
+.tarjeta{display:inline-block;width:9px;height:12px;border-radius:1px;background:#ffd400;box-shadow:0 0 0 1px rgba(0,0,0,.3)}.tarjeta.roja{background:#d92c20}
+.banco li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid var(--linea);font-size:.9375rem}
+.banco li:last-child{border-bottom:0}
+.banco b{text-align:right;font-weight:800;font-stretch:75%;font-size:1.125rem;color:var(--titulo)}
+.banco span{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.banco button{min-height:44px;padding:0;border:0;background:none;color:var(--enlace);font-weight:600;text-align:left;cursor:pointer}
+.banco small{font-size:.8125rem;color:var(--tinta-2);text-align:right}
+@media (prefers-reduced-motion:no-preference){@keyframes late{50%{opacity:.3}}.punto-vivo{animation:late 1.3s infinite}}

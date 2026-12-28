@@ -1,0 +1,29 @@
+/* Búsqueda global: arriba el campo, abajo la lista. El alto queda fijo para que nada salte al escribir. */
+.hoja.bus-hoja{height:calc(100vh - env(safe-area-inset-top,0px) - 28px);height:calc(100dvh - env(safe-area-inset-top,0px) - 28px)}
+.bus-hoja .hoja-cuerpo{padding-top:0;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px) + var(--bus-teclado,0px));gap:0}
+.bus-campo{position:sticky;top:0;z-index:2;display:flex;align-items:center;padding:4px 0 14px;background:var(--fondo)}
+.bus-campo > .icono{position:absolute;left:13px;color:var(--tinta-2);pointer-events:none}
+.bus-campo .campo{min-height:52px;padding-inline:46px;font-size:1.125rem;-webkit-appearance:none;appearance:none}
+.bus-campo .campo::-webkit-search-cancel-button{display:none}
+.bus-campo .campo:focus{outline:3px solid var(--oro);outline-offset:0;border-color:var(--titulo)}
+.bus-campo button{position:absolute;right:4px}
+.bus-lista{display:grid;gap:22px}
+.bus-lista h3{padding-bottom:6px;border-bottom:2px solid var(--titulo)}
+.bus-fila{display:grid;grid-template-columns:40px minmax(0,1fr);gap:13px;align-items:center;width:calc(100% + 24px);min-height:58px;margin-inline:-12px;padding:8px 12px;border:0;background:none;color:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.bus-fila + .bus-fila{box-shadow:inset 0 1px var(--linea)}
+.bus-dib{display:grid;place-items:center;width:40px;color:var(--titulo)}
+.bus-fila strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:650;line-height:1.25}
+.bus-fila small{display:block;margin-top:1px;font-size:.875rem;line-height:1.35;color:var(--tinta-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bus-fila mark{background:none;color:inherit;box-shadow:inset 0 -.42em rgba(255,196,35,.55)}
+[data-tema="oscuro"] .bus-fila mark{box-shadow:none;color:var(--oro)}
+.bus-mas{min-height:48px;padding:0;border:0;background:none;color:var(--enlace);font-weight:650;cursor:pointer}
+.bus-ult{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px}
+.bus-lista .vacio{display:grid;gap:4px}
+@media (hover:hover){.bus-fila[aria-selected="true"]{background:var(--papel);box-shadow:inset 6px 0 var(--oro)}}
+@media (min-width:860px){
+  .hoja.bus-hoja{align-self:flex-start;height:min(720px,calc(100vh - 96px));max-width:680px;margin:48px auto 0;border-left:0;border-top:6px solid var(--oro)}
+}
+@media (min-width:860px) and (prefers-reduced-motion:no-preference){
+  .hoja.bus-hoja{animation-name:bus-baja}
+  @keyframes bus-baja{from{transform:translateY(-24px)}}
+}

@@ -1,0 +1,200 @@
+/* Portada. La camiseta manda y la franja de oro cruza toda la pantalla con el nombre del rival. */
+.ini.vista{padding-bottom:24px}
+.ini-portada{position:relative;display:flex;flex-direction:column;isolation:isolate;overflow:hidden;
+  height:calc(100vh - var(--alto-top) - var(--alto-nav));height:calc(100svh - var(--alto-top) - var(--alto-nav));min-height:560px;max-height:860px}
+.ini-portada.con-marcador,.letra-grande .ini-portada{height:auto;max-height:none;min-height:calc(100svh - var(--alto-top) - var(--alto-nav))}
+.con-marcador .ini-camiseta,.letra-grande .ini-camiseta{min-height:270px}
+.ini-tribuna{display:none;position:absolute;z-index:-1;left:0;top:0;width:100%;height:100%}
+.ini-marco{flex:1;display:flex;flex-direction:column;min-height:0}
+.ini-camiseta{flex:1 1 0;min-height:0;display:grid;grid-template:100%/100%;place-items:center;padding:4px 8px 0;perspective:900px;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.ini-tela{width:100%;height:100%;display:grid;grid-template:100%/100%;place-items:center;will-change:transform}
+.ini-tela > *{width:100%;height:100%;max-width:440px;display:block;pointer-events:none}
+.ini-datos{flex:none;display:flex;flex-direction:column}
+.ini-torneo{order:1;margin:11px var(--lado-d) 0 var(--lado);font-size:1rem;line-height:1.3;color:var(--sobre-azul-2)}
+.ini-rival{background:var(--oro);color:var(--noche);margin-top:-10px;padding:9px var(--lado-d) 8px var(--lado);font-size:3.5rem;line-height:1;font-weight:900;letter-spacing:-.012em;white-space:nowrap;min-height:66px;display:flex;align-items:center;position:relative}
+.ini-rival span{display:inline-block;flex:none;font-stretch:70%}
+.ini-cuando{margin:12px var(--lado-d) 0 var(--lado);font-size:1rem;line-height:1.35}
+.ini-cuando b{font-size:1.25rem;font-weight:750;font-stretch:82%;margin-right:3px}
+.ini-cuando span{display:inline-block;font-stretch:92%}
+.ini-cuando span,.ini-cuando p + p{color:var(--sobre-azul-2)}
+.ini-torneo + .ini-rival + .ini-cuando{order:0}
+.ini-torneo ~ .ini-botones{order:2}
+.ini-torneo{order:1;margin-top:2px}
+.ini-botones{display:flex;gap:10px;margin:14px var(--lado-d) 14px var(--lado)}
+.ini-botones .boton{padding:6px 14px;min-height:56px}
+.ini-agendar{flex:1;justify-content:flex-start!important;text-align:left!important}
+.ini-agendar span{font-size:1.125rem;font-weight:800;line-height:1.1}
+.ini-agendar small{display:block;margin-top:2px;font-size:.8125rem;font-weight:550;font-stretch:84%}
+.ini-comp span{display:none}
+@media (max-width:859px){.tres small,.ini-torneo.pc{display:none}}
+@media (max-width:359px){.ini-botones .boton{padding-inline:10px}.tres .ini-agendar .icono{display:none}}
+/* Los próximos cinco */
+.ini-tira{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0 max(6px,calc(var(--lado-d) - 14px)) 0 max(6px,calc(var(--lado) - 14px));background:var(--noche)}
+.ini-tira button{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:98px;padding:11px 3px 8px;border:0;background:none;color:#fff;cursor:pointer;text-align:center}
+.ini-tira small{font-size:.8125rem;line-height:1;color:var(--sobre-azul-2);white-space:nowrap}
+.ini-tira .esc{width:30px;height:30px}
+.ini-tira b{font-size:.8125rem;line-height:1.08;font-weight:650;font-stretch:66%;max-width:100%;text-wrap:balance}
+.ini-tira span:last-child{display:none}
+.ini-tira [aria-pressed="true"]::before{content:"";position:absolute;left:6px;right:6px;top:0;height:5px;background:var(--oro)}
+.ini-tira [aria-pressed="true"] :is(b,small){color:var(--oro)}
+/* Día de partido */
+.fiesta .ini-tribuna{display:block;height:74%;cursor:pointer}
+.fiesta .ini-camiseta{pointer-events:auto}
+.fiesta .ini-datos{background:var(--azul)}
+.fiesta .ini-tela{filter:drop-shadow(0 10px 22px rgba(0,8,40,.6))}
+.fiesta .ini-rival{margin-top:0;border-top:7px solid var(--azul)}
+.ini-cuando .punto-vivo{display:inline-block;margin-right:10px;vertical-align:.04em}
+.ini-goles{margin-top:5px;line-height:1.45}
+.ini-cuando .ini-goles b{display:inline;font-size:inherit;line-height:inherit;font-stretch:100%;margin-right:4px}
+.ini-cuando a{display:inline-block;padding:11px 0;margin:-11px 0;color:#fff}
+.con-marcador .ini-botones{flex-wrap:nowrap}
+.con-marcador .ini-botones .boton:not(.ini-comp){flex:1 1 auto;padding-inline:8px}
+.con-marcador .ini-comp{flex:none}
+
+/* ---------- Desde tu última visita ---------- */
+.ini-visita ul{border-top:3px solid var(--oro)}
+.ini-visita :is(button,a){display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center;width:100%;min-height:60px;padding:9px 0;border:0;border-bottom:1px solid var(--linea);background:none;color:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.ini-visita li:last-child > *{border-bottom:0}
+.ini-visita .icono{color:var(--titulo);width:26px;height:26px}
+.ini-visita b{display:block;font-weight:700;line-height:1.25}
+.ini-visita small{font-size:.875rem;color:var(--tinta-2)}
+
+/* ---------- Lo que está pasando ---------- */
+.ini-nota{display:grid;grid-template-columns:82px minmax(0,1fr);gap:15px;align-items:center;width:100%;padding:15px 0;border:0;border-bottom:1px solid var(--linea);background:none;color:inherit;text-align:left;cursor:pointer}
+.ini-pasa li:last-child .ini-nota{border-bottom:0}
+.ini-prenda{display:block;width:100%}
+.ini-prenda > svg{display:block;width:100%;height:auto}
+.ini-prenda.icono-solo{display:grid;place-items:center;aspect-ratio:1138/1100;background:var(--azul);border-radius:var(--r);color:var(--oro)}
+[data-tema="oscuro"] .ini-prenda.icono-solo{background:var(--papel)}
+.ini-prenda.icono-solo > svg{width:42px;height:42px;stroke-width:1.5}
+.ini-nota-t{display:flex;flex-direction:column;gap:6px}
+.ini-nota-t > b{font-size:1.25rem;line-height:1.12;font-weight:750;font-stretch:80%;color:var(--titulo);text-wrap:balance}
+.ini-copete{display:none;color:var(--tinta-2);line-height:1.45}
+.ini-pie{display:flex;flex-wrap:wrap;align-items:center;gap:3px 14px}
+.ini-est{font-size:.875rem;font-weight:700;line-height:1.25}
+.ini-pie small{font-size:.875rem;color:var(--tinta-2)}
+@media (hover:hover){.ini-nota:hover .ini-nota-t > b,.ini-visita button:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}}
+
+/* ---------- Último partido ---------- */
+.ini-tablero{display:grid;grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr);gap:0 .8rem;align-items:center;width:100%;padding:18px 0;border:0;border-block:3px solid var(--titulo);background:none;color:inherit;cursor:pointer}
+.ini-tablero > :nth-child(4){order:3}.ini-tablero > :nth-child(3){order:4}
+.ini-tablero strong{font-size:5.5rem;line-height:.8;font-weight:900;font-stretch:75%;color:var(--titulo);font-variant-numeric:tabular-nums}
+.ini-eq{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.ini-eq b{font-size:1rem;line-height:1.15;font-weight:700;font-stretch:88%}
+
+.ini-tablero > :nth-child(2)::after{content:"";display:inline-block;width:.24em;height:.13em;margin:0 0 .26em .16em;background:var(--titulo)}
+.ini-racha{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid var(--linea)}
+
+/* ---------- Un día como hoy: la franja ---------- */
+.ini-efeme{margin-top:52px;background:var(--oro);color:var(--noche);--titulo:var(--noche);--tinta:var(--noche);--tinta-2:#26345c;--enlace:var(--noche);--linea:rgba(0,21,71,.3);overflow:hidden}
+.ini-efeme .cont{padding-block:0 26px}
+.ini-anio{font-size:min(58vw,17rem);line-height:.74;font-weight:900;font-stretch:62%;letter-spacing:-.035em;color:var(--azul);margin:0 0 24px -.03em;padding-top:.09em;font-variant-numeric:lining-nums;white-space:nowrap}
+.ini-efe-t{display:flex;flex-direction:column;gap:9px}
+.ini-efe-c{font-weight:650;line-height:1.35}
+.ini-efeme h3{margin-top:8px}
+.ini-efe-ir > *{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:inherit;font-weight:750;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.ini-efeme.chico .cont{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding-block:24px 22px}
+.ini-efeme.chico .ini-anio{font-size:5.75rem;margin:0;padding:.06em 0 0;writing-mode:vertical-rl;letter-spacing:-.02em;line-height:.8}
+.ini-efeme.chico h2{font-size:1.625rem;line-height:1.05}
+.ini-efeme.chico button{min-height:44px;margin:-12px 0;padding:0;border:0;background:none;color:inherit;font-weight:750;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.ini-efeme.chico .ini-efe-c{padding-top:9px;border-top:1px solid var(--linea);font-weight:500;font-size:.9375rem}
+.ini-efeme :focus-visible{outline-color:var(--azul)!important}
+
+/* ---------- Juego del día ---------- */
+.ini-juego{padding-bottom:50px}
+.ini-op{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ini-op button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;min-height:64px;padding:9px 11px;border:2px solid var(--linea-2);border-radius:var(--r);background:none;color:var(--tinta);font-weight:700;font-stretch:86%;line-height:1.15;text-align:left;cursor:pointer}
+.ini-op .esc{width:32px;height:32px}
+.ini-op span:not(.esc){font-stretch:76%;overflow-wrap:anywhere}
+.ini-op button:disabled{cursor:default}
+.ini-op .bien{background:var(--oro);border-color:var(--oro);color:var(--noche);--titulo:var(--noche);--papel:#fff}
+.ini-op .no{border-color:var(--linea);color:var(--tinta-2)}
+.ini-op .mal .icono{color:var(--error)}
+
+/* ---------- Las copas del año ---------- */
+.ini-copas{padding:42px 0 28px}
+.ini-copas-t{display:flex;flex-direction:column;gap:8px}
+.ini-copas .bajada a{display:inline-block;padding:10px 0;margin:-10px 0;font-weight:650}
+.ini-copas ul{display:grid;grid-template-columns:repeat(min(var(--n),3),minmax(0,1fr));gap:24px 6px;margin:20px -8px 18px}
+.ini-copas li button{position:relative;display:flex;flex-direction:column;align-items:center;width:100%;padding:0;border:0;background:none;color:#fff;text-align:center;cursor:pointer}
+.ini-copas img{display:block;width:100%;height:auto}
+.ini-copas b{width:100%;padding-top:13px;border-top:5px solid var(--oro);font-size:1.25rem;line-height:1.05;font-weight:850;font-stretch:72%}
+.ini-copas li span{margin-top:6px;padding:0 4px;font-size:.875rem;line-height:1.25;font-stretch:88%}
+.ini-copas small{margin-top:4px;font-size:.8125rem;color:var(--sobre-azul-2);font-stretch:85%}
+@media (prefers-reduced-motion:no-preference){.ini-tela{transition:transform .22s ease-out}.ini-copas img{transition:transform .25s ease-out}
+  @media (hover:hover){.ini-copas button:hover img{transform:translateY(-8px) scale(1.03)}}}
+
+/* ---------- Pantallas bajas ---------- */
+@media (max-width:859px) and (max-height:700px){.ini-portada{min-height:510px}.ini-botones{margin-block:9px 9px}.ini-tira button{min-height:88px;padding-top:9px}.ini-tira .esc{width:24px;height:24px}.ini-cuando{margin-top:8px}}
+
+/* =========================== PC: la franja cruza de lado a lado a la altura de la camiseta =========================== */
+@media (min-width:860px){
+  .ini-portada{--h:min(630px,48vw,max(470px,calc(100svh - var(--alto-top) - 158px)));height:auto;min-height:0;max-height:none}
+  .ini-marco{position:relative;display:grid;grid-template-columns:calc(var(--h)*1.0345) minmax(0,1fr);width:100%;max-width:1280px;margin-inline:auto;padding-inline:var(--lado) var(--lado-d)}
+  .ini-marco::before{content:"";position:absolute;z-index:-1;left:-50vw;right:-50vw;top:calc(var(--h)*.2455);height:calc(var(--h)*.186);background:var(--oro)}
+  .ini-camiseta{height:var(--h);padding:0;cursor:grab}
+  .ini-tela > *{max-width:none}
+  .ini-datos{height:var(--h);padding:0 0 0 20px}
+  .ini-torneo{order:0;height:calc(var(--h)*.2455);margin:0;display:flex;align-items:flex-end;padding-bottom:16px;font-size:1.25rem;color:#fff;font-weight:600}
+  .ini-rival{order:0;height:calc(var(--h)*.186);min-height:0;margin:0;padding:0;background:none;border:0!important;font-size:calc(var(--h)*.19)}
+  .ini-cuando,.ini-torneo + .ini-rival + .ini-cuando{order:0;margin:26px 0 0;font-size:1.25rem;line-height:1.45}
+  .ini-cuando b{display:block;font-size:2.25rem;line-height:1.05;font-weight:800;font-stretch:75%;margin-bottom:6px}
+  .ini-botones{margin:26px 0 0;flex-wrap:wrap}
+  .ini-agendar{flex:none;padding-right:22px!important}
+  .ini-comp span{display:inline}
+  .ini-tira{background:none;padding:0}
+  .ini-portada > .ini-tira{width:100%;max-width:1120px;margin-inline:auto;padding:0 var(--lado-d) 26px var(--lado);gap:20px}
+  .ini-tira button{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:12px;row-gap:1px;align-content:center;justify-items:start;align-items:center;min-height:104px;padding:14px 6px 10px 0;border-top:2px solid rgba(255,255,255,.32);text-align:left}
+  .ini-tira .esc{grid-row:1/4;grid-column:1;width:44px;height:44px}
+  .ini-tira :is(small,b,span:last-child){grid-column:2}
+  .ini-tira small{font-size:.9375rem;line-height:1.2}
+  .ini-tira b{font-size:1.1875rem;font-weight:750;font-stretch:75%;line-height:1.05}
+  .ini-tira span:last-child{display:block;font-size:.875rem;color:var(--sobre-azul-2)}
+  .ini-tira [aria-pressed="true"]::before{left:0;right:0;top:-2px}
+  @media (hover:hover){.ini-tira button:hover b{color:var(--oro)}}
+  .fiesta .ini-tribuna{height:100%}
+  .fiesta .ini-datos{background:none}
+  .fiesta .ini-torneo{padding:0}.fiesta .ini-torneo span{padding:9px 18px;margin-left:-18px;background:var(--noche)}
+  .fiesta .ini-cuando,.fiesta .ini-botones{width:min(572px,100% + 18px);margin:0 0 0 -18px!important;padding:24px 18px 0;background:var(--noche)}
+  .fiesta .ini-botones{padding-block:20px 22px}
+  .fiesta .ini-tira{background:var(--noche);max-width:none!important;padding-inline:max(var(--lado),calc((100vw - 1120px)/2 + var(--lado)))!important}
+  .ini-portada.con-marcador{min-height:0}
+  .con-marcador .ini-botones .boton:not(.ini-comp){flex:none;padding-inline:20px}
+  .ini-goles{margin-top:8px}
+
+  .ini-visita ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
+  .ini-visita ul li > *{border-bottom:0;align-items:start;padding-top:16px}
+  .ini-dos{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:0 72px;align-items:start}
+  .ini-dos .seccion{padding-top:56px}
+  .ini-pasa ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+  .ini-pasa li:first-child{grid-column:1/-1}
+  .ini-pasa li:first-child .ini-nota{grid-template-columns:270px minmax(0,1fr);gap:32px;padding:6px 0 26px;border-bottom:1px solid var(--linea)}
+  .ini-pasa li:first-child .ini-nota-t{gap:13px}
+  .ini-pasa li:first-child .ini-nota-t > b{font-size:2.5rem;line-height:1;font-weight:800;font-stretch:75%}
+  .ini-pasa li:first-child .ini-copete{display:block}
+  .ini-pasa li:first-child .icono-solo > svg{width:110px;height:110px;stroke-width:1.1}
+  .ini-nota{align-items:start;padding-top:22px;border-bottom:0}
+  .ini-ultimo h2{font-size:2.25rem}
+  .ini-tablero{padding:26px 0}
+  .ini-efeme{margin-top:72px}
+  .ini-efeme .cont{display:grid;grid-template-columns:auto minmax(0,1fr);gap:56px;align-items:center;padding-block:0}
+  .ini-efeme.chico .cont{gap:56px;align-items:center;padding-block:34px}
+  .ini-efeme.chico .ini-anio{writing-mode:horizontal-tb;font-size:13rem;line-height:.76;padding:0}
+  .ini-efeme.chico .ini-efe-t{padding-block:0}.ini-efeme.chico h2{font-size:2.5rem}
+  .ini-anio{font-size:23rem;margin:-.02em 0 -.02em -.03em;padding:0;line-height:.76}
+  .ini-efe-t{padding-block:36px}
+  .ini-juego{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px 72px;padding-block:72px}
+  .ini-juego .cab{grid-column:1/-1}
+  .ini-juego .t3{font-size:1.875rem;grid-column:1}
+  .ini-juego :is(.sub,[role="status"],.fuente){grid-column:1}
+  .ini-op{grid-column:2;grid-row:2/7;align-self:start}
+  .ini-op button{min-height:84px;padding:12px 18px;font-size:1.125rem}.ini-op .esc{width:44px;height:44px}
+  .ini-copas{padding:72px 0 44px}
+  .ini-copas .cont{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 56px;align-items:end}
+  .ini-copas-t{align-self:center;gap:18px}.ini-copas h2{font-size:3.5rem;line-height:.95}
+  .ini-copas ul{margin:0 0 22px;gap:24px 0;grid-row:1;grid-column:2}
+  .ini-copas img{width:88%}
+  .ini-copas b{font-size:1.75rem}
+  .ini-copas li span{font-size:1rem}.ini-copas small{font-size:.9375rem}
+  .ini-copas .fuente{grid-column:2}
+}

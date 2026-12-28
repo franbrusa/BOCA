@@ -1,0 +1,512 @@
+{
+ "actualizado": "2026-12-27",
+ "regla": "Mostrar solo lo que está fuera de 'pendientes_no_publicar'. Cada item trae la página leída.",
+ "socios": {
+  "items": [
+   {
+    "dato": "Los socios activos y del interior reservan su lugar partido por partido en Boca Socios, hasta agotar localidades. El club avisa por correo cuándo se abre la reserva.",
+    "fuentes": [
+     "https://eleconomista.com.ar/deportes/boca-vuelve-jugar-bombonera-nueva-modalidad-asistir-socios-n97622/amp"
+    ],
+    "fecha_fuente": "nota por el partido del 28/08/2026 con Lanús",
+    "aviso": "Modalidad anunciada en agosto de 2026; no se confirmó que siga igual en 2027. Antes de eso, para algún partido de copa se cobró un adicional de unos $20.000 (La Número 12, 4/8/2026).",
+    "verificacion": "segunda fuente vista solo como titular: https://www.elgrafico.com.ar/articulo/1038/102245/boca-elimino-el-filtro-para-socios-activos-e-interior-la-nueva-modalidad-para-asistir-a-la-bombonera",
+    "dudoso": true,
+    "motivo": "Lo de 'sin costo adicional' no vale seguro para todos los partidos: La Número 12 (04/08/2026) habla de un adicional de unos $20.000 para socios contra Recoleta, por la Sudamericana, antes de esta modalidad."
+   },
+   {
+    "dato": "El abonado puede confirmar asistencia, liberar su lugar con el Abono Solidario o autorizar a otro socio (grupo de hasta seis).",
+    "fuentes": [
+     "https://eleconomista.com.ar/deportes/boca-vuelve-jugar-bombonera-nueva-modalidad-asistir-socios-n97622/amp"
+    ],
+    "fecha_fuente": "nota por el partido del 28/08/2026 con Lanús",
+    "verificacion": "una sola fuente; no se pudo leer otra"
+   },
+   {
+    "dato": "Para usar estas herramientas hay que aceptar las condiciones nuevas en la web o en la app oficial Boca Socios.",
+    "fuentes": [
+     "https://eleconomista.com.ar/deportes/boca-vuelve-jugar-bombonera-nueva-modalidad-asistir-socios-n97622/amp"
+    ],
+    "fecha_fuente": "nota por el partido del 28/08/2026 con Lanús",
+    "verificacion": "una sola fuente; no se pudo leer otra"
+   }
+  ],
+  "precio_cuota": null,
+  "como_asociarse": null,
+  "nota": "Cuota vigente hoy y pasos para asociarse: no confirmados. Lo único leído es la cuota de agosto de 2026 (cuota_referencia).",
+  "cuota_referencia": {
+   "dudoso": true,
+   "motivo": "Valores de agosto de 2026, de un sitio partidario y sin segunda fuente. Pudieron cambiar. No presentarlos como la cuota de hoy.",
+   "vigente_desde": "2026-08-01",
+   "fuente": "https://lanumero12.com.ar/boca-cuota-agosto-2026/",
+   "fecha_fuente": "04/08/2026",
+   "valores": [
+    {
+     "categoria": "Activo (mayor de 18)",
+     "pesos": 44800
+    },
+    {
+     "categoria": "Activa (mayor de 18)",
+     "pesos": 44700
+    },
+    {
+     "categoria": "Cadete (mayor de 14)",
+     "pesos": 43500
+    },
+    {
+     "categoria": "Menor (mayor de 5)",
+     "pesos": 41600
+    },
+    {
+     "categoria": "Interior (más de 100 km)",
+     "pesos": 40600
+    },
+    {
+     "categoria": "Adherente",
+     "pesos": 22400
+    },
+    {
+     "categoria": "Adherente del interior (más de 100 km)",
+     "pesos": 20300
+    }
+   ],
+   "nota": "La fuente pone $100 menos para Activa que para Activo; se copió tal cual."
+  }
+ },
+ "entradas": {
+  "items": [
+   {
+    "dato": "Precio mínimo de la general en Primera División para 2027: $60.000.",
+    "fuentes": [
+     "https://www.lanacion.com.ar/deportes/futbol/la-afa-volvio-a-aumentar-las-entradas-ir-a-la-cancha-en-2027-le-gano-a-la-inflacion-nid24122026/"
+    ],
+    "fecha_fuente": "24/12/2026",
+    "pesos": 60000,
+    "verificacion": "segunda fuente vista solo como titular: https://prensamercosur.org/2026/12/25/la-afa-aumento-las-entradas-ir-a-la-popular-costara-60-000/"
+   },
+   {
+    "dato": "Precio mínimo de la general en fútbol femenino para 2027: $35.000.",
+    "fuentes": [
+     "https://www.lanacion.com.ar/deportes/futbol/la-afa-volvio-a-aumentar-las-entradas-ir-a-la-cancha-en-2027-le-gano-a-la-inflacion-nid24122026/"
+    ],
+    "fecha_fuente": "24/12/2026",
+    "pesos": 35000,
+    "verificacion": "una sola fuente; no se pudo leer otra"
+   },
+   {
+    "dato": "Precio mínimo de la general en futsal para 2027: $25.000.",
+    "fuentes": [
+     "https://www.lanacion.com.ar/deportes/futbol/la-afa-volvio-a-aumentar-las-entradas-ir-a-la-cancha-en-2027-le-gano-a-la-inflacion-nid24122026/"
+    ],
+    "fecha_fuente": "24/12/2026",
+    "pesos": 25000,
+    "verificacion": "una sola fuente; no se pudo leer otra"
+   },
+   {
+    "dato": "El museo no vende entradas para partidos ni recitales.",
+    "fuentes": [
+     "https://www.museoboquense.com/"
+    ],
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026",
+    "verificacion": "releído en la página oficial del museo"
+   }
+  ],
+  "nota": "Son mínimos que fija la AFA para todos los clubes; no es el precio de Boca."
+ },
+ "museo": {
+  "nombre": "Museo de la Pasión Boquense",
+  "direccion": "Brandsen 805, CABA",
+  "telefono": "+54 11 4362-1100",
+  "email": "info@museoboquense.com",
+  "horario": "Lunes a domingo de 10 a 18. La boletería cierra 17:30.",
+  "aviso": "Puede cambiar por partidos o entrenamientos; avisan en sus redes.",
+  "fuente": "https://www.museoboquense.com/",
+  "fecha_fuente": "sin fecha en la página; copia del 26/12/2026",
+  "comprar": "https://museoboquense.nubizatesw.com.ar/",
+  "precios": [
+   {
+    "visita": "Museo + Estadio Tour",
+    "quien": "Residente adulto",
+    "pesos": 39000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Estadio Tour",
+    "quien": "Residente menor o jubilado",
+    "pesos": 32000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Estadio Tour",
+    "quien": "General",
+    "pesos": 48000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Estadio Tour",
+    "quien": "General menor",
+    "pesos": 42000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Visita Express",
+    "quien": "Residente adulto",
+    "pesos": 34000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Visita Express",
+    "quien": "Residente menor o jubilado",
+    "pesos": 27000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Visita Express",
+    "quien": "General",
+    "pesos": 42000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Visita Express",
+    "quien": "Menor",
+    "pesos": 35000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   },
+   {
+    "visita": "Museo + Visita Express",
+    "quien": "Socio",
+    "pesos": 16000,
+    "fuente": "https://www.museoboquense.com/",
+    "fecha_fuente": "sin fecha en la página; copia del 26/12/2026"
+   }
+  ],
+  "condiciones": [
+   "Menores de 4 años no pagan; de 5 a 10 años tienen descuento.",
+   "Llevar comprobante de compra y DNI, y el papel que acredite el descuento.",
+   "Las reservas se hacen solo en el sitio."
+  ],
+  "que_es_la_express": "Se mira el estadio desde un punto panorámico de la tribuna popular sur.",
+  "verificacion": "Precios, horario, teléfono, correo y dirección releídos uno por uno en la página oficial (copia del 26/12/2026): coinciden todos. No es una fuente independiente."
+ },
+ "como_llegar": {
+  "direccion": "Brandsen 805, La Boca",
+  "colectivos": [
+   {
+    "por": "Brandsen",
+    "lineas": [
+     "25",
+     "46",
+     "86"
+    ]
+   },
+   {
+    "por": "Av. Almirante Brown",
+    "lineas": [
+     "29",
+     "53",
+     "64",
+     "152",
+     "168"
+    ]
+   },
+   {
+    "por": "Av. Patricios",
+    "lineas": [
+     "22",
+     "24",
+     "39",
+     "70"
+    ]
+   }
+  ],
+  "fuente": "https://museoboquense.com/informacion-util/",
+  "fecha_fuente": "sin fecha en la página; copia del 27/12/2026",
+  "nota": "La página del museo repite el 39 en Patricios; acá va una sola vez. Son datos para visitar el museo; en día de partido puede haber cortes.",
+  "verificacion": "No se pudo releer la página ni leer una segunda fuente.",
+  "aviso": "Confirmá el recorrido antes de salir."
+ },
+ "donde_ver_2027": [
+  {
+   "dato": "Copa Libertadores: se reparte entre ESPN / Disney+ (Plan Premium) y HBO Max.",
+   "fuentes": [
+    "https://442.perfil.com/noticias/futbol/copa-libertadores-2027-donde-ver-los-partidos-de-boca-y-river-y-que-pasara-con-hbo-max-y-disney.phtml",
+    "https://www.c5n.com/deportes/chau-telefe-quien-transmitira-la-copa-libertadores-2027-n256168"
+   ],
+   "fecha_fuente": "21/12/2026 y 04/12/2026",
+   "torneo": "Copa Libertadores",
+   "no_coinciden": "C5N dice que los partidos de HBO Max no irán por el cable de TNT Sports en Argentina. 442 dice que el reparto en Argentina no está confirmado oficialmente, ni si TNT Sports televisará.",
+   "verificacion": "Lo de HBO Max se confirmó en otra nota leída (C5N, 21/12/2026). Lo de ESPN y Disney+ no se pudo releer."
+  },
+  {
+   "dato": "HBO Max anunció 77 partidos de la Libertadores 2027, con la final incluida, en los planes Estándar y Platino.",
+   "fuentes": [
+    "https://www.c5n.com/deportes/desde-2027-hbo-max-transmitira-la-conmebol-libertadores-que-plan-debes-tener-ver-los-partidos-n257707/amp"
+   ],
+   "fecha_fuente": "21/12/2026",
+   "torneo": "Copa Libertadores",
+   "aviso": "La nota habla de los países de habla hispana de Sudamérica; no nombra a la Argentina.",
+   "verificacion": "Los 77 partidos también figuran en un titular de El Universo; el plan sale solo de C5N."
+  },
+  {
+   "dato": "Copa Libertadores: un partido gratis por semana en YouTube.",
+   "fuentes": [
+    "https://442.perfil.com/noticias/futbol/copa-libertadores-2027-donde-ver-los-partidos-de-boca-y-river-y-que-pasara-con-hbo-max-y-disney.phtml",
+    "https://www.c5n.com/deportes/chau-telefe-quien-transmitira-la-copa-libertadores-2027-n256168"
+   ],
+   "fecha_fuente": "21/12/2026 y 04/12/2026",
+   "torneo": "Copa Libertadores",
+   "verificacion": "No se pudo releer."
+  },
+  {
+   "dato": "Copa Libertadores: según C5N, deja la televisión abierta y no va por Telefe.",
+   "fuentes": [
+    "https://www.c5n.com/deportes/chau-telefe-quien-transmitira-la-copa-libertadores-2027-n256168"
+   ],
+   "fecha_fuente": "04/12/2026",
+   "torneo": "Copa Libertadores",
+   "verificacion": "El titular de la misma nota lo dice; sin segunda fuente."
+  },
+  {
+   "dato": "Copa Sudamericana: un partido gratis por semana en el YouTube de TNT Sports.",
+   "fuentes": [
+    "https://www.c5n.com/deportes/chau-telefe-quien-transmitira-la-copa-libertadores-2027-n256168"
+   ],
+   "fecha_fuente": "04/12/2026",
+   "torneo": "Copa Sudamericana",
+   "aviso": "Boca juega la Libertadores en 2027.",
+   "verificacion": "una sola fuente; no se pudo leer otra"
+  }
+ ],
+ "donde_ver_sin_confirmar": [
+  "Liga Profesional (Apertura y Clausura)",
+  "Copa Argentina",
+  "Recopa Sudamericana",
+  "Supercopas"
+ ],
+ "canales_y_contactos": [
+  {
+   "dato": "Teléfono del estadio: 4362 1100",
+   "fuentes": [
+    "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/estadio-de-boca-juniors-la-bombonera"
+   ],
+   "fecha_fuente": "copia del 08/11/2026",
+   "verificacion": "coincide con la página del museo, releída"
+  },
+  {
+   "dato": "Web de La Bombonera: bocajuniors.com.ar/la-bombonera",
+   "fuentes": [
+    "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/estadio-de-boca-juniors-la-bombonera"
+   ],
+   "fecha_fuente": "copia del 08/11/2026",
+   "verificacion": "una sola fuente; no se pudo leer otra"
+  },
+  {
+   "dato": "App y web oficial para socios: Boca Socios",
+   "fuentes": [
+    "https://eleconomista.com.ar/deportes/boca-vuelve-jugar-bombonera-nueva-modalidad-asistir-socios-n97622/amp"
+   ],
+   "fecha_fuente": "agosto de 2026",
+   "verificacion": "una sola fuente; no se pudo leer otra"
+  },
+  {
+   "dato": "Museo, Instagram",
+   "fuentes": [
+    "https://www.museoboquense.com/"
+   ],
+   "fecha_fuente": "sin fecha en la página; copia del 26/12/2026",
+   "url": "https://www.instagram.com/museodeboca/",
+   "verificacion": "releído en la página del museo"
+  },
+  {
+   "dato": "Museo, Facebook",
+   "fuentes": [
+    "https://www.museoboquense.com/"
+   ],
+   "fecha_fuente": "sin fecha en la página; copia del 26/12/2026",
+   "url": "https://www.facebook.com/MuseodeBoca",
+   "verificacion": "releído en la página del museo"
+  },
+  {
+   "dato": "Museo, X",
+   "fuentes": [
+    "https://www.museoboquense.com/"
+   ],
+   "fecha_fuente": "sin fecha en la página; copia del 26/12/2026",
+   "url": "https://twitter.com/MuseodeBoca",
+   "verificacion": "releído en la página del museo"
+  }
+ ],
+ "disciplinas": {
+  "futbol_femenino": {
+   "dt": "Florencia Quiñones",
+   "items": [
+    {
+     "dato": "Campeonas del Clausura 2026: 1-1 con Talleres en Córdoba, el 11/12/2026. Empató Carolina Troncoso a los 40' del segundo tiempo.",
+     "aviso": "Quién hizo el gol y en qué minuto no está confirmado por una segunda fuente.",
+     "fuentes": [
+      "https://442.perfil.com/noticias/futbol-femenino/talleres-vs-boca-las-chicas-xeneizes-empataron-1-1-y-salieron-campeonas-del-torneo-clausura-femenino.phtml",
+      "https://www.elgrafico.com.ar/articulo/1113/104451/boca-se-consagro-campeon-del-torneo-clausura-de-futbol-femenino"
+     ],
+     "fecha_fuente": "11 y 12/12/2026",
+     "verificacion": "Los titulares de 442 (1-1 y campeonas) y El Gráfico (campeón) coinciden. La autora y el minuto del gol no se pudieron releer."
+    },
+    {
+     "dato": "Es el título 33 de su historia, según El Gráfico.",
+     "titulos": 33,
+     "fuentes": [
+      "https://www.elgrafico.com.ar/articulo/1113/104451/boca-se-consagro-campeon-del-torneo-clausura-de-futbol-femenino"
+     ],
+     "fecha_fuente": "12/12/2026",
+     "verificacion": "una sola fuente; no se pudo leer otra"
+    },
+    {
+     "dato": "Racing ganó el Apertura 2026.",
+     "fuentes": [
+      "https://442.perfil.com/noticias/futbol-femenino/talleres-vs-boca-las-chicas-xeneizes-empataron-1-1-y-salieron-campeonas-del-torneo-clausura-femenino.phtml"
+     ],
+     "fecha_fuente": "11/12/2026",
+     "verificacion": "una sola fuente; no se pudo leer otra"
+    }
+   ],
+   "proximos_2027": []
+  },
+  "reserva": {
+   "dt": "Mariano Herrón",
+   "items": [
+    {
+     "dato": "Subcampeona del Proyección Clausura 2026: perdió la final 1-0 con Talleres, el 08/12/2026, en el Florencio Sola.",
+     "aviso": "El resultado no está confirmado por una segunda fuente.",
+     "fuentes": [
+      "https://mdzol.com/deportes/2026/12/8/en-vivo-boca-va-por-el-titulo-de-reserva-ante-talleres-en-el-florencio-sola-2000826.html"
+     ],
+     "fecha_fuente": "08/12/2026",
+     "verificacion": "El título de Talleres coincide en MDZ y Diario Jornada (titulares). El 1-0 no se pudo releer."
+    }
+   ],
+   "proximos_2027": [],
+   "dt_verificacion": "No se encontró una segunda fuente fechada en diciembre de 2026."
+  },
+  "basquet": {
+   "dt": "Nicolás Casalánguida",
+   "temporada": "Liga Nacional 2026/27",
+   "plantel": {
+    "Bases": [
+     "José Vildoza",
+     "Lucas Faggiano"
+    ],
+    "Escoltas": [
+     "Martín Cuello",
+     "Mike Warren",
+     "Valentino Finetti"
+    ],
+    "Aleros": [
+     "Tomás Monacchi",
+     "Nicolás Stenta",
+     "Leo Lema"
+    ],
+    "Internos": [
+     "Agustín Barreiro",
+     "Francisco Cáffaro",
+     "Kriss Helmanis",
+     "Nicholas Petri",
+     "Elías Torrens"
+    ]
+   },
+   "plantel_fuente": "https://deportv.gob.ar/basquetbol/liga-nacional-basquet-202627-calendario-equipos-planteles-nid:17463",
+   "plantel_fecha": "28/09/2026 (inicio de temporada; pudo cambiar)",
+   "items": [
+    {
+     "dia": "2026-12-21",
+     "dato": "Perdió 82-71 con Ferro en la Bombonerita. Mike Warren, goleador del partido con 21.",
+     "aviso": "El resultado y los 21 puntos no están confirmados por una segunda fuente.",
+     "fuentes": [
+      "https://www.laliganacional.com.ar/laliga/noticia/54257/ferro-festejo-en-la-bombonerita",
+      "https://marcapersonalweb.com.ar/2026/12/21/ferro-reafirmo-su-levantada-ante-boca-en-la-bombonerita/"
+     ],
+     "fecha_fuente": "21/12/2026",
+     "verificacion": "Dos titulares coinciden en que ganó Ferro en la Bombonerita. El 82-71 y los 21 puntos no se pudieron releer."
+    }
+   ],
+   "proximos_2027": [],
+   "fixture_oficial": "https://www.laliganacional.com.ar/laliga/fixture",
+   "dt_verificacion": "segunda fuente vista solo como titular: https://www.diariojornada.com.ar/410504/deportes/casalanguida_es_el_nuevo_entrenador_de_boca",
+   "plantel_verificacion": "una sola fuente; no se pudo leer otra"
+  }
+ },
+ "pendientes_no_publicar": {
+  "motivo": "Solo se vio el titular en el buscador, no se abrió la página: se agotó el cupo compartido de lectura web. Abrir y confirmar antes de usar.",
+  "items": [
+   {
+    "tema": "Trofeo de Campeonas",
+    "titular": "Racing le ganó a Boca por penales y va a la Libertadores femenina",
+    "urgente": true,
+    "url": "https://www.infobae.com/deportes/2026/12/19/racing-conquisto-el-trofeo-de-campeonas-ante-boca-por-penales-y-accedio-por-primera-vez-a-la-copa-libertadores-femenina/",
+    "estado": "Partido ya jugado: nunca mostrarlo como próximo. Varios medios coinciden en el titular (Racing campeón por penales; MisionesOnline dice 7-6). Falta abrir una nota para publicarlo.",
+    "otros_titulares": [
+     "https://www.espn.com.ar/futbol/argentina/nota/_/id/17661283/racing-se-quedo-con-el-trofeo-de-campeonas-2026",
+     "https://misionesonline.net/2026/12/19/trofeo-de-campeonas-racing-vencio-7-6-a-boca-en-los-penales-y-jugara-por-primera-vez-la-libertadores-femenina/",
+     "https://deportv.gob.ar/futbol/racing-gano-boca-penales-trofeo-campeones-femenino-nid:19905"
+    ]
+   },
+   {
+    "tema": "Calendario femenino 2027",
+    "titular": "El Apertura comenzará el 7 de febrero",
+    "url": "https://elfemenino.com.ar/el-femenino-ya-tiene-calendario-para-el-2027-el-apertura-comenzara-el-7-de-febrero/"
+   },
+   {
+    "tema": "Cómo asociarse",
+    "titular": "Guía paso a paso: socio adherente 2026",
+    "url": "https://lanumero12.com.ar/como-hacerte-socio-adherente-boca-2026/"
+   },
+   {
+    "tema": "Futsal",
+    "titular": "River eliminó a Boca y es semifinalista de los playoffs",
+    "url": "https://elsello.info/2026/11/13/river-dio-un-golpe-historico-en-futsal-de-afa-elimino-a-boca-de-visitante-y-es-semifinalista-de-los-playoffs/"
+   },
+   {
+    "tema": "Vóley femenino, abril 2026",
+    "titular": "Gimnasia entregó todo, pero Boca fue campeón",
+    "url": "https://www.eldia.com/nota/2026-4-20-2-45-36-voley-gimnasia-entrego-todo-pero-boca-fue-campeon-deportes"
+   },
+   {
+    "tema": "Vóley femenino, Metropolitano (confirmar fecha)",
+    "titular": "Las Lobas aplastaron a Boca, son campeonas metropolitanas",
+    "url": "https://diariohoy.net/el-clasico/voley-las-lobas-aplastaron-a-boca-son-campeonas-metropolitanas-y-agrandaron-su-historia-291204"
+   },
+   {
+    "tema": "Vóley masculino",
+    "titular": "Waiwen quedó eliminado (puede traer datos de Boca)",
+    "url": "https://www.diariocronica.com.ar/noticias/2026/12/13/183013-waiwen-quedo-eliminado"
+   },
+   {
+    "tema": "Básquet 2025/26",
+    "titular": "Boca eliminado ante Quimsa",
+    "url": "https://lanumero12.com.ar/boca-quimsa-afuera-liga-nacional-2025-26/"
+   },
+   {
+    "tema": "Básquet, partidos",
+    "titular": "Boca Juniors Schedule (2026-2027)",
+    "url": "https://www.proballers.com/basketball/team/2489/boca-juniors/schedule"
+   },
+   {
+    "tema": "Inferiores 2026",
+    "titular": "Los campeones de cada división",
+    "url": "https://www.infobae.com/deportes/2026/12/05/termino-la-temporada-de-inferiores-de-afa-los-campeones-de-cada-division-y-cual-fue-el-mejor-club-formador-del-ano/"
+   },
+   {
+    "tema": "Socios, posible cambio de septiembre de 2026",
+    "titular": "Solo se vio la dirección de la nota (sistema de socios y reventa)",
+    "url": "https://elintransigente.com/2026/09/boca-sistema-socios-reventa/"
+   }
+  ]
+ },
+ "regla_verificacion": "El campo 'verificacion' dice qué tan controlado está el dato. Lo que tiene 'dudoso': true no se muestra como seguro: va con su motivo o se oculta."
+}

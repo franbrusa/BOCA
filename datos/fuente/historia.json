@@ -1,0 +1,970 @@
+{
+ "generado": "2026-12-27",
+ "aviso": "Archivo revisado el 27/12/2026 con fuentes independientes. verificado:true = al menos los datos centrales se leyeron de nuevo en una página (casi siempre una segunda fuente). sin_segunda_fuente:true = sale de una sola fuente que no se volvió a abrir. dudoso:true = no usar como dato firme, ver motivo_dudoso. foto_a_mirar no está verificada.",
+ "hitos": [
+  {
+   "anio": 1905,
+   "fecha": "3 de abril de 1905",
+   "titulo": "Nace Boca en la Plaza Solís",
+   "texto": "Un grupo de pibes del barrio funda el club en la Plaza Solís. Están Esteban Baglietto, Scarpatti, Santiago Sana y los hermanos Juan Antonio y Teodoro Farenga.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "nota": "Scarpatti figura como Alfredo en El Gráfico y como Santiago en la Wikipedia en inglés, por eso va solo el apellido. Kiddle suma a Tomás Movio y Luis De Harenne, entre otros.",
+   "verificado": true
+  },
+  {
+   "anio": 1905,
+   "fecha": "21 de abril de 1905",
+   "titulo": "El primer partido",
+   "texto": "Boca juega su primer amistoso contra Mariano Moreno. Gana 4 a 0.",
+   "fuente": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1906,
+   "fecha": "1906",
+   "titulo": "La primera copa",
+   "texto": "Boca gana la copa de la Liga Central, llamada Los Reformistas. Es uno de sus primeros trofeos.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1907,
+   "fecha": "1907",
+   "titulo": "El barco sueco y los colores",
+   "texto": "Cuenta la historia que Juan Brichetto propuso copiar los colores de la bandera del primer barco que pasara. Pasó uno sueco, y de ahí salieron el azul y el amarillo.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors",
+    "https://www.goal.com/es/noticias/el-origen-sueco-de-la-camiseta-de-boca/ieocf40mhge31rxqksqmy1ufp",
+    "https://www.losandes.com.ar/historia-camisetas-676160"
+   ],
+   "nota": "Goal dice que el barco fue el Drottning Sophia. La Wikipedia en inglés lo da como el más probable, pero no descarta el Oskar II. Según Kiddle, Juan Antonio Farenga consideraba que la historia es un mito.",
+   "verificado": true
+  },
+  {
+   "anio": 1908,
+   "fecha": "Mayo de 1908",
+   "titulo": "Entra a la Asociación",
+   "texto": "El club se afilia a la Argentine Football Association. Empieza jugando en la segunda división.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "nota": "La Wikipedia en inglés da el debut oficial el 3 de mayo de 1908: 3 a 1 a la segunda de Belgrano A.C.",
+   "verificado": true
+  },
+  {
+   "anio": 1913,
+   "fecha": "1913",
+   "titulo": "Boca juega en Primera",
+   "texto": "Después de la división del fútbol de 1912, la Asociación sube a Boca a Primera. En 1913 ya juega en la máxima categoría.",
+   "fuente": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "otras_fuentes": [
+    "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "nota": "El ascenso se dispuso en 1912 y el debut en la categoría fue en 1913. Las páginas leídas dicen que lo ascendieron, no que ganara un partido de ascenso.",
+   "verificado": true
+  },
+  {
+   "anio": 1913,
+   "fecha": "1913",
+   "titulo": "La franja horizontal",
+   "texto": "La banda amarilla, que al principio cruzaba en diagonal, pasa a ser horizontal. Es el diseño que quedó para siempre.",
+   "fuente": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "dudoso": true,
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior",
+    "https://www.losandes.com.ar/historia-camisetas-676160"
+   ],
+   "motivo_dudoso": "El cambio de diagonal a horizontal está en Wikipedia, pero el año 1913 no es firme: sale de Kiddle y de una galería de Wikipedia. El Gráfico dice que en el superclásico del 24/08/1913 Boca jugó todo de azul oscuro (https://elgrafico.com.ar/articulo/superclasicos/102310/a-113-anios-del-primer-boca---river-oficial)."
+  },
+  {
+   "anio": 1913,
+   "fecha": "24 de agosto de 1913",
+   "titulo": "El primer superclásico oficial",
+   "texto": "Boca y River se cruzan por primera vez en un partido oficial registrado, en la cancha de Racing. Gana River 2 a 1.",
+   "fuente": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "otras_fuentes": [
+    "https://elgrafico.com.ar/articulo/superclasicos/102310/a-113-anios-del-primer-boca---river-oficial"
+   ],
+   "nota": "Goles, según El Gráfico: Cándido García y Antonio Ameal Pereyra para River; Marcos Mayer para Boca.",
+   "verificado": true
+  },
+  {
+   "anio": 1916,
+   "fecha": "1916",
+   "titulo": "La vuelta al barrio",
+   "texto": "Después de un paso por Wilde que casi termina con el club, Boca vuelve a La Boca. La cancha queda entre Ministro Brin, Senguel y Gaboto.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1920,
+   "fecha": "4 de enero de 1920",
+   "titulo": "El primer campeonato de Primera",
+   "texto": "Boca se consagra en el campeonato de 1919. El torneo se terminó recién en enero del año siguiente.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1925,
+   "fecha": "Febrero a julio de 1925",
+   "titulo": "La gira por Europa",
+   "texto": "Boca viaja a Europa y tarda 22 días en llegar a Vigo. Juega 19 partidos: gana 15, empata 1 y pierde 3, con 40 goles a favor y 16 en contra.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35311/los-primeros-25-anios-de-boca-juniors",
+    "https://en.wikipedia.org/wiki/1925_Boca_Juniors_tour_to_Europe"
+   ],
+   "nota": "Sumé los 19 resultados partido por partido: da 40 a favor y 16 en contra. Una nota de El Gráfico dice 14 en contra. La salida fue el 4 de febrero según Wikipedia y el 5 según El Gráfico.",
+   "verificado": true
+  },
+  {
+   "anio": 1925,
+   "fecha": "1925",
+   "titulo": "Nace el Jugador Número 12",
+   "texto": "Victoriano Toto Caffarena acompaña la gira pagándose el viaje con sus ahorros. El Gráfico cuenta de ahí el origen del apodo Jugador Número 12.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/1925_Boca_Juniors_tour_to_Europe"
+   ],
+   "nota": "Wikipedia dice que ayudó a pagar parte de la gira; El Gráfico, que se pagó el viaje.",
+   "verificado": true
+  },
+  {
+   "anio": 1932,
+   "fecha": "2 de enero de 1932",
+   "titulo": "Primer campeón profesional",
+   "texto": "Boca gana el campeonato de 1931, el primero de la era profesional. El técnico era Mario Fortunato.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)"
+   ],
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1938,
+   "fecha": "18 de febrero de 1938",
+   "titulo": "La piedra fundamental",
+   "texto": "Se pone la piedra fundamental de la cancha nueva. La obra arranca el 6 de agosto de ese año.",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+    "https://billiken.lat/mi-pais/la-bombonera-el-emblematico-estadio-de-buenos-aires-que-se-convirtio-en-un-icono-de-hormigon/"
+   ],
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1940,
+   "fecha": "25 de mayo de 1940",
+   "titulo": "Se inaugura la Bombonera",
+   "texto": "Boca estrena su estadio con un 2 a 0 a San Lorenzo. El apodo se atribuye al arquitecto Viktor Sulčič, por el parecido con una caja de bombones.",
+   "fuente": "https://billiken.lat/mi-pais/la-bombonera-el-emblematico-estadio-de-buenos-aires-que-se-convirtio-en-un-icono-de-hormigon/",
+   "otras_fuentes": [
+    "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+    "https://en.wikipedia.org/wiki/La_Bombonera"
+   ],
+   "nota": "Jugaron 70 minutos porque no había luz artificial. Hay otras versiones del origen del apodo.",
+   "verificado": true
+  },
+  {
+   "anio": 1940,
+   "fecha": "2 de junio de 1940",
+   "titulo": "El primer partido oficial en la Bombonera",
+   "texto": "Una semana después de la inauguración llega el primer partido oficial. Boca le gana 2 a 0 a Newell's.",
+   "fuente": "https://en.wikipedia.org/wiki/La_Bombonera",
+   "verificado": true,
+   "nota": "Fecha y resultado salen de una sola página."
+  },
+  {
+   "anio": 1941,
+   "fecha": "16 de noviembre de 1941",
+   "titulo": "La segunda bandeja norte",
+   "texto": "Se inaugura la segunda bandeja detrás del arco norte, que faltaba. Es la que hoy se llama Natalio Pescia.",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://billiken.lat/mi-pais/la-bombonera-el-emblematico-estadio-de-buenos-aires-que-se-convirtio-en-un-icono-de-hormigon/",
+    "https://en.wikipedia.org/wiki/La_Bombonera"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1953,
+   "fecha": "12 de febrero de 1953",
+   "titulo": "La tercera bandeja y las luces",
+   "texto": "Se abre la tercera bandeja, empezada en 1951. También se estrena la iluminación artificial.",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+    "https://en.wikipedia.org/wiki/La_Bombonera"
+   ],
+   "nota": "Billiken pone la tercera bandeja y las luces en 1951, que para las otras fuentes es el comienzo de la obra.",
+   "verificado": true
+  },
+  {
+   "anio": 1963,
+   "fecha": "3 y 11 de septiembre de 1963",
+   "titulo": "La primera final de Libertadores",
+   "texto": "Boca llega a la final de América contra el Santos de Pelé. Pierde 3 a 2 en el Maracaná y 2 a 1 en la Bombonera; los tres goles de Boca los hace Sanfilippo.",
+   "fuente": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "otras_fuentes": [
+    "https://rsssf.org/sacups/copa63.html"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1977,
+   "fecha": "14 de septiembre de 1977",
+   "titulo": "La primera Libertadores",
+   "texto": "Boca le gana a Cruzeiro por penales en el desempate, en el Centenario. Hugo Gatti ataja el último y el técnico es Juan Carlos Lorenzo.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1978,
+   "fecha": "1 de agosto de 1978",
+   "titulo": "Campeón del mundo en Alemania",
+   "texto": "Boca le gana 3 a 0 al Borussia Mönchengladbach, después del 2 a 2 en la ida. Hacen los goles Felman, Mastrángelo y Salinas.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://rsssf.org/tablesi/intconclub77.html"
+   ],
+   "nota": "Es la Copa Intercontinental de 1977. La ida se jugó el 21 de marzo de 1978 en la Bombonera y la vuelta, en Karlsruhe.",
+   "verificado": true
+  },
+  {
+   "anio": 1978,
+   "fecha": "28 de noviembre de 1978",
+   "titulo": "Bicampeón de América",
+   "texto": "Boca repite la Libertadores. Golea 4 a 0 a Deportivo Cali en la vuelta, después del 0 a 0 en Colombia.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1981,
+   "fecha": "15 de agosto de 1981",
+   "titulo": "Campeón del Metropolitano",
+   "texto": "Boca gana el Metropolitano de 1981. El técnico es Silvio Marzolini.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1989,
+   "fecha": "29 de noviembre de 1989",
+   "titulo": "La Supercopa",
+   "texto": "Boca gana la Supercopa Sudamericana. Le gana la final a Independiente por penales, con Carlos Aimar de técnico.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors"
+   ],
+   "verificado": true
+  },
+  {
+   "anio": 1996,
+   "fecha": "5 de mayo de 1996",
+   "titulo": "La Bombonera se renueva",
+   "texto": "Se inaugura el lado este reconstruido, con plateas y palcos. Rómulo Macció y Pérez Celis pintan los murales de afuera.",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+    "https://billiken.lat/mi-pais/la-bombonera-el-emblematico-estadio-de-buenos-aires-que-se-convirtio-en-un-icono-de-hormigon/"
+   ],
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1998,
+   "fecha": "29 de noviembre de 1998",
+   "titulo": "Arranca la era Bianchi",
+   "texto": "Con Carlos Bianchi de técnico, Boca gana el Apertura 1998. Al año siguiente gana también el Clausura.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 1999,
+   "fecha": "2 de junio de 1999",
+   "titulo": "Cuarenta partidos sin perder",
+   "texto": "Boca le gana 1 a 0 a Rosario Central en la Bombonera, con gol de Jorge Bermúdez. Llega a 40 partidos invicto.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club",
+   "otras_fuentes": [
+    "https://www.losandes.com.ar/un-dia-como-hoy-pero-en-1999-boca-alcanzo-los-40-partidos-invictos-una-racha-insuperable/"
+   ],
+   "nota": "La racha se cortó con un 0 a 4 ante Independiente.",
+   "verificado": true
+  },
+  {
+   "anio": 2000,
+   "fecha": "21 de junio de 2000",
+   "titulo": "Otra vez campeón de América",
+   "texto": "Boca gana la Libertadores 2000. Es la primera desde 1978.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2000,
+   "fecha": "28 de noviembre de 2000",
+   "titulo": "La noche del Real Madrid",
+   "texto": "Boca gana la Intercontinental contra el Real Madrid en Tokio. Es la segunda de su historia.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club",
+   "otras_fuentes": [
+    "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors"
+   ],
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2000,
+   "fecha": "27 de diciembre de 2000",
+   "titulo": "La cancha pasa a llamarse Alberto J. Armando",
+   "texto": "El estadio toma el nombre del presidente que marcó una época. Desde 1986 se llamaba Camilo Cichero.",
+   "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/La_Bombonera",
+    "https://billiken.lat/mi-pais/la-bombonera-el-emblematico-estadio-de-buenos-aires-que-se-convirtio-en-un-icono-de-hormigon/"
+   ],
+   "nota": "Para el nombre Cichero hay dos fechas: 26 de abril de 1986 (Billiken y la Wikipedia en español) y 20 de abril (la Wikipedia en inglés y otro pasaje de la española).",
+   "verificado": true
+  },
+  {
+   "anio": 2001,
+   "fecha": "28 de junio de 2001",
+   "titulo": "Dos Libertadores seguidas",
+   "texto": "Boca vuelve a ganar la Libertadores, un año después de la anterior. Bianchi sigue en el banco.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2003,
+   "fecha": "2 de julio de 2003",
+   "titulo": "La quinta Libertadores",
+   "texto": "Boca le gana 3 a 1 a Santos en la final de vuelta. Es su quinta copa de América.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2003,
+   "fecha": "14 de diciembre de 2003",
+   "titulo": "Tercera Intercontinental",
+   "texto": "Boca le gana la final al Milan por penales. Es la tercera Intercontinental del club.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "otras_fuentes": [
+    "https://www.elgrafico.com.ar/articulo/primera-division/98959/boca-juniors-121-anios-del-movimiento-popular-mas-grande-de-la-argentina-contado-por-quienes-mas-conocen-la-historia-del-club"
+   ],
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2007,
+   "fecha": "20 de junio de 2007",
+   "titulo": "La sexta Libertadores",
+   "texto": "Boca gana la Libertadores 2007. El técnico es Miguel Russo.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2015,
+   "fecha": "4 de noviembre de 2015",
+   "titulo": "Dos títulos en una semana",
+   "texto": "Boca gana el campeonato el 1 de noviembre. Tres días después suma la Copa Argentina, en el primer ciclo de Rodolfo Arruabarrena.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/primera-division/47311/los-74-titulos-de-la-historia-de-boca-juniors",
+   "nota": "El Gráfico nombra a Arruabarrena como técnico del campeonato de 2015.",
+   "sin_segunda_fuente": true
+  },
+  {
+   "anio": 2023,
+   "fecha": "17 de diciembre de 2023",
+   "titulo": "Riquelme presidente",
+   "texto": "Los socios eligen a Juan Román Riquelme, que le gana a la lista de Andrés Ibarra y Mauricio Macri. Votan 43.637 personas en la Bombonera y asume el 27 de diciembre.",
+   "fuente": "https://viapais.com.ar/deportes/asume-juan-roman-riquelme-la-presidencia-de-boca/",
+   "otras_fuentes": [
+    "https://www.espn.com/soccer/story/_/id/39139012/boca-juniors-elect-juan-roman-riquelme-club-president-argentina"
+   ],
+   "nota": "El día de la asunción se toma de la fecha de la nota, que habla de ese miércoles. La cantidad de votos es de ESPN.",
+   "verificado": true
+  },
+  {
+   "anio": 2026,
+   "fecha": "7 de noviembre de 2026",
+   "titulo": "Campeón de Liga por la Tabla Anual",
+   "texto": "Boca le gana 1 a 0 a Defensa y Justicia, con un gol de Enner Valencia en el descuento. Termina con 63 puntos en 32 partidos, uno más que Rosario Central.",
+   "fuente": "https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml",
+   "nota": "El día es la fecha de la nota. Cuentas controladas: 17 ganados, 12 empatados y 3 perdidos dan 32 partidos y 63 puntos.",
+   "verificado": true
+  },
+  {
+   "anio": 2026,
+   "fecha": "21 de noviembre de 2026",
+   "titulo": "Campeón de la Sudamericana",
+   "texto": "Boca le gana la final 2 a 0 a Atlético Mineiro en Barranquilla, con goles de Ascacibar y Merentiel. Corta 18 años sin títulos internacionales, con Arruabarrena de técnico.",
+   "fuente": "https://www.conclusion.com.ar/deportes/aparecio-merentiel-y-boca-derrota-a-atletico-mineiro-por-2-a-0/11/2026/",
+   "otras_fuentes": [
+    "https://www.contextotucuman.com/nota/429074/boca-vence-1-0-a-atletico-mineiro-en-la-final-de-la-sudamericana.html"
+   ],
+   "nota": "El título de Contexto Tucumán dice 1 a 0, pero el texto de esa misma nota dice 2 a 0.",
+   "verificado": true
+  },
+  {
+   "anio": 2026,
+   "fecha": "2 de diciembre de 2026",
+   "titulo": "Campeón de la Copa Argentina",
+   "texto": "Boca golea 3 a 0 a Platense en Santiago del Estero, con goles de Villa, Velasco y Bareiro. Es el tercer título en 25 días.",
+   "fuente": "https://www.lacapitalmdp.com/boca-tambien-se-consagro-campeon-de-la-copa-argentina/",
+   "nota": "El día es la fecha de la nota. Del 7 de noviembre al 2 de diciembre van 25 días: cierra.",
+   "verificado": true
+  }
+ ],
+ "hitos_pendientes": [],
+ "camisetas": [
+  {
+   "anios": "1905",
+   "nombre": "La primera: blanca a rayas negras",
+   "marca": null,
+   "sponsor_texto": null,
+   "colores": {
+    "base": "blanca",
+    "rayas": "negras"
+   },
+   "franja": {
+    "cantidad": null,
+    "direccion": "vertical",
+    "descripcion": "rayas verticales negras finas",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cantidad de rayas",
+    "cuello",
+    "año exacto"
+   ],
+   "foto_a_mirar": null,
+   "fuente": "https://en.wikipedia.org/wiki/Boca_Junior",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors",
+    "https://www.losandes.com.ar/historia-camisetas-676160"
+   ],
+   "nota": "La cosió Manuela Farenga. Los Andes habla de tres franjas; Wikipedia, de rayas finas. Hay quien dice que fue rosa, pero no hay prueba firme. Ninguna página da el año exacto; 1905 es para ordenar."
+  },
+  {
+   "anios": "1907",
+   "nombre": "La primera azul y oro, con banda diagonal",
+   "marca": null,
+   "sponsor_texto": null,
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "diagonal",
+    "descripcion": "una banda amarilla que cruza el pecho en diagonal",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "de qué hombro sale la banda",
+    "cuello",
+    "ancho de la banda",
+    "tonos exactos"
+   ],
+   "foto_a_mirar": null,
+   "fuente": "https://en.wikipedia.org/wiki/Boca_Junior",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/History_of_Boca_Juniors",
+    "https://www.losandes.com.ar/historia-camisetas-676160"
+   ],
+   "nota": "Las páginas leídas no dicen de qué hombro sale la banda."
+  },
+  {
+   "anios": "1913 en adelante",
+   "nombre": "La primera con franja horizontal",
+   "marca": "Sin marca (hecha por el club)",
+   "sponsor_texto": null,
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1913-115919/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "dudoso": true,
+   "motivo_dudoso": "La banda horizontal es segura; el año del cambio no. El Gráfico dice que en agosto de 1913 Boca jugó todo de azul oscuro.",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior",
+    "https://elgrafico.com.ar/articulo/superclasicos/102310/a-113-anios-del-primer-boca---river-oficial"
+   ]
+  },
+  {
+   "anios": "1977-1978",
+   "nombre": "La de las primeras Libertadores",
+   "marca": "Sin marca (hecha por el club)",
+   "sponsor_texto": null,
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1978-7203/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "dudoso": true,
+   "motivo_dudoso": "Que fuera sin marca sale solo del archivo de camisetas; no encontré una segunda fuente."
+  },
+  {
+   "anios": "1982",
+   "nombre": "Adidas sin sponsor",
+   "marca": "adidas",
+   "sponsor_texto": null,
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1982-83-52496/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ],
+   "nota": "Adidas confirmada para 1980-83. En 1983 hubo sponsor buena parte del año (Vinos Maravilla): sin sponsor vale solo hasta 1982."
+  },
+  {
+   "anios": "1990-1991",
+   "nombre": "La de FIAT",
+   "marca": "adidas",
+   "sponsor_texto": "FIAT",
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1990-91-236450/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ]
+  },
+  {
+   "anios": "1994-1995",
+   "nombre": "La de Olan",
+   "marca": "Olan",
+   "sponsor_texto": "Parmalat",
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1994-95-7188/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "dudoso": true,
+   "motivo_dudoso": "El sponsor Parmalat no quedó confirmado: Wikipedia pone Parmalat en 1992-93 y Olan en 1993-95. La marca Olan sí la confirma Footy Headlines.",
+   "otras_fuentes": [
+    "https://www.footyheadlines.com/es/se-lanzan-las-camisetas-de-boca-juniors-1994-1997-maradona-reissue.html",
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ]
+  },
+  {
+   "anios": "1996",
+   "nombre": "La primera de Nike",
+   "marca": "Nike",
+   "sponsor_texto": null,
+   "colores": {
+    "base": "azul marino oscuro",
+    "franja": "amarilla",
+    "vivos": "blancos"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "franja amarilla en el pecho, con una línea blanca fina arriba y otra abajo",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": "dos líneas blancas finas que bordean la franja",
+   "escudo": null,
+   "sin_verificar": [
+    "sponsor",
+    "cuello",
+    "alto de la franja",
+    "escudo"
+   ],
+   "foto_a_mirar": null,
+   "fuente": "https://www.footyheadlines.com/2019/10/adidas-to-end-most-exceptional.html?m=1",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ],
+   "nota": "No puse sponsor: la tabla de Wikipedia mezcla marca y sponsor en ese año."
+  },
+  {
+   "anios": "1998-1999",
+   "nombre": "La primera temporada de Bianchi",
+   "marca": "Nike",
+   "sponsor_texto": "Quilmes",
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-1998-99-7183/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota": "Trivela dice que los primeros diseños de Nike fueron criticados por sumar líneas blancas y por la franja, que fue creciendo. No aclara en qué año pasó cada cosa.",
+   "otras_fuentes": [
+    "https://trivela.com.br/america-do-sul/argentina/a-parceria-do-boca-juniors-com-a-nike-chegara-ao-fim-e-relembramos-12-belas-camisas-destes-23-anos-de-historia/"
+   ],
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "dudoso": true,
+   "motivo_dudoso": "Marca Nike confirmada. El sponsor Quilmes no: Wikipedia lo pone en 1996 y no lo lista en 1998."
+  },
+  {
+   "anios": "2003-2004",
+   "nombre": "La del título ante el Milan",
+   "marca": "Nike",
+   "sponsor_texto": "Pepsi",
+   "colores": {
+    "base": "azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": null,
+   "vivos_y_mangas": null,
+   "escudo": null,
+   "sin_verificar": [
+    "cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "tonos exactos",
+    "escudo"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-2003-04-7138/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ],
+   "nota": "Wikipedia lista Pepsi y Goodyear para 2003-04. No dice dónde iba cada uno."
+  },
+  {
+   "anios": "2026/27",
+   "nombre": "La del año de los tres títulos",
+   "marca": "adidas",
+   "sponsor_texto": "Betsson",
+   "colores": {
+    "base": "dos tonos de azul",
+    "franja": "amarilla"
+   },
+   "franja": {
+    "cantidad": 1,
+    "direccion": "horizontal",
+    "descripcion": "una franja horizontal amarilla en el pecho",
+    "alto": null
+   },
+   "cuello": "inscripción Xeneize en la parte de atrás; forma sin verificar",
+   "vivos_y_mangas": null,
+   "escudo": "con estrellas, por los títulos",
+   "sin_verificar": [
+    "forma del cuello",
+    "vivos y mangas",
+    "alto de la franja",
+    "cómo se reparten los dos azules",
+    "lugar del sponsor"
+   ],
+   "foto_a_mirar": "https://www.footballkitarchive.com/es/camiseta-local-boca-juniors-2026-361078/",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/",
+   "fuente_diseno": "https://ninos.kiddle.co/Historia_de_Boca_Juniors_(f%C3%BAtbol)",
+   "nota": "Presentada en agosto de 2026 para estrenar contra Estudiantes. Que se haya usado en las finales es deducción por las fechas. Betsson figura en Wikipedia desde 2023, sin aclarar el modelo.",
+   "nota_diseno": "Azul con franja amarilla horizontal es el diseño general del club; los detalles de este modelo no están verificados.",
+   "otras_fuentes": [
+    "https://www.minutouno.com/deportes/boca-presento-su-nueva-camiseta-202627-como-es-cuando-debuta-y-cuanto-cuesta-n6306847",
+    "https://en.wikipedia.org/wiki/Boca_Junior"
+   ]
+  }
+ ],
+ "camisetas_notas": [
+  {
+   "texto": "El 5 de marzo de 1967 los jugadores salieron a la Bombonera con un buzo azul con el logo naranja de Crush, y se lo sacaron para jugar. En 1983 Vinos Maravilla fue sponsor en la camiseta gran parte del año.",
+   "fuente": "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/80345/todo-con-respaldo-la-historia-de-los-auspiciantes-en-las-camisetas"
+  },
+  {
+   "texto": "El sponsor de cada temporada sale de los rangos de años del archivo, así que en años de cambio puede ser aproximado.",
+   "fuente": "https://www.footballkitarchive.com/es/boca-juniors-camisetas-t50/"
+  }
+ ],
+ "bombonera": {
+  "nombre": "Estadio Alberto J. Armando, la Bombonera",
+  "direccion": "Brandsen 805, La Boca",
+  "autores": [
+   {
+    "nombre": "Viktor Sulčič",
+    "rol": "arquitecto"
+   },
+   {
+    "nombre": "José Luis Delpini",
+    "rol": "ingeniero"
+   },
+   {
+    "nombre": "Raúl Bes",
+    "rol": "geómetra"
+   }
+  ],
+  "obra": {
+   "piedra_fundamental": "18/02/1938",
+   "inicio": "06/08/1938",
+   "constructora": "GEOPÉ",
+   "inauguracion": "25/05/1940",
+   "segunda_bandeja_norte": "16/11/1941",
+   "tercera_bandeja": "12/02/1953",
+   "lado_este_renovado": "05/05/1996"
+  },
+  "campo": {
+   "largo_m": 105,
+   "ancho_m": 68,
+   "superficie": "césped",
+   "fuente": "https://en.wikipedia.org/wiki/La_Bombonera"
+  },
+  "capacidad": {
+   "mostrar": 57200,
+   "versiones": [
+    {
+     "valor": 57200,
+     "detalle": "Máximo anunciado por el club en 2022",
+     "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+     "otras_fuentes": [
+      "https://en.wikipedia.org/wiki/La_Bombonera"
+     ]
+    },
+    {
+     "valor": 58305,
+     "detalle": "Capacidad bruta; la misma página dice unos 57.200 lugares disponibles para partidos",
+     "fuente": "https://en.wikipedia.org/wiki/La_Bombonera"
+    },
+    {
+     "valor": 54000,
+     "detalle": "Total; dice que por seguridad se usan 49.000",
+     "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera"
+    }
+   ]
+  },
+  "forma": {
+   "descripcion": "Tres lados con bandejas curvas que se pisan en parte (norte, oeste y sur) y un cuarto lado plano y más bajo (este). Vista de arriba se parece a una D, con el lado recto al este.",
+   "techo": "Las tribunas de los tres lados no tienen techo",
+   "motivo": "El terreno era muy chico",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+   ],
+   "nota": "Que el lado recto de la D sea el este lo deduzco de esas descripciones.",
+   "dudoso": true,
+   "motivo_dudoso": "Que el lado recto sea el este, sobre Del Valle Iberlucea, es una deducción sin fuente que lo diga directo."
+  },
+  "tribunas": [
+   {
+    "lado": "norte",
+    "bandejas": 3,
+    "ubicacion": "Detrás de un arco, cerca de la estación Casa Amarilla",
+    "nombres": [
+     "Popular norte",
+     "Natalio Pescia (segunda bandeja), donde va La 12",
+     "Tercera bandeja norte, sector K"
+    ],
+    "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando",
+    "otras_fuentes": [
+     "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+     "https://en.wikipedia.org/wiki/La_Bombonera"
+    ]
+   },
+   {
+    "lado": "sur",
+    "bandejas": 3,
+    "ubicacion": "Detrás del otro arco",
+    "nombres": [
+     "Popular sur"
+    ],
+    "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+    "otras_fuentes": [
+     "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+    ]
+   },
+   {
+    "lado": "oeste",
+    "bandejas": 3,
+    "ubicacion": "Lateral curvo, enfrente de los palcos",
+    "nombres": [],
+    "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+    "nota": "No encontré un nombre propio."
+   },
+   {
+    "lado": "este",
+    "bandejas": null,
+    "ubicacion": "Lateral plano",
+    "nombres": [
+     "Palcos"
+    ],
+    "descripcion": "Una tribuna baja y atrás un edificio angosto de palcos apilados, que llega más o menos a la altura de la segunda bandeja",
+    "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+    "nota": "La Wikipedia en inglés ubica los palcos laterales cambiados en 1996 sobre la calle Del Valle Iberlucea. Que sea este mismo lado es deducción mía."
+   }
+  ],
+  "sectores_sin_ubicar": [
+   {
+    "nombre": "Platea baja, sector L",
+    "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+   },
+   {
+    "nombre": "Sector M",
+    "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+   }
+  ],
+  "alturas_m": null,
+  "inclinacion_grados": null,
+  "inclinacion_texto": {
+   "texto": "Ninguna página leída da metros de altura ni grados. La Wikipedia en inglés llama mito a que Delpini las proyectara con una inclinación casi vertical.",
+   "fuente": "https://en.wikipedia.org/wiki/La_Bombonera"
+  },
+  "por_que_late": {
+   "texto": "Cuando la gente salta, las tribunas vibran y se siente. De ahí la frase: la Bombonera no tiembla, late.",
+   "fuente": "https://www.stadiumdb.com/stadiums/arg/la_bombonera",
+   "otras_fuentes": [
+    "https://en.wikipedia.org/wiki/La_Bombonera"
+   ],
+   "nota": "No encontré una explicación técnica con mediciones."
+  },
+  "para_el_3d": "Se pueden usar como datos reales el campo de 105 x 68, los lados, la cantidad de bandejas y la altura relativa de los palcos. Altura e inclinación van a ojo y hay que avisar en pantalla que el modelo es ilustrativo.",
+  "calles_linderas": {
+   "texto": "Brandsen, Dr. del Valle Iberlucea, Aristóbulo del Valle y las vías del Ferrocarril Roca",
+   "fuente": "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+  }
+ }
+}

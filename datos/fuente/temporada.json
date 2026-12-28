@@ -1,0 +1,4482 @@
+{
+ "actualizado": "2026-12-27",
+ "estado": "VERIFICADO, con faltantes: null o campo ausente = no verificado; no mostrarlo. No mostrar como firme lo marcado dudoso.",
+ "convencion": "Los resultados son los del partido (con alargue si lo hubo); los definidos por penales cuentan como empate o como el resultado del partido, y 'penales' va siempre con Boca primero. 'calculado' = sale de sumar la lista de partidos.",
+ "balance": {
+  "total_oficial": {
+   "pj": 57,
+   "g": 32,
+   "e": 15,
+   "p": 10,
+   "gf": 85,
+   "gc": 40,
+   "efectividad_pct": 64.9
+  },
+  "por_torneo": {
+   "Apertura (fase regular)": {
+    "pj": 16,
+    "g": 8,
+    "e": 6,
+    "p": 2,
+    "gf": 22,
+    "gc": 9
+   },
+   "Apertura (playoffs)": {
+    "pj": 1,
+    "g": 0,
+    "e": 0,
+    "p": 1,
+    "gf": 2,
+    "gc": 3
+   },
+   "Clausura (fase regular)": {
+    "pj": 16,
+    "g": 9,
+    "e": 6,
+    "p": 1,
+    "gf": 24,
+    "gc": 14
+   },
+   "Clausura (playoffs)": {
+    "pj": 3,
+    "g": 2,
+    "e": 0,
+    "p": 1,
+    "gf": 3,
+    "gc": 2
+   },
+   "Tabla Anual": {
+    "pj": 32,
+    "g": 17,
+    "e": 12,
+    "p": 3,
+    "gf": 46,
+    "gc": 23
+   },
+   "Copa Libertadores": {
+    "pj": 6,
+    "g": 2,
+    "e": 1,
+    "p": 3,
+    "gf": 6,
+    "gc": 5
+   },
+   "Copa Sudamericana": {
+    "pj": 9,
+    "g": 6,
+    "e": 1,
+    "p": 2,
+    "gf": 15,
+    "gc": 5
+   },
+   "Copa Argentina": {
+    "pj": 6,
+    "g": 5,
+    "e": 1,
+    "p": 0,
+    "gf": 13,
+    "gc": 2
+   }
+  },
+  "metodo": "calculado, sin amistosos",
+  "fuentes": [
+   "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+   "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html",
+   "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html",
+   "https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml",
+   "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html",
+   "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html",
+   "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html",
+   "https://yoxeneize.com/2026/12/09/2026-boca-numeros-ciclo-ubeda-llegada-arruabarrena-tres-titulos/"
+  ]
+ },
+ "partidos": [
+  {
+   "fecha": "2026-01-25",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Deportivo Riestra",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-01-28",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Estudiantes (LP)",
+   "gf": 1,
+   "gc": 2,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-02-01",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Newell's",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-02-08",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Vélez",
+   "gf": 1,
+   "gc": 2,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-02-15",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Platense",
+   "gf": 0,
+   "gc": 0,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-02-20",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Racing",
+   "gf": 0,
+   "gc": 0,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-02-24",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Gimnasia Chivilcoy",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "32avos de final",
+   "fase_deducida": false,
+   "estadio": "Padre Ernesto Martearena (Salta)"
+  },
+  {
+   "fecha": "2026-02-28",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Gimnasia (Mendoza)",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-03-04",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Lanús",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-03-11",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "San Lorenzo",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-03-15",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Unión",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-03-22",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Instituto",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-04-02",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Talleres",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-04-07",
+   "torneo": "Copa Libertadores",
+   "condicion": "Visitante",
+   "rival": "Universidad Católica",
+   "gf": 2,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "Universidad Católica (Santiago de Chile)",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-04-11",
+   "torneo": "Apertura",
+   "condicion": "Local",
+   "rival": "Independiente",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-04-14",
+   "torneo": "Copa Libertadores",
+   "condicion": "Local",
+   "rival": "Barcelona SC",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "La Bombonera",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-04-19",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "River",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-04-23",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Defensa y Justicia",
+   "gf": 4,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-04-28",
+   "torneo": "Copa Libertadores",
+   "condicion": "Visitante",
+   "rival": "Cruzeiro",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "Mineirão (Belo Horizonte)",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-05-02",
+   "torneo": "Apertura",
+   "condicion": "Visitante",
+   "rival": "Central Córdoba (SdE)",
+   "gf": 2,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+   ]
+  },
+  {
+   "fecha": "2026-05-05",
+   "torneo": "Copa Libertadores",
+   "condicion": "Visitante",
+   "rival": "Barcelona SC",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "Monumental (Guayaquil)",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-05-09",
+   "torneo": "Apertura playoffs",
+   "condicion": "Local",
+   "rival": "Huracán",
+   "gf": 2,
+   "gc": 3,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html",
+    "https://yoxeneize.com/2026/12/09/2026-boca-numeros-ciclo-ubeda-llegada-arruabarrena-tres-titulos/"
+   ],
+   "fase": "Octavos de final",
+   "nota": "Derrota en tiempo suplementario."
+  },
+  {
+   "fecha": "2026-05-19",
+   "torneo": "Copa Libertadores",
+   "condicion": "Local",
+   "rival": "Cruzeiro",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "La Bombonera",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-05-28",
+   "torneo": "Copa Libertadores",
+   "condicion": "Local",
+   "rival": "Universidad Católica",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html"
+   ],
+   "estadio": "La Bombonera",
+   "fase": "Fase de grupos"
+  },
+  {
+   "fecha": "2026-07-16",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Sarmiento (Junín)",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "16avos de final",
+   "fase_deducida": false,
+   "estadio": "Estadio de Newell's (Rosario)"
+  },
+  {
+   "fecha": "2026-07-23",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "O'Higgins",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Dieciseisavos, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-07-26",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Deportivo Riestra",
+   "gf": 0,
+   "gc": 3,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-07-30",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "O'Higgins",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": "4-3",
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Dieciseisavos, vuelta",
+   "estadio": "El Teniente (Rancagua)"
+  },
+  {
+   "fecha": "2026-08-02",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Newell's",
+   "gf": 2,
+   "gc": 2,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-08-05",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Estudiantes (LP)",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-08-08",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Vélez",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-08-11",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "Deportivo Recoleta",
+   "gf": 3,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Octavos, ida",
+   "estadio": "Estadio de Huracán",
+   "nota": "Boca fue local en la cancha de Huracan, no en la Bombonera."
+  },
+  {
+   "fecha": "2026-08-15",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Platense",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-08-18",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "Deportivo Recoleta",
+   "gf": 4,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Octavos, vuelta",
+   "estadio": "Defensores del Chaco (Asunción)"
+  },
+  {
+   "fecha": "2026-08-23",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Racing",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-08-28",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Lanús",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-09-02",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Vélez",
+   "gf": 0,
+   "gc": 0,
+   "resultado": "E",
+   "penales": "4-3",
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Octavos de final",
+   "fase_deducida": false,
+   "estadio": "Mario Alberto Kempes (Córdoba)"
+  },
+  {
+   "fecha": "2026-09-05",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Gimnasia (Mendoza)",
+   "gf": 2,
+   "gc": 2,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-09-08",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "San Pablo",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Cuartos, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-09-11",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Central Córdoba (SdE)",
+   "gf": 3,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ],
+   "nota": "ESPN, tal como se leyo, lo muestra al reves (Central Cordoba 3-1). Historia de Boca da 3-1 para Boca, y es lo unico compatible con los 9 G, 6 E, 1 P que publica 442."
+  },
+  {
+   "fecha": "2026-09-15",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "San Pablo",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Cuartos, vuelta",
+   "estadio": "Morumbí (San Pablo)"
+  },
+  {
+   "fecha": "2026-09-20",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "San Lorenzo",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-09-27",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Racing",
+   "gf": 3,
+   "gc": 2,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Cuartos de final",
+   "fase_deducida": false,
+   "estadio": "Gigante de Arroyito (Rosario)"
+  },
+  {
+   "fecha": "2026-10-02",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Unión",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-10-09",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Instituto",
+   "gf": 2,
+   "gc": 2,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-10-13",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "Vasco da Gama",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Semifinal, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-10-16",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Talleres",
+   "gf": 2,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-10-20",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "Vasco da Gama",
+   "gf": 3,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Semifinal, vuelta",
+   "estadio": "Maracaná (Río de Janeiro)"
+  },
+  {
+   "fecha": "2026-10-25",
+   "torneo": "Clausura",
+   "condicion": "Visitante",
+   "rival": "Independiente",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-11-01",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "River",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-11-07",
+   "torneo": "Clausura",
+   "condicion": "Local",
+   "rival": "Defensa y Justicia",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-11-14",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Banfield",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Semifinal",
+   "fase_deducida": false,
+   "estadio": "Malvinas Argentinas (Mendoza)"
+  },
+  {
+   "fecha": "2026-11-21",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Neutral",
+   "rival": "Atlético Mineiro",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Final",
+   "estadio": "Metropolitano (Barranquilla)"
+  },
+  {
+   "fecha": "2026-11-25",
+   "torneo": "Clausura playoffs",
+   "condicion": "Local",
+   "rival": "Independiente Rivadavia",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "torneo": "Clausura playoffs",
+   "condicion": "Local",
+   "rival": "Gimnasia (LP)",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Platense",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://www.elsol.com.ar/deportes/boca-vencio-a-platense-y-es-el-nuevo-campeon-de-la-copa-argentina/",
+    "https://derechadiario.com.ar/deportes/boca-goleo-3-0-platense-salio-campeon-copa-argentina-2026",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Final",
+   "fase_deducida": false,
+   "estadio": "Único Madre de Ciudades (Santiago del Estero)",
+   "goles": [
+    "Villa 19'",
+    "Velasco 81'",
+    "Bareiro 90+4'"
+   ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "torneo": "Clausura playoffs",
+   "condicion": "Visitante",
+   "rival": "Rosario Central",
+   "gf": 0,
+   "gc": 2,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+   ]
+  }
+ ],
+ "camino_sudamericana": [
+  {
+   "fecha": "2026-07-23",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "O'Higgins",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Dieciseisavos, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-07-30",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "O'Higgins",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": "4-3",
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Dieciseisavos, vuelta",
+   "estadio": "El Teniente (Rancagua)"
+  },
+  {
+   "fecha": "2026-08-11",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "Deportivo Recoleta",
+   "gf": 3,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Octavos, ida",
+   "estadio": "Estadio de Huracán",
+   "nota": "Boca fue local en la cancha de Huracan, no en la Bombonera."
+  },
+  {
+   "fecha": "2026-08-18",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "Deportivo Recoleta",
+   "gf": 4,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Octavos, vuelta",
+   "estadio": "Defensores del Chaco (Asunción)"
+  },
+  {
+   "fecha": "2026-09-08",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "San Pablo",
+   "gf": 1,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Cuartos, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-09-15",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "San Pablo",
+   "gf": 1,
+   "gc": 1,
+   "resultado": "E",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Cuartos, vuelta",
+   "estadio": "Morumbí (San Pablo)"
+  },
+  {
+   "fecha": "2026-10-13",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Local",
+   "rival": "Vasco da Gama",
+   "gf": 0,
+   "gc": 1,
+   "resultado": "P",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Semifinal, ida",
+   "estadio": "La Bombonera"
+  },
+  {
+   "fecha": "2026-10-20",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Visitante",
+   "rival": "Vasco da Gama",
+   "gf": 3,
+   "gc": 1,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Semifinal, vuelta",
+   "estadio": "Maracaná (Río de Janeiro)"
+  },
+  {
+   "fecha": "2026-11-21",
+   "torneo": "Copa Sudamericana",
+   "condicion": "Neutral",
+   "rival": "Atlético Mineiro",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+   ],
+   "fase": "Final",
+   "estadio": "Metropolitano (Barranquilla)"
+  }
+ ],
+ "camino_copa_argentina": [
+  {
+   "fecha": "2026-02-24",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Gimnasia Chivilcoy",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "32avos de final",
+   "fase_deducida": false,
+   "estadio": "Padre Ernesto Martearena (Salta)"
+  },
+  {
+   "fecha": "2026-07-16",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Sarmiento (Junín)",
+   "gf": 2,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "16avos de final",
+   "fase_deducida": false,
+   "estadio": "Estadio de Newell's (Rosario)"
+  },
+  {
+   "fecha": "2026-09-02",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Vélez",
+   "gf": 0,
+   "gc": 0,
+   "resultado": "E",
+   "penales": "4-3",
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Octavos de final",
+   "fase_deducida": false,
+   "estadio": "Mario Alberto Kempes (Córdoba)"
+  },
+  {
+   "fecha": "2026-09-27",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Racing",
+   "gf": 3,
+   "gc": 2,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Cuartos de final",
+   "fase_deducida": false,
+   "estadio": "Gigante de Arroyito (Rosario)"
+  },
+  {
+   "fecha": "2026-11-14",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Banfield",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Semifinal",
+   "fase_deducida": false,
+   "estadio": "Malvinas Argentinas (Mendoza)"
+  },
+  {
+   "fecha": "2026-12-02",
+   "torneo": "Copa Argentina",
+   "condicion": "Neutral",
+   "rival": "Platense",
+   "gf": 3,
+   "gc": 0,
+   "resultado": "G",
+   "penales": null,
+   "fuentes": [
+    "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+    "https://www.elsol.com.ar/deportes/boca-vencio-a-platense-y-es-el-nuevo-campeon-de-la-copa-argentina/",
+    "https://derechadiario.com.ar/deportes/boca-goleo-3-0-platense-salio-campeon-copa-argentina-2026",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+   ],
+   "fase": "Final",
+   "fase_deducida": false,
+   "estadio": "Único Madre de Ciudades (Santiago del Estero)",
+   "goles": [
+    "Villa 19'",
+    "Velasco 81'",
+    "Bareiro 90+4'"
+   ]
+  }
+ ],
+ "arruabarrena_2026": {
+  "pj": 33,
+  "g": 21,
+  "e": 8,
+  "p": 4,
+  "gf": 53,
+  "gc": 23,
+  "efectividad_pct": 71.7,
+  "titulos": [
+   "Liga (Tabla Anual)",
+   "Copa Sudamericana",
+   "Copa Argentina"
+  ],
+  "desde": "2026-07-16",
+  "hasta": "2026-12-06",
+  "metodo": "calculado con los partidos desde su debut ante Sarmiento",
+  "nota": "Debuto el 16 de julio (2-0 a Sarmiento, Copa Argentina), segun ESPN e Historia de Boca. El 16 de junio que da 442 es un error. Yoxeneize fecha el inicio del ciclo el 18 de junio.",
+  "fuentes": [
+   "https://espndeportes.espn.com/futbol/equipo/resultados/_/id/5",
+   "https://442.perfil.com/noticias/futbol/las-claves-por-las-que-el-boca-juniors-de-rodolfo-arruabarrena-hace-historia-en-un-2026-que-parecia-perdido.phtml",
+   "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html",
+   "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html",
+   "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html",
+   "https://yoxeneize.com/2026/12/09/2026-boca-numeros-ciclo-ubeda-llegada-arruabarrena-tres-titulos/"
+  ]
+ },
+ "jugadores": {
+  "clausura": {
+   "nota": "Incluye playoffs (19 partidos).",
+   "lista": [
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 17,
+     "goles": 6
+    },
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 17,
+     "goles": 3
+    },
+    {
+     "jugador": "Leonel Flores",
+     "pj": 17,
+     "goles": 3
+    },
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 17,
+     "goles": 2
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 17,
+     "goles": 0
+    },
+    {
+     "jugador": "Álvaro Montero",
+     "pj": 17,
+     "goles": 0
+    },
+    {
+     "jugador": "Sebastián Villa",
+     "pj": 17,
+     "goles": 0
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 15,
+     "goles": 2
+    },
+    {
+     "jugador": "Milton Delgado",
+     "pj": 15,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 14,
+     "goles": 1
+    },
+    {
+     "jugador": "Leandro Lozano",
+     "pj": 13,
+     "goles": 1
+    },
+    {
+     "jugador": "Enner Valencia",
+     "pj": 12,
+     "goles": 4
+    },
+    {
+     "jugador": "Facundo Herrera",
+     "pj": 11,
+     "goles": 1
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 10,
+     "goles": 0
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 9,
+     "goles": 1
+    },
+    {
+     "jugador": "Carlos Palacios",
+     "pj": 9,
+     "goles": 0
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 8,
+     "goles": 0
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 8,
+     "goles": 0
+    },
+    {
+     "jugador": "Dylan Gorosito",
+     "pj": 7,
+     "goles": 0
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 6,
+     "goles": 2
+    },
+    {
+     "jugador": "Williams Alarcón",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Camilo Rey Domenech",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Kevin Zenón",
+     "pj": 4,
+     "goles": 1
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Adam Bareiro",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Milton Giménez",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Rodrigo Bacidalupe",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Rodrigo Battaglia",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Brey",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Matías Satas",
+     "pj": 2,
+     "goles": 0
+    }
+   ],
+   "fuente": "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html"
+  },
+  "sudamericana": {
+   "lista": [
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 9,
+     "goles": 5
+    },
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 9,
+     "goles": 3
+    },
+    {
+     "jugador": "Sebastián Villa",
+     "pj": 9,
+     "goles": 1
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 9,
+     "goles": 0
+    },
+    {
+     "jugador": "Álvaro Montero",
+     "pj": 9,
+     "goles": 0
+    },
+    {
+     "jugador": "Milton Delgado",
+     "pj": 8,
+     "goles": 1
+    },
+    {
+     "jugador": "Leonel Flores",
+     "pj": 8,
+     "goles": 1
+    },
+    {
+     "jugador": "Leandro Lozano",
+     "pj": 7,
+     "goles": 1
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 7,
+     "goles": 1
+    },
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Facundo Herrera",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Enner Valencia",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Kevin Zenón",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Rodrigo Battaglia",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Dylan Gorosito",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Williams Alarcón",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Carlos Palacios",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Camilo Rey Domenech",
+     "pj": 1,
+     "goles": 0
+    }
+   ],
+   "fuente": "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+  },
+  "apertura": {
+   "nota": "Incluye el octavo de final (17 partidos).",
+   "lista": [
+    {
+     "jugador": "Milton Delgado",
+     "pj": 16,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 15,
+     "goles": 2
+    },
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 14,
+     "goles": 5
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 14,
+     "goles": 1
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 14,
+     "goles": 1
+    },
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 13,
+     "goles": 2
+    },
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 13,
+     "goles": 1
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 13,
+     "goles": 0
+    },
+    {
+     "jugador": "Agustín Marchesín",
+     "pj": 12,
+     "goles": 0
+    },
+    {
+     "jugador": "Marcelo Weigandt",
+     "pj": 11,
+     "goles": 0
+    },
+    {
+     "jugador": "Adam Bareiro",
+     "pj": 10,
+     "goles": 3
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 10,
+     "goles": 0
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 9,
+     "goles": 1
+    },
+    {
+     "jugador": "Iker Zufiaurre",
+     "pj": 9,
+     "goles": 1
+    },
+    {
+     "jugador": "Juan Barinaga",
+     "pj": 9,
+     "goles": 0
+    },
+    {
+     "jugador": "Ander Herrera",
+     "pj": 9,
+     "goles": 0
+    },
+    {
+     "jugador": "Exequiel Zeballos",
+     "pj": 8,
+     "goles": 1
+    },
+    {
+     "jugador": "Milton Giménez",
+     "pj": 6,
+     "goles": 4
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 6,
+     "goles": 2
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Brey",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Williams Alarcón",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Gonzalo Gelini",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Kevin Zenón",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Lucas Janson",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Edinson Cavani",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Camilo Rey Domenech",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Brian Aguirre",
+     "pj": 1,
+     "goles": 0
+    }
+   ],
+   "fuente": "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html"
+  },
+  "copa_argentina": {
+   "lista": [
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 5,
+     "goles": 2
+    },
+    {
+     "jugador": "Leonel Flores",
+     "pj": 5,
+     "goles": 1
+    },
+    {
+     "jugador": "Leandro Lozano",
+     "pj": 5,
+     "goles": 1
+    },
+    {
+     "jugador": "Milton Delgado",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Sebastián Villa",
+     "pj": 4,
+     "goles": 2
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Facundo Herrera",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Enner Valencia",
+     "pj": 3,
+     "goles": 3
+    },
+    {
+     "jugador": "Leandro Brey",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Álvaro Montero",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Carlos Palacios",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Adam Bareiro",
+     "pj": 2,
+     "goles": 3
+    },
+    {
+     "jugador": "Williams Alarcón",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Kevin Zenón",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Rodrigo Battaglia",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Dylan Gorosito",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Lucas Janson",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Marcelo Weigandt",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Iker Zufiaurre",
+     "pj": 1,
+     "goles": 0
+    }
+   ],
+   "fuente": "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+  },
+  "copa_libertadores": {
+   "lista": [
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 6,
+     "goles": 1
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Leandro Brey",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Milton Delgado",
+     "pj": 6,
+     "goles": 0
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Milton Giménez",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Exequiel Zeballos",
+     "pj": 5,
+     "goles": 0
+    },
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 4,
+     "goles": 1
+    },
+    {
+     "jugador": "Marcelo Weigandt",
+     "pj": 4,
+     "goles": 0
+    },
+    {
+     "jugador": "Adam Bareiro",
+     "pj": 3,
+     "goles": 1
+    },
+    {
+     "jugador": "Ander Herrera",
+     "pj": 3,
+     "goles": 1
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 3,
+     "goles": 0
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 2,
+     "goles": 0
+    },
+    {
+     "jugador": "Juan Barinaga",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Javier García",
+     "pj": 1,
+     "goles": 0
+    },
+    {
+     "jugador": "Agustín Marchesín",
+     "pj": 1,
+     "goles": 0
+    }
+   ],
+   "fuente": "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html",
+   "nota": "Los arqueros suman 8 apariciones en 6 partidos (Brey 6, Garcia 1, Marchesin 1); puede haber cambios durante el partido, no se pudo controlar."
+  },
+  "total_anual": {
+   "metodo": "calculado: suma de los cinco torneos segun Historia de Boca",
+   "control": "Los goles suman 85, igual que el total del equipo. Merentiel da 52 partidos y 17 goles, igual que Yoxeneize.",
+   "lista": [
+    {
+     "jugador": "Miguel Merentiel",
+     "pj": 52,
+     "goles": 17,
+     "por_torneo": {
+      "apertura": {
+       "pj": 14,
+       "goles": 5
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 1
+      },
+      "sudamericana": {
+       "pj": 9,
+       "goles": 5
+      },
+      "copa_argentina": {
+       "pj": 6,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 6
+      }
+     }
+    },
+    {
+     "jugador": "Santiago Ascacíbar",
+     "pj": 49,
+     "goles": 10,
+     "por_torneo": {
+      "apertura": {
+       "pj": 13,
+       "goles": 2
+      },
+      "copa_libertadores": {
+       "pj": 4,
+       "goles": 1
+      },
+      "sudamericana": {
+       "pj": 9,
+       "goles": 3
+      },
+      "copa_argentina": {
+       "pj": 6,
+       "goles": 1
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 3
+      }
+     }
+    },
+    {
+     "jugador": "Alan Velasco",
+     "pj": 35,
+     "goles": 7,
+     "por_torneo": {
+      "apertura": {
+       "pj": 6,
+       "goles": 2
+      },
+      "copa_libertadores": {
+       "pj": 3,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 6,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 5,
+       "goles": 2
+      },
+      "clausura": {
+       "pj": 15,
+       "goles": 2
+      }
+     }
+    },
+    {
+     "jugador": "Enner Valencia",
+     "pj": 21,
+     "goles": 7,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 6,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 3,
+       "goles": 3
+      },
+      "clausura": {
+       "pj": 12,
+       "goles": 4
+      }
+     }
+    },
+    {
+     "jugador": "Adam Bareiro",
+     "pj": 18,
+     "goles": 7,
+     "por_torneo": {
+      "apertura": {
+       "pj": 10,
+       "goles": 3
+      },
+      "copa_libertadores": {
+       "pj": 3,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 3
+      },
+      "clausura": {
+       "pj": 3,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Leandro Paredes",
+     "pj": 46,
+     "goles": 5,
+     "por_torneo": {
+      "apertura": {
+       "pj": 15,
+       "goles": 2
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 1
+      },
+      "sudamericana": {
+       "pj": 7,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 14,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Lautaro Di Lollo",
+     "pj": 46,
+     "goles": 5,
+     "por_torneo": {
+      "apertura": {
+       "pj": 13,
+       "goles": 1
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 1
+      },
+      "sudamericana": {
+       "pj": 6,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 2
+      }
+     }
+    },
+    {
+     "jugador": "Leonel Flores",
+     "pj": 30,
+     "goles": 5,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 8,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 5,
+       "goles": 1
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 3
+      }
+     }
+    },
+    {
+     "jugador": "Milton Giménez",
+     "pj": 14,
+     "goles": 4,
+     "por_torneo": {
+      "apertura": {
+       "pj": 6,
+       "goles": 4
+      },
+      "copa_libertadores": {
+       "pj": 5,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 3,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Sebastián Villa",
+     "pj": 30,
+     "goles": 3,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 9,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 2
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Leandro Lozano",
+     "pj": 25,
+     "goles": 3,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 7,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 5,
+       "goles": 1
+      },
+      "clausura": {
+       "pj": 13,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Ángel Romero",
+     "pj": 23,
+     "goles": 3,
+     "por_torneo": {
+      "apertura": {
+       "pj": 9,
+       "goles": 1
+      },
+      "copa_libertadores": {
+       "pj": 3,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 3,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 6,
+       "goles": 2
+      }
+     }
+    },
+    {
+     "jugador": "Milton Delgado",
+     "pj": 50,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 16,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 8,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 5,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 15,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Lautaro Blanco",
+     "pj": 50,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 14,
+       "goles": 1
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 9,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Tomás Aranda",
+     "pj": 39,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 14,
+       "goles": 1
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 5,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 10,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Tomás Belmonte",
+     "pj": 28,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 10,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 1,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 4,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 9,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Facundo Herrera",
+     "pj": 21,
+     "goles": 1,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 6,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 4,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 11,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Exequiel Zeballos",
+     "pj": 13,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 8,
+       "goles": 1
+      },
+      "copa_libertadores": {
+       "pj": 5,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Kevin Zenón",
+     "pj": 13,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 4,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 3,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 4,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Ander Herrera",
+     "pj": 12,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 9,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 3,
+       "goles": 1
+      }
+     }
+    },
+    {
+     "jugador": "Iker Zufiaurre",
+     "pj": 10,
+     "goles": 1,
+     "por_torneo": {
+      "apertura": {
+       "pj": 9,
+       "goles": 1
+      },
+      "copa_argentina": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Ayrton Costa",
+     "pj": 33,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 13,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 5,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 5,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 8,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Álvaro Montero",
+     "pj": 29,
+     "goles": 0,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 9,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 3,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 17,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Leandro Brey",
+     "pj": 17,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 6,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 6,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 3,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 2,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Marco Pellegrino",
+     "pj": 17,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 4,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 2,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 1,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 8,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Marcelo Weigandt",
+     "pj": 16,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 11,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 4,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Malcom Braida",
+     "pj": 15,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 6,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 2,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 1,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 4,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Williams Alarcón",
+     "pj": 14,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 5,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 1,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 6,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Agustín Marchesín",
+     "pj": 13,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 12,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Nicolás Figal",
+     "pj": 13,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 4,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 1,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 3,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 2,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 3,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Carlos Palacios",
+     "pj": 13,
+     "goles": 0,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 1,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 3,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 9,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Juan Barinaga",
+     "pj": 10,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 9,
+       "goles": 0
+      },
+      "copa_libertadores": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Dylan Gorosito",
+     "pj": 10,
+     "goles": 0,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 2,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 1,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 7,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Camilo Rey Domenech",
+     "pj": 8,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 2,
+       "goles": 0
+      },
+      "sudamericana": {
+       "pj": 1,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 5,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Gonzalo Gelini",
+     "pj": 5,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 5,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Rodrigo Battaglia",
+     "pj": 5,
+     "goles": 0,
+     "por_torneo": {
+      "sudamericana": {
+       "pj": 2,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 1,
+       "goles": 0
+      },
+      "clausura": {
+       "pj": 2,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Lucas Janson",
+     "pj": 4,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 3,
+       "goles": 0
+      },
+      "copa_argentina": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Edinson Cavani",
+     "pj": 2,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 2,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Rodrigo Bacidalupe",
+     "pj": 2,
+     "goles": 0,
+     "por_torneo": {
+      "clausura": {
+       "pj": 2,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Matías Satas",
+     "pj": 2,
+     "goles": 0,
+     "por_torneo": {
+      "clausura": {
+       "pj": 2,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Brian Aguirre",
+     "pj": 1,
+     "goles": 0,
+     "por_torneo": {
+      "apertura": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    },
+    {
+     "jugador": "Javier García",
+     "pj": 1,
+     "goles": 0,
+     "por_torneo": {
+      "copa_libertadores": {
+       "pj": 1,
+       "goles": 0
+      }
+     }
+    }
+   ],
+   "fuentes": [
+    "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html",
+    "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html",
+    "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html",
+    "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html",
+    "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html",
+    "https://yoxeneize.com/2026/12/09/57-partidos-boca-2026-goles-estadisticas-titulos/"
+   ]
+  }
+ },
+ "goleadores_anio": {
+  "completo": true,
+  "lista": [
+   {
+    "jugador": "Miguel Merentiel",
+    "goles": 17,
+    "pj": 52
+   },
+   {
+    "jugador": "Santiago Ascacíbar",
+    "goles": 10,
+    "pj": 49
+   },
+   {
+    "jugador": "Alan Velasco",
+    "goles": 7,
+    "pj": 35
+   },
+   {
+    "jugador": "Enner Valencia",
+    "goles": 7,
+    "pj": 21
+   },
+   {
+    "jugador": "Adam Bareiro",
+    "goles": 7,
+    "pj": 18
+   },
+   {
+    "jugador": "Leandro Paredes",
+    "goles": 5,
+    "pj": 46
+   },
+   {
+    "jugador": "Lautaro Di Lollo",
+    "goles": 5,
+    "pj": 46
+   },
+   {
+    "jugador": "Leonel Flores",
+    "goles": 5,
+    "pj": 30
+   },
+   {
+    "jugador": "Milton Giménez",
+    "goles": 4,
+    "pj": 14
+   },
+   {
+    "jugador": "Sebastián Villa",
+    "goles": 3,
+    "pj": 30
+   },
+   {
+    "jugador": "Leandro Lozano",
+    "goles": 3,
+    "pj": 25
+   },
+   {
+    "jugador": "Ángel Romero",
+    "goles": 3,
+    "pj": 23
+   },
+   {
+    "jugador": "Milton Delgado",
+    "goles": 1,
+    "pj": 50
+   },
+   {
+    "jugador": "Lautaro Blanco",
+    "goles": 1,
+    "pj": 50
+   },
+   {
+    "jugador": "Tomás Aranda",
+    "goles": 1,
+    "pj": 39
+   },
+   {
+    "jugador": "Tomás Belmonte",
+    "goles": 1,
+    "pj": 28
+   },
+   {
+    "jugador": "Facundo Herrera",
+    "goles": 1,
+    "pj": 21
+   },
+   {
+    "jugador": "Exequiel Zeballos",
+    "goles": 1,
+    "pj": 13
+   },
+   {
+    "jugador": "Kevin Zenón",
+    "goles": 1,
+    "pj": 13
+   },
+   {
+    "jugador": "Ander Herrera",
+    "goles": 1,
+    "pj": 12
+   },
+   {
+    "jugador": "Iker Zufiaurre",
+    "goles": 1,
+    "pj": 10
+   }
+  ],
+  "nota": "Total oficial del anio, sin amistosos. Wikipedia muestra 15 para Merentiel y 8 para Ascacibar porque su tabla llega al 25/10/2026.",
+  "fuentes": [
+   "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html",
+   "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html",
+   "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html",
+   "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html",
+   "https://mail.historiadeboca.com.ar/torneo-clausura-2026/2026/1031.html",
+   "https://yoxeneize.com/2026/12/09/57-partidos-boca-2026-goles-estadisticas-titulos/",
+   "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season"
+  ]
+ },
+ "asistencias": {
+  "anual": null,
+  "clausura_top3": [
+   {
+    "jugador": "Lautaro Blanco",
+    "asistencias": 4
+   },
+   {
+    "jugador": "Sebastián Villa",
+    "asistencias": 3
+   },
+   {
+    "jugador": "Leonel Flores",
+    "asistencias": 3
+   }
+  ],
+  "fuente": "https://www.fotmob.com/teams/10077/stats/boca-juniors",
+  "anual_maximo": {
+   "jugador": "Lautaro Blanco",
+   "asistencias": 11,
+   "fuentes": [
+    "https://yoxeneize.com/2026/12/09/2026-boca-numeros-ciclo-ubeda-llegada-arruabarrena-tres-titulos/",
+    "https://yoxeneize.com/2026/12/09/57-partidos-boca-2026-goles-estadisticas-titulos/"
+   ]
+  },
+  "nota": "Anual: solo consta el maximo asistidor, y en un solo medio (Yoxeneize). El top 3 del Clausura sale solo de FotMob y no se pudo controlar.",
+  "clausura_top3_dudoso": true
+ },
+ "tabla_anual": {
+  "completa": true,
+  "final": [
+   {
+    "pos": 1,
+    "equipo": "Boca",
+    "pts": 63,
+    "pj": 32,
+    "g": 17,
+    "e": 12,
+    "p": 3,
+    "gf": 46,
+    "gc": 23,
+    "dif": 23
+   },
+   {
+    "pos": 2,
+    "equipo": "Rosario Central",
+    "pts": 62,
+    "pj": 32,
+    "g": 18,
+    "e": 8,
+    "p": 6,
+    "gf": 46,
+    "gc": 28,
+    "dif": 18
+   },
+   {
+    "pos": 3,
+    "equipo": "Argentinos",
+    "pts": 60,
+    "pj": 32,
+    "g": 17,
+    "e": 9,
+    "p": 6,
+    "gf": 37,
+    "gc": 27,
+    "dif": 10
+   },
+   {
+    "pos": 4,
+    "equipo": "Independiente Rivadavia",
+    "pts": 57,
+    "pj": 32,
+    "g": 16,
+    "e": 9,
+    "p": 7,
+    "gf": 50,
+    "gc": 39,
+    "dif": 11
+   },
+   {
+    "pos": 5,
+    "equipo": "Gimnasia (LP)",
+    "pts": 57,
+    "pj": 32,
+    "g": 17,
+    "e": 6,
+    "p": 9,
+    "gf": 44,
+    "gc": 39,
+    "dif": 5
+   },
+   {
+    "pos": 6,
+    "equipo": "Vélez",
+    "pts": 56,
+    "pj": 32,
+    "g": 14,
+    "e": 14,
+    "p": 4,
+    "gf": 43,
+    "gc": 29,
+    "dif": 14
+   },
+   {
+    "pos": 7,
+    "equipo": "River",
+    "pts": 55,
+    "pj": 32,
+    "g": 17,
+    "e": 4,
+    "p": 11,
+    "gf": 43,
+    "gc": 26,
+    "dif": 17
+   },
+   {
+    "pos": 8,
+    "equipo": "Instituto",
+    "pts": 55,
+    "pj": 32,
+    "g": 16,
+    "e": 7,
+    "p": 9,
+    "gf": 43,
+    "gc": 32,
+    "dif": 11
+   },
+   {
+    "pos": 9,
+    "equipo": "Lanús",
+    "pts": 50,
+    "pj": 32,
+    "g": 13,
+    "e": 11,
+    "p": 8,
+    "gf": 37,
+    "gc": 27,
+    "dif": 10
+   },
+   {
+    "pos": 10,
+    "equipo": "Belgrano",
+    "pts": 49,
+    "pj": 32,
+    "g": 13,
+    "e": 10,
+    "p": 9,
+    "gf": 34,
+    "gc": 28,
+    "dif": 6
+   },
+   {
+    "pos": 11,
+    "equipo": "Estudiantes (LP)",
+    "pts": 47,
+    "pj": 32,
+    "g": 13,
+    "e": 8,
+    "p": 11,
+    "gf": 40,
+    "gc": 29,
+    "dif": 11
+   },
+   {
+    "pos": 12,
+    "equipo": "Barracas Central",
+    "pts": 47,
+    "pj": 32,
+    "g": 12,
+    "e": 11,
+    "p": 9,
+    "gf": 32,
+    "gc": 28,
+    "dif": 4
+   },
+   {
+    "pos": 13,
+    "equipo": "Independiente",
+    "pts": 47,
+    "pj": 32,
+    "g": 12,
+    "e": 11,
+    "p": 9,
+    "gf": 39,
+    "gc": 36,
+    "dif": 3
+   },
+   {
+    "pos": 14,
+    "equipo": "Defensa y Justicia",
+    "pts": 47,
+    "pj": 32,
+    "g": 12,
+    "e": 11,
+    "p": 9,
+    "gf": 39,
+    "gc": 36,
+    "dif": 3
+   },
+   {
+    "pos": 15,
+    "equipo": "Huracán",
+    "pts": 44,
+    "pj": 32,
+    "g": 11,
+    "e": 11,
+    "p": 10,
+    "gf": 31,
+    "gc": 29,
+    "dif": 2
+   },
+   {
+    "pos": 16,
+    "equipo": "Unión",
+    "pts": 42,
+    "pj": 32,
+    "g": 11,
+    "e": 9,
+    "p": 12,
+    "gf": 48,
+    "gc": 44,
+    "dif": 4
+   },
+   {
+    "pos": 17,
+    "equipo": "Gimnasia (Mendoza)",
+    "pts": 41,
+    "pj": 32,
+    "g": 11,
+    "e": 8,
+    "p": 13,
+    "gf": 32,
+    "gc": 39,
+    "dif": -7
+   },
+   {
+    "pos": 18,
+    "equipo": "San Lorenzo",
+    "pts": 41,
+    "pj": 32,
+    "g": 10,
+    "e": 11,
+    "p": 11,
+    "gf": 23,
+    "gc": 30,
+    "dif": -7
+   },
+   {
+    "pos": 19,
+    "equipo": "Sarmiento (Junín)",
+    "pts": 40,
+    "pj": 32,
+    "g": 12,
+    "e": 4,
+    "p": 16,
+    "gf": 36,
+    "gc": 44,
+    "dif": -8
+   },
+   {
+    "pos": 20,
+    "equipo": "Tigre",
+    "pts": 39,
+    "pj": 32,
+    "g": 9,
+    "e": 12,
+    "p": 11,
+    "gf": 34,
+    "gc": 31,
+    "dif": 3
+   },
+   {
+    "pos": 21,
+    "equipo": "Talleres",
+    "pts": 39,
+    "pj": 32,
+    "g": 10,
+    "e": 9,
+    "p": 13,
+    "gf": 34,
+    "gc": 36,
+    "dif": -2
+   },
+   {
+    "pos": 22,
+    "equipo": "Newell's",
+    "pts": 38,
+    "pj": 32,
+    "g": 8,
+    "e": 14,
+    "p": 10,
+    "gf": 31,
+    "gc": 40,
+    "dif": -9
+   },
+   {
+    "pos": 23,
+    "equipo": "Racing",
+    "pts": 36,
+    "pj": 32,
+    "g": 9,
+    "e": 9,
+    "p": 14,
+    "gf": 33,
+    "gc": 39,
+    "dif": -6
+   },
+   {
+    "pos": 24,
+    "equipo": "Platense",
+    "pts": 36,
+    "pj": 32,
+    "g": 8,
+    "e": 12,
+    "p": 12,
+    "gf": 28,
+    "gc": 35,
+    "dif": -7
+   },
+   {
+    "pos": 25,
+    "equipo": "Banfield",
+    "pts": 33,
+    "pj": 32,
+    "g": 8,
+    "e": 9,
+    "p": 15,
+    "gf": 35,
+    "gc": 44,
+    "dif": -9
+   },
+   {
+    "pos": 26,
+    "equipo": "Atlético Tucumán",
+    "pts": 32,
+    "pj": 32,
+    "g": 7,
+    "e": 11,
+    "p": 14,
+    "gf": 31,
+    "gc": 37,
+    "dif": -6
+   },
+   {
+    "pos": 27,
+    "equipo": "Central Córdoba (SdE)",
+    "pts": 27,
+    "pj": 32,
+    "g": 6,
+    "e": 9,
+    "p": 17,
+    "gf": 23,
+    "gc": 47,
+    "dif": -24
+   },
+   {
+    "pos": 28,
+    "equipo": "Deportivo Riestra",
+    "pts": 23,
+    "pj": 32,
+    "g": 3,
+    "e": 14,
+    "p": 15,
+    "gf": 16,
+    "gc": 31,
+    "dif": -15
+   },
+   {
+    "pos": 29,
+    "equipo": "Aldosivi",
+    "pts": 19,
+    "pj": 32,
+    "g": 3,
+    "e": 10,
+    "p": 19,
+    "gf": 22,
+    "gc": 45,
+    "dif": -23
+   },
+   {
+    "pos": 30,
+    "equipo": "Estudiantes (RC)",
+    "pts": 14,
+    "pj": 32,
+    "g": 3,
+    "e": 5,
+    "p": 24,
+    "gf": 15,
+    "gc": 47,
+    "dif": -32
+   }
+  ],
+  "descensos": [
+   "Aldosivi (por tabla anual)",
+   "Estudiantes (RC) (por promedios)"
+  ],
+  "nota": "Fase regular de Apertura y Clausura. Control: cada fila cierra (PJ y puntos). Los tres primeros coinciden con 442.",
+  "fuentes": [
+   "https://rsssf.org/tablesa/arg2026.html",
+   "https://442.perfil.com/noticias/futbol/boca-campeon-de-la-tabla-anual-2026-todos-los-numeros-de-una-temporada-marcada-por-la-regularidad.phtml",
+   "https://www.elgrafico.com.ar/articulo/1038/101749/torneo-clausura-2026-asi-quedaron-la-tabla-anual-y-los-promedios"
+  ]
+ },
+ "publico": {
+  "promedio": 53782,
+  "alcance": "Liga, a octubre de 2026; no es el cierre del anio",
+  "fuente": "https://en.wikipedia.org/wiki/2026_AFA_Liga_Profesional_de_F%C3%BAtbol",
+  "nota": "Una sola fuente."
+ },
+ "bombonera": {
+  "oficiales_calculado": {
+   "pj": 25,
+   "g": 15,
+   "e": 7,
+   "p": 3,
+   "gf": 32,
+   "gc": 12
+  },
+  "segun_442": {
+   "pj": 27,
+   "g": 16,
+   "e": 8,
+   "p": 3,
+   "gf": 35,
+   "gc": 13,
+   "nota": "incluye un amistoso",
+   "dudoso": true,
+   "motivo_dudoso": "Sus numeros solo cierran si cuenta en la Bombonera el 3-1 a Recoleta, que Historia de Boca ubica en la cancha de Huracan."
+  },
+  "nota": "Usar oficiales_calculado: partidos oficiales en la Bombonera, sin el 3-1 a Recoleta (cancha de Huracan) ni amistosos.",
+  "fuentes": [
+   "https://442.perfil.com/noticias/futbol/boca-en-la-bombonera-los-numeros-que-dejo-su-campana-como-local-en-2026.phtml",
+   "https://historiadeboca.com.ar/copa-sudamericana-2026/2026/456.html"
+  ],
+  "local_oficial_con_recoleta": {
+   "pj": 26,
+   "g": 16,
+   "e": 7,
+   "p": 3,
+   "gf": 35,
+   "gc": 13
+  }
+ },
+ "plantel": [
+  {
+   "numero": 1,
+   "nombre": "Álvaro Montero",
+   "puesto": "ARQ",
+   "contrato_hasta": "2030-06-30",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1995-03-29",
+   "clausura": {
+    "pj": 17,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 9,
+    "goles": 0
+   },
+   "edad": 31,
+   "ultimo_club_previo": "Vélez",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/1110/100960/boca-tiene-arquero-confirmo-la-llegada-de-alvaro-montero",
+   "nota": "El Grafico dice cuatro anios de contrato; la fecha exacta sale solo de FootballTransfers.",
+   "temporada_2026": {
+    "pj": 29,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 3,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 12,
+   "nombre": "Leandro Brey",
+   "puesto": "ARQ",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2002-09-21",
+   "clausura": {
+    "pj": 2,
+    "goles": 0
+   },
+   "sudamericana": null,
+   "edad": 24,
+   "ultimo_club_previo": "Los Andes",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 17,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 3,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 30,
+   "nombre": "Javier García",
+   "puesto": "ARQ",
+   "contrato_hasta": "2026-12-31",
+   "fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "fecha_nacimiento": "1987-01-29",
+   "clausura": null,
+   "sudamericana": null,
+   "edad": 39,
+   "ultimo_club_previo": "Racing",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "nota": "Hay grandes posibilidades de que renueve, segun 442.",
+   "temporada_2026": {
+    "pj": 1,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": {
+    "pj": 1,
+    "goles": 0
+   },
+   "copa_argentina": null
+  },
+  {
+   "numero": 2,
+   "nombre": "Lautaro Di Lollo",
+   "puesto": "DEF",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2004-03-10",
+   "clausura": {
+    "pj": 17,
+    "goles": 2
+   },
+   "sudamericana": {
+    "pj": 6,
+    "goles": 1
+   },
+   "edad": 22,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "temporada_2026": {
+    "pj": 46,
+    "goles": 5
+   },
+   "apertura": {
+    "pj": 13,
+    "goles": 1
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 1
+   },
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 3,
+   "nombre": "Lautaro Blanco",
+   "puesto": "DEF",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1999-09-19",
+   "clausura": {
+    "pj": 17,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 9,
+    "goles": 0
+   },
+   "edad": 27,
+   "ultimo_club_previo": "Elche",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 50,
+    "goles": 1
+   },
+   "apertura": {
+    "pj": 14,
+    "goles": 1
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 4,
+   "nombre": "Nicolás Figal",
+   "puesto": "DEF",
+   "contrato_hasta": "2027-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1994-04-03",
+   "clausura": {
+    "pj": 3,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 3,
+    "goles": 0
+   },
+   "edad": 32,
+   "ultimo_club_previo": "Inter Miami",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/1038/104411/la-lista-de-jugadores-de-boca-que-no-continuaran-en-2027",
+   "nota": "El Grafico: el club escuchara ofertas.",
+   "temporada_2026": {
+    "pj": 13,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 4,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 1,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 17,
+   "nombre": "Leandro Lozano",
+   "puesto": "DEF",
+   "contrato_hasta": "2030-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1998-12-19",
+   "clausura": {
+    "pj": 13,
+    "goles": 1
+   },
+   "sudamericana": {
+    "pj": 7,
+    "goles": 1
+   },
+   "edad": 28,
+   "ultimo_club_previo": "Argentinos",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "nota_edad": "La app dice 27; con la fecha de nacimiento son 28.",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/mercado-de-pases/100838/sonrie-el-vasco-boca-le-dio-la-bienvenida-a-su-primer-refuerzo",
+   "temporada_2026": {
+    "pj": 25,
+    "goles": 3
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 5,
+    "goles": 1
+   }
+  },
+  {
+   "numero": 24,
+   "nombre": "Dylan Gorosito",
+   "puesto": "DEF",
+   "contrato_hasta": "2030-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2006-02-03",
+   "clausura": {
+    "pj": 7,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 2,
+    "goles": 0
+   },
+   "edad": 20,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 10,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 1,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 26,
+   "nombre": "Marco Pellegrino",
+   "puesto": "DEF",
+   "contrato_hasta": "2029-06-30",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2002-07-18",
+   "clausura": {
+    "pj": 8,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 1,
+    "goles": 0
+   },
+   "edad": 24,
+   "ultimo_club_previo": "Milan",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_dudoso": true,
+   "dudoso": true,
+   "motivo_dudoso": "Contrato: FootballTransfers dice 30/06/2029; El Grafico (junio de 2025), diciembre de 2029.",
+   "fuentes_contrato_en_conflicto": [
+    "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+    "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento"
+   ],
+   "temporada_2026": {
+    "pj": 17,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 4,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 2,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 32,
+   "nombre": "Ayrton Costa",
+   "puesto": "DEF",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1999-06-12",
+   "clausura": {
+    "pj": 8,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 5,
+    "goles": 0
+   },
+   "edad": 27,
+   "ultimo_club_previo": "Royal Antwerp",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 33,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 13,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 5,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 42,
+   "nombre": "Facundo Herrera",
+   "puesto": "DEF",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "fecha_nacimiento": "2006-07-11",
+   "clausura": {
+    "pj": 11,
+    "goles": 1
+   },
+   "sudamericana": {
+    "pj": 6,
+    "goles": 0
+   },
+   "edad": 20,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 21,
+    "goles": 1
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 46,
+   "nombre": "Matías Satas",
+   "puesto": "DEF",
+   "contrato_hasta": null,
+   "fuente_contrato": null,
+   "fecha_nacimiento": "2008-02-28",
+   "clausura": {
+    "pj": 2,
+    "goles": 0
+   },
+   "sudamericana": null,
+   "edad": 18,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "temporada_2026": {
+    "pj": 2,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": null
+  },
+  {
+   "numero": 5,
+   "nombre": "Leandro Paredes",
+   "puesto": "MED",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1994-06-29",
+   "clausura": {
+    "pj": 14,
+    "goles": 1
+   },
+   "sudamericana": {
+    "pj": 7,
+    "goles": 1
+   },
+   "edad": 32,
+   "ultimo_club_previo": "Roma",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 46,
+    "goles": 5
+   },
+   "apertura": {
+    "pj": 15,
+    "goles": 2
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 1
+   },
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 6,
+   "nombre": "Rodrigo Battaglia",
+   "puesto": "MED",
+   "contrato_hasta": "2027-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1991-07-12",
+   "clausura": {
+    "pj": 2,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 2,
+    "goles": 0
+   },
+   "edad": 35,
+   "ultimo_club_previo": "Atlético Mineiro",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_dudoso": true,
+   "dudoso": true,
+   "motivo_dudoso": "Contrato: 442 (diciembre de 2026) dice que vence el 31/12/2026, con renovacion automatica por un anio que Boca ejecutaria; FootballTransfers ya muestra 2027.",
+   "fuentes_contrato_en_conflicto": [
+    "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+    "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml"
+   ],
+   "temporada_2026": {
+    "pj": 5,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 1,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 7,
+   "nombre": "Carlos Palacios",
+   "puesto": "MED",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2000-07-19",
+   "clausura": {
+    "pj": 9,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 1,
+    "goles": 0
+   },
+   "edad": 26,
+   "ultimo_club_previo": "Colo-Colo",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 13,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 3,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 8,
+   "nombre": "Tomás Belmonte",
+   "puesto": "MED",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1998-05-27",
+   "clausura": {
+    "pj": 9,
+    "goles": 1
+   },
+   "sudamericana": {
+    "pj": 4,
+    "goles": 0
+   },
+   "edad": 28,
+   "ultimo_club_previo": "Toluca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 28,
+    "goles": 1
+   },
+   "apertura": {
+    "pj": 10,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 1,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 10,
+   "nombre": "Tomás Aranda",
+   "puesto": "MED",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "fecha_nacimiento": "2007-05-09",
+   "clausura": {
+    "pj": 10,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 5,
+    "goles": 0
+   },
+   "edad": 19,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 39,
+    "goles": 1
+   },
+   "apertura": {
+    "pj": 14,
+    "goles": 1
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 15,
+   "nombre": "Williams Alarcón",
+   "puesto": "MED",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2000-11-29",
+   "clausura": {
+    "pj": 6,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 1,
+    "goles": 0
+   },
+   "edad": 26,
+   "ultimo_club_previo": "Huracán",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "nota_edad": "La app dice 25; con la fecha de nacimiento son 26.",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/1038/104411/la-lista-de-jugadores-de-boca-que-no-continuaran-en-2027",
+   "nota": "El Grafico: esta en la lista de salidas.",
+   "temporada_2026": {
+    "pj": 14,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 5,
+    "goles": 0
+   },
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 18,
+   "nombre": "Milton Delgado",
+   "puesto": "MED",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2005-06-16",
+   "clausura": {
+    "pj": 15,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 8,
+    "goles": 1
+   },
+   "edad": 21,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 50,
+    "goles": 1
+   },
+   "apertura": {
+    "pj": 16,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 5,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 20,
+   "nombre": "Alan Velasco",
+   "puesto": "MED",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "2002-07-27",
+   "clausura": {
+    "pj": 15,
+    "goles": 2
+   },
+   "sudamericana": {
+    "pj": 6,
+    "goles": 1
+   },
+   "edad": 24,
+   "ultimo_club_previo": "FC Dallas",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 35,
+    "goles": 7
+   },
+   "apertura": {
+    "pj": 6,
+    "goles": 2
+   },
+   "copa_libertadores": {
+    "pj": 3,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 5,
+    "goles": 2
+   }
+  },
+  {
+   "numero": 23,
+   "nombre": "Camilo Rey Domenech",
+   "puesto": "MED",
+   "contrato_hasta": null,
+   "fuente_contrato": null,
+   "fecha_nacimiento": "2006-03-10",
+   "clausura": {
+    "pj": 5,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 1,
+    "goles": 0
+   },
+   "edad": 20,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "nota": "El Grafico: se va a prestamo. Una nota de junio de 2025 daba contrato hasta diciembre de 2029.",
+   "fuente_nota": [
+    "https://www.elgrafico.com.ar/articulo/1038/104411/la-lista-de-jugadores-de-boca-que-no-continuaran-en-2027",
+    "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento"
+   ],
+   "temporada_2026": {
+    "pj": 8,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 2,
+    "goles": 0
+   },
+   "copa_libertadores": null,
+   "copa_argentina": null
+  },
+  {
+   "numero": 25,
+   "nombre": "Santiago Ascacíbar",
+   "puesto": "MED",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1997-02-25",
+   "clausura": {
+    "pj": 17,
+    "goles": 3
+   },
+   "sudamericana": {
+    "pj": 9,
+    "goles": 3
+   },
+   "edad": 29,
+   "ultimo_club_previo": "Estudiantes (LP)",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 49,
+    "goles": 10
+   },
+   "apertura": {
+    "pj": 13,
+    "goles": 2
+   },
+   "copa_libertadores": {
+    "pj": 4,
+    "goles": 1
+   },
+   "copa_argentina": {
+    "pj": 6,
+    "goles": 1
+   }
+  },
+  {
+   "numero": 27,
+   "nombre": "Malcom Braida",
+   "puesto": "MED",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1997-05-17",
+   "clausura": {
+    "pj": 4,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 1,
+    "goles": 0
+   },
+   "edad": 29,
+   "ultimo_club_previo": "San Lorenzo",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/primera-division/90485/el-operativo-limpieza-en-boca-todas-las-fechas-de-vencimiento",
+   "temporada_2026": {
+    "pj": 15,
+    "goles": 0
+   },
+   "apertura": {
+    "pj": 6,
+    "goles": 0
+   },
+   "copa_libertadores": {
+    "pj": 2,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 40,
+   "nombre": "Lautaro Bianco",
+   "puesto": "MED",
+   "contrato_hasta": null,
+   "fuente_contrato": null,
+   "fecha_nacimiento": null,
+   "clausura": null,
+   "sudamericana": null
+  },
+  {
+   "numero": 53,
+   "nombre": "Joaquín Ruiz",
+   "puesto": "MED",
+   "contrato_hasta": null,
+   "fuente_contrato": null,
+   "fecha_nacimiento": null,
+   "clausura": null,
+   "sudamericana": null,
+   "nota": "El Grafico: se va a prestamo.",
+   "fuente_nota": "https://www.elgrafico.com.ar/articulo/1038/104411/la-lista-de-jugadores-de-boca-que-no-continuaran-en-2027"
+  },
+  {
+   "numero": 9,
+   "nombre": "Milton Giménez",
+   "puesto": "DEL",
+   "contrato_hasta": "2027-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1996-08-12",
+   "clausura": {
+    "pj": 3,
+    "goles": 0
+   },
+   "sudamericana": null,
+   "edad": 30,
+   "ultimo_club_previo": "Banfield",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/1038/104411/la-lista-de-jugadores-de-boca-que-no-continuaran-en-2027",
+   "nota": "El Grafico: Boca buscara venderlo o prestarlo.",
+   "temporada_2026": {
+    "pj": 14,
+    "goles": 4
+   },
+   "apertura": {
+    "pj": 6,
+    "goles": 4
+   },
+   "copa_libertadores": {
+    "pj": 5,
+    "goles": 0
+   },
+   "copa_argentina": null
+  },
+  {
+   "numero": 11,
+   "nombre": "Ángel Romero",
+   "puesto": "DEL",
+   "contrato_hasta": "2026-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1992-07-04",
+   "clausura": {
+    "pj": 6,
+    "goles": 2
+   },
+   "sudamericana": {
+    "pj": 3,
+    "goles": 0
+   },
+   "edad": 34,
+   "ultimo_club_previo": "Corinthians",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "nota": "No sigue en 2027: queda libre.",
+   "temporada_2026": {
+    "pj": 23,
+    "goles": 3
+   },
+   "apertura": {
+    "pj": 9,
+    "goles": 1
+   },
+   "copa_libertadores": {
+    "pj": 3,
+    "goles": 0
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 13,
+   "nombre": "Enner Valencia",
+   "puesto": "DEL",
+   "contrato_hasta": "2027-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1989-11-04",
+   "clausura": {
+    "pj": 12,
+    "goles": 4
+   },
+   "sudamericana": {
+    "pj": 6,
+    "goles": 0
+   },
+   "edad": 37,
+   "ultimo_club_previo": "Pachuca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.elgrafico.com.ar/articulo/1038/101935/enner-valencia-ya-es-jugador-de-boca",
+   "temporada_2026": {
+    "pj": 21,
+    "goles": 7
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 3,
+    "goles": 3
+   }
+  },
+  {
+   "numero": 16,
+   "nombre": "Miguel Merentiel",
+   "puesto": "DEL",
+   "contrato_hasta": "2027-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1996-02-24",
+   "clausura": {
+    "pj": 17,
+    "goles": 6
+   },
+   "sudamericana": {
+    "pj": 9,
+    "goles": 5
+   },
+   "edad": 30,
+   "ultimo_club_previo": "Palmeiras",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 52,
+    "goles": 17
+   },
+   "apertura": {
+    "pj": 14,
+    "goles": 5
+   },
+   "copa_libertadores": {
+    "pj": 6,
+    "goles": 1
+   },
+   "copa_argentina": {
+    "pj": 6,
+    "goles": 0
+   }
+  },
+  {
+   "numero": 19,
+   "nombre": "Leonel Flores",
+   "puesto": "DEL",
+   "contrato_hasta": "2029-12-31",
+   "fuente_contrato": "https://442.perfil.com/noticias/futbol/operativo-blindaje-en-boca-la-dirigencia-avanza-para-renovar-y-mejorar-los-contratos-de-sus-joyas.phtml",
+   "fecha_nacimiento": "2007-02-06",
+   "clausura": {
+    "pj": 17,
+    "goles": 3
+   },
+   "sudamericana": {
+    "pj": 8,
+    "goles": 1
+   },
+   "edad": 19,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 30,
+    "goles": 5
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 5,
+    "goles": 1
+   }
+  },
+  {
+   "numero": 22,
+   "nombre": "Sebastián Villa",
+   "puesto": "DEL",
+   "contrato_hasta": "2030-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1996-05-19",
+   "clausura": {
+    "pj": 17,
+    "goles": 0
+   },
+   "sudamericana": {
+    "pj": 9,
+    "goles": 1
+   },
+   "edad": 30,
+   "ultimo_club_previo": "Independiente Rivadavia",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "segunda_fuente_contrato": "https://www.winsports.co/futbol-internacional/noticias/sebastian-villa-regresa-a-boca-juniors-y-firma-hasta-2030-445298",
+   "nota": "Win Sports dice hasta 2030, sin dia.",
+   "temporada_2026": {
+    "pj": 30,
+    "goles": 3
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": {
+    "pj": 4,
+    "goles": 2
+   }
+  },
+  {
+   "numero": 28,
+   "nombre": "Adam Bareiro",
+   "puesto": "DEL",
+   "contrato_hasta": "2028-12-31",
+   "fuente_contrato": "https://www.footballtransfers.com/en/teams/ar/boca-juniors",
+   "fecha_nacimiento": "1996-07-26",
+   "clausura": {
+    "pj": 3,
+    "goles": 0
+   },
+   "sudamericana": null,
+   "edad": 30,
+   "ultimo_club_previo": "Fortaleza",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "contrato_una_sola_fuente": true,
+   "temporada_2026": {
+    "pj": 18,
+    "goles": 7
+   },
+   "apertura": {
+    "pj": 10,
+    "goles": 3
+   },
+   "copa_libertadores": {
+    "pj": 3,
+    "goles": 1
+   },
+   "copa_argentina": {
+    "pj": 2,
+    "goles": 3
+   }
+  },
+  {
+   "numero": 44,
+   "nombre": "Rodrigo Bacidalupe",
+   "puesto": "DEL",
+   "contrato_hasta": null,
+   "fuente_contrato": null,
+   "fecha_nacimiento": "2007-07-22",
+   "clausura": {
+    "pj": 2,
+    "goles": 0
+   },
+   "sudamericana": null,
+   "edad": 19,
+   "ultimo_club_previo": "Inferiores de Boca",
+   "fuente_nacimiento": "https://en.wikipedia.org/wiki/2026_Club_Atl%C3%A9tico_Boca_Juniors_season",
+   "temporada_2026": {
+    "pj": 2,
+    "goles": 0
+   },
+   "apertura": null,
+   "copa_libertadores": null,
+   "copa_argentina": null
+  }
+ ],
+ "discrepancias": [
+  "442 da Apertura 22-8 y Clausura 24-15; Historia de Boca (Apertura 24-12 con el 2-3 de octavos) confirma 22-9 y, por diferencia con el 46-23 anual, 24-14.",
+  "Central Cordoba 11/09: ver nota del partido.",
+  "Debut de Arruabarrena: ver su nota.",
+  "Goles de Merentiel: resuelto, son 17 (Wikipedia quedo al 25/10).",
+  "Contratos de Battaglia y Pellegrino: ver plantel."
+ ],
+ "pendientes_por_leer": [
+  "https://tntsports.com.ar/ligaprofesional/boca-domina-ranking-partidos-jugados-lider-minutos-20261227-0006.html"
+ ],
+ "ubeda_2026": {
+  "pj": 24,
+  "g": 11,
+  "e": 7,
+  "p": 6,
+  "gf": 32,
+  "gc": 17,
+  "metodo": "PJ, G, E y P de Yoxeneize; goles calculados con la lista de partidos",
+  "fuentes": [
+   "https://yoxeneize.com/2026/12/09/2026-boca-numeros-ciclo-ubeda-llegada-arruabarrena-tres-titulos/",
+   "https://historiadeboca.com.ar/torneo-apertura-2026/2026/1030.html",
+   "https://historiadeboca.com.ar/copa-libertadores-2026/2026/114.html",
+   "https://historiadeboca.com.ar/copa-argentina-2026/2026/1504.html"
+  ]
+ },
+ "faltantes": [
+  "Altura y pie habil de todo el plantel",
+  "Asistencias del anio fuera de Lautaro Blanco",
+  "Promedio de publico al cierre del anio",
+  "Contratos de Satas, Rey Domenech, Bianco, Ruiz y Bacidalupe",
+  "Fecha de nacimiento de Bianco y Ruiz",
+  "Clubes previos completos: solo consta el ultimo"
+ ]
+}
