@@ -21,17 +21,17 @@ function ponerLetra(g){var h=document.documentElement;window.LETRA=g;h.style.fon
 letraDelSistema()</script>
 <link rel="preload" href="fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/camiseta.webp" as="image" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="css/base.css?v=d78490c2">
-<link rel="stylesheet" href="css/vivo.css?v=d78490c2">
-<link rel="stylesheet" href="css/inicio.css?v=d78490c2">
-<link rel="stylesheet" href="css/fixture.css?v=d78490c2">
-<link rel="stylesheet" href="css/noticias.css?v=d78490c2">
-<link rel="stylesheet" href="css/plantel.css?v=d78490c2">
-<link rel="stylesheet" href="css/club.css?v=d78490c2">
-<link rel="stylesheet" href="css/clubhoy.css?v=d78490c2">
-<link rel="stylesheet" href="css/bombonera.css?v=d78490c2">
-<link rel="stylesheet" href="css/juego.css?v=d78490c2">
-<link rel="stylesheet" href="css/buscar.css?v=d78490c2">
+<link rel="stylesheet" href="css/base.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/vivo.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/inicio.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/fixture.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/noticias.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/plantel.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/club.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/clubhoy.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/bombonera.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/juego.css?v=b07eb2cb">
+<link rel="stylesheet" href="css/buscar.css?v=b07eb2cb">
 <!--
   CÓMO SE ACTUALIZA LA APP (leer antes de tocar)
 
@@ -95,7 +95,7 @@ letraDelSistema()</script>
 -->
 <script>
 /* ===================== DATOS (esto es lo que se actualiza) ===================== */
-const ACTUALIZADO = "2026-12-28T08:40:00-03:00"; // día y hora de la última revisión (hora argentina)
+const ACTUALIZADO = "2026-12-29T08:42:00-03:00"; // día y hora de la última revisión (hora argentina)
 
 // d: día · c: torneo · n: fecha o instancia · r: rival · l: L local, V visitante, N neutral · utc y lugar: cuando se confirmen
 // opcionales: tv:["canal", "link"] · fijo:true (el día se corrigió a mano) · post:true (postergado sin fecha)
@@ -195,30 +195,30 @@ const JUGADOS = [
 // est + tono: "si" (firme), "casi" (en marcha), "no" (se cayó o está trabado), "" (neutro)
 // fir (opcional): qué tan firme es, de 1 a 4 (1 versión, 2 negociando, 3 casi cerrado, 4 confirmado). Si no está, la app lo deduce de est y tono.
 const NOTAS = [
+  {cat:"mercado", f:"28/12", est:"Cerca, sin firmar", tono:"casi", t:"Del Blanco puede ser el primer refuerzo",
+   x:"Boca avanza con el Estrasburgo de Francia para traer a préstamo, con opción de compra, al lateral izquierdo de 23 años. Los franceses ofrecían seis meses y Boca quiere dieciocho. Lo contó Fabrizio Romano.",
+   s:[["Primera Página","https://primerapagina.info/deportes/boca-acelera-por-mateo-del-blanco-y-arranca-la-pretemporada-sin-caras-nuevas_a6b32f14f5854ea63b163978f"],["Bolavip","https://bolavip.com/ar/boca/mateo-del-blanco-cerca-de-ser-el-primer-refuerzo-de-boca-los-detalles-de-la-negociacion"]]},
+  {cat:"mercado", f:"28/12", est:"Frenado", tono:"no", t:"Se enfrió lo de Tiago Palacios",
+   x:"Boca ofreció 4 millones de dólares y Estudiantes pide cerca de 5 más Milton Giménez, que Boca no quiere incluir. “Hoy el tema está muy frío”, dijo Alayes, de Estudiantes.",
+   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"]]},
+  {cat:"mercado", f:"28/12", est:"Faltan los papeles", tono:"casi", t:"Rey Domenech se va a la U de Chile, con Gago",
+   x:"Hay acuerdo por un préstamo de un año, con opción de compra de 2,5 millones de dólares por la mitad del pase. Falta intercambiar los documentos.",
+   s:[["RedGol","https://redgol.cl/udechile/el-acuerdo-con-derecho-a-vidriera-que-cerro-la-u-con-boca-juniors-por-camilo-rey-domenech"]]},
+  {cat:"mercado", f:"28/12", est:"Negociando", tono:"casi", t:"Blondel puede destrabar a Francisco Álvarez",
+   x:"Boca ofrece algo más de 3 millones de dólares por el defensor y Argentinos pide cerca de 6. Argentinos quiere a Blondel a préstamo, y sumarlo podría acercar las partes. Todavía no hay acuerdo.",
+   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"]]},
+  {cat:"equipo", f:"28/12", est:"Color", tono:"", t:"La Roca se hizo de Boca",
+   x:"A Dwayne Johnson le regalaron la camiseta en una entrevista por su nueva película. “Ahora soy de Boca. Este es mi equipo”, dijo.",
+   s:[["Diario Popular","https://www.diariopopular.com.ar/futbol/la-roca-recibio-una-camiseta-boca-y-su-reaccion-se-volvio-viral-las-redes-n936062"]]},
+  {cat:"equipo", f:"28/12", est:"Confirmado", tono:"si", t:"Atenas suma cinco refuerzos para jugar con Boca",
+   x:"Llegaron Galván, Montejano, Martínez, Tello y Gigena. El partido por la Copa Argentina está previsto para el 20 de enero, sin sede confirmada: suenan San Luis y Salta.",
+   s:[["A24","https://www.a24.com/deportes/atencion-boca-su-rival-la-copa-argentina-anuncio-cinco-refuerzos-n1630102"],["Minuto Uno","https://www.minutouno.com/deportes/la-confesion-del-tecnico-atenas-rio-cuarto-que-enfrentara-boca-la-copa-argentina-n6359144"]]},
   {cat:"mercado", f:"27/12", est:"Se espera otra oferta", tono:"casi", t:"Merentiel vale 8 millones y Tigres volvería a la carga",
    x:"Boca rechazó 4 millones de dólares de Tigres de México por el 70% del pase; el otro 30% es de Palmeiras. Quiere 8 limpios. Se habla de una segunda oferta, todavía sin confirmar. Tiene contrato hasta diciembre de 2027.",
    s:[["Mejor Informado","https://www.mejorinformado.com/deportes/tigres-insiste-merentiel-boca-espera-nueva-oferta-cuanto-pide-delantero_1798408514"],["El Liberal","https://www.elliberal.com.ar/nota/102332/2026/12/el-precio-que-boca-le-puso-a-merentiel-para-dejarlo-ir-en-este-mercado-de-pases"]]},
-  {cat:"mercado", f:"27/12", est:"Negociando", tono:"casi", t:"Por Francisco Álvarez, Argentinos pide jugadores",
-   x:"Boca ofreció algo más de 3 millones de dólares. Argentinos aceptaría menos plata si le suman el pase de Saralegui y los préstamos de Figal y Blondel. Todavía no hay ningún refuerzo cerrado.",
-   s:[["San Juan 8","https://www.sanjuan8.com/ovacion/por-que-boca-todavia-no-cerro-ningun-refuerzo-el-uno-x-uno-las-negociaciones-n1629856"],["El Liberal","https://www.elliberal.com.ar/nota/102465/2026/12/boca-busca-cuatro-refuerzos--quienes-estan-cerca-y-cual-es-la-negociacion-mas-dificil"]]},
-  {cat:"mercado", f:"27/12", est:"Confirmado", tono:"si", t:"Ruiz y Giampaoli se van a préstamo",
-   x:"Joaquín Ruiz, extremo de 20 años, va a Godoy Cruz sin opción de compra y vuelve en diciembre de 2027. El defensor Renzo Giampaoli va a Platense, con opción de compra. Es su quinto préstamo seguido.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/"]]},
-  {cat:"equipo", f:"27/12", est:"Falta el anuncio", tono:"casi", t:"Palmeiras se refuerza para la Recopa",
-   x:"Tiene cerrado a Lucas Barbosa, atacante de 25 años del Bragantino, por unos 7,5 millones de dólares. La ida con Boca es el 18 de febrero a las 21:30 en la Bombonera.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/28/la-nueva-estrella-que-compro-palmeiras-para-reforzar-su-ataque-de-cara-a-la-recopa-sudamericana-ante-boca-juniors/"]]},
   {cat:"equipo", f:"26/12", est:"Se sabe el 31", tono:"", t:"Paredes pelea con Messi el Rey de América",
    x:"Son cuatro finalistas, con José Manuel López y Gustavo Gómez. Arruabarrena compite con Scaloni por el premio al mejor técnico. El diario El País de Uruguay anuncia los ganadores el 31 de diciembre.",
    s:[["Cholila Online","https://cholilaonline.ar/2026/12/rey-de-america.html"]]},
-  {cat:"mercado", f:"26/12", est:"Falta firmar", tono:"casi", t:"Marchesín arregló con Estudiantes",
-   x:"Según trascendió, firmaría hasta diciembre de 2028. Queda libre de Boca el 31 y lo tendría enfrente enseguida: Estudiantes es el rival de la primera fecha, el 24 de enero.",
-   s:[["La Gaceta","https://www.lagaceta.com.ar/nota/1168351/deportes/marchesin-deja-boca-lo-enfrentaria-primera-fecha-apertura-estudiantes.html"]]},
-  {cat:"mercado", f:"26/12", est:"Lejos en la plata", tono:"casi", t:"Tiago Palacios: Boca ofrece 4 millones y nada más",
-   x:"La oferta sería solo en dólares, sin jugadores. Estudiantes quiere plata más Milton Giménez, y Boca por ahora no acepta.",
-   s:[["Planeta Boca Juniors","https://planetabj.com/noticias/boca-hoy-los-cambios-de-dorsales-que-se-vienen-riquelme-va-por-tiago-palacios-y-en-que-quedo-lo-de-francisco-alvarez-akKnL4Q4q3cH/"]]},
-  {cat:"mercado", f:"25/12", est:"Negociando", tono:"casi", t:"Mateo Del Blanco, el lateral que quiere volver",
-   x:"Tiene 23 años, juega por la izquierda en el Racing de Estrasburgo y salió de Unión. Boca lo quiere a préstamo y él ve con buenos ojos venir, pero falta el acuerdo con los franceses, que en principio preferirían cederlo en Europa.",
-   s:[["MDZ","https://www.mdzol.com/deportes/2026/12/25/boca-avanza-fuerte-por-un-refuerzo-de-una-liga-top-de-europa-ya-tiene-el-si-del-jugador-2004635.html"],["Uno Santa Fe","https://www.unosantafe.com.ar/ovacion/boca-avanza-paso-firme-sumar-mateo-del-blanco-n10299568.html"]]},
   {cat:"equipo", f:"25/12", est:"Confirmado", tono:"si", t:"El plantel vuelve a entrenar el 2 de enero",
    x:"Todavía no hay amistosos confirmados. Desde Uruguay cuentan que Nacional y Boca avanzan para jugar una copa, sin fecha.",
    s:[["442","https://442.perfil.com/noticias/futbol/como-se-arman-los-cinco-grandes-para-2027-entrenadores-refuerzos-y-salidas-en-el-mercado-de-pases.phtml"],["la diaria","https://ladiaria.com.uy/deporte/articulo/2026/12/penarol-river-y-nacional-boca-cruce-de-campeones-del-rio-de-la-plata-para-abrir-el-2027/"]]},
@@ -234,27 +234,25 @@ const NOTAS = [
 ];
 
 const MF = {
+  in9:["Infobae, 28/12","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"],
+  ppg:["Primera Página, 28/12","https://primerapagina.info/deportes/boca-acelera-por-mateo-del-blanco-y-arranca-la-pretemporada-sin-caras-nuevas_a6b32f14f5854ea63b163978f"],
+  red:["RedGol, 28/12","https://redgol.cl/udechile/el-acuerdo-con-derecho-a-vidriera-que-cerro-la-u-con-boca-juniors-por-camilo-rey-domenech"],
+  sya:["Planeta Boca Juniors, 28/12","https://planetabj.com/noticias/saralegui-y-alarcon-no-seguiran-en-boca-los-destinos-para-cada-uno-a5SFJ8b86Ypi/"],
   inf:["Infobae, 27/12","https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/"],
   sj8:["San Juan 8, 27/12","https://www.sanjuan8.com/ovacion/por-que-boca-todavia-no-cerro-ningun-refuerzo-el-uno-x-uno-las-negociaciones-n1629856"],
-  nar:["Noticias Argentinas, 27/12","https://noticiasargentinas.com/deportes/argentinos-juniors-oferto-para-adquirir-a-lucas-blondel_a6b31cd15030377e86abd4c56"],
   mej:["Mejor Informado, 27/12","https://www.mejorinformado.com/deportes/tigres-insiste-merentiel-boca-espera-nueva-oferta-cuanto-pide-delantero_1798408514"],
-  pbh:["Planeta Boca Juniors, 26/12","https://planetabj.com/noticias/boca-hoy-los-cambios-de-dorsales-que-se-vienen-riquelme-va-por-tiago-palacios-y-en-que-quedo-lo-de-francisco-alvarez-akKnL4Q4q3cH/"],
   gac:["La Gaceta, 24/12","https://www.lagaceta.com.ar/nota/1168351/deportes/marchesin-deja-boca-lo-enfrentaria-primera-fecha-apertura-estudiantes.html"],
   ole:["Olé en Noticias de Bariloche, 25/12","https://www.noticiasdebariloche.com.ar/el-mapa-del-mercado-de-pases-de-boca-refuerzos-cerca-renovaciones-y-salidas-confirmadas/"],
-  uno:["Uno Santa Fe, 25/12","https://www.unosantafe.com.ar/ovacion/boca-avanza-paso-firme-sumar-mateo-del-blanco-n10299568.html"],
   rot:["442, 23/12","https://442.perfil.com/noticias/futbol/carlos-rotondi-el-jugador-de-cruz-azul-que-busca-boca-su-trayectoria-y-caracteristicas.phtml"],
   pbj:["Planeta Boca Juniors, 24/12","https://planetabj.com/noticias/avanzadas-las-salidas-de-marchesin-y-angel-romero-los-clubes-a-los-que-iran-aN9dq8Y5ImQ9/"],
-  coo:["Cooperativa, 23/12","https://www.cooperativa.cl/noticias/deportes/futbol/universidad-de-chile/la-u-entro-en-tierra-derecha-para-sumar-a-rey-domenech-regalon-de-gago/2026-12-23/150533.html"],
-  lib:["El Liberal, 22/12","https://www.elliberal.com.ar/nota/101876/2026/12/boca-dejo-en-stand-by-el-tema-de-los-refuerzos"],
-  tuc:["Tucumán Digital, 23/12","https://tucumandigital.com.ar/2026/12/23/boca-negocia-por-francisco-alvarez-y-tiago-palacios-y-prepara-la-salida-de-williams-alarcon/"],
-  yox:["Yoxeneize, 23/12","https://yoxeneize.com/2026/12/23/pincha-abrio-puerta-riquelme-prepara-negociacion-palacios/"]
+  tuc:["Tucumán Digital, 23/12","https://tucumandigital.com.ar/2026/12/23/boca-negocia-por-francisco-alvarez-y-tiago-palacios-y-prepara-la-salida-de-williams-alarcon/"]
 };
 // camiseta: si el jugador está en el plantel, su número (le pone el cartelito en Plantel)
 const MERCADO = {
   llegan: [
-    {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Tire y afloje", tono:"casi", x:"Boca ofrece US$ 4 millones, sin jugadores. Estudiantes quiere además a Milton Giménez.", s:"pbh"},
-    {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Boca ofrece US$ 3 millones y algo más. Argentinos quiere también a Saralegui, Figal y Blondel.", s:"sj8"},
-    {j:"Mateo Del Blanco", de:"Lateral izquierdo, Estrasburgo", est:"Negociando", tono:"casi", x:"Boca lo quiere a préstamo. Falta el sí del club francés.", s:"uno"},
+    {j:"Mateo Del Blanco", de:"Lateral izquierdo, Estrasburgo", est:"Cerca", tono:"casi", x:"A préstamo con opción de compra. Discuten si por seis meses o por dieciocho.", s:"ppg"},
+    {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Frenado", tono:"no", x:"Boca ofreció US$ 4 millones. Estudiantes pide cerca de US$ 5 millones y a Milton Giménez.", s:"in9"},
+    {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Boca ofrece US$ 3 millones y algo más. Argentinos pide US$ 6 millones. Blondel podría entrar en el arreglo.", s:"in9"},
     {j:"Carlos Rotondi", de:"Extremo izquierdo, Cruz Azul", est:"Alternativa", tono:"", x:"Sería el plan B si no sale Palacios. Sin oferta; la cláusula rondaría los US$ 11 millones.", s:"rot"},
     {j:"Matías Galarza", de:"Mediocampista, Talleres", est:"Trabado", tono:"no", x:"Sigue el conflicto por la deuda de Pavón. Podría quedar para el mercado de junio.", s:"sj8"}
   ],
@@ -265,10 +263,11 @@ const MERCADO = {
     {j:"Maximiliano Zalazar", de:"Vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Atlético Tucumán hasta diciembre de 2027, con opción de compra.", s:"inf"},
     {j:"Joaquín Ruiz", de:"Extremo", est:"Confirmado", tono:"no", x:"A préstamo a Godoy Cruz hasta diciembre de 2027, sin opción de compra.", s:"inf"},
     {j:"Renzo Giampaoli", de:"Defensor, vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Platense, con opción de compra.", s:"inf"},
-    {j:"Lucas Blondel", de:"Lateral derecho, vuelve de un préstamo", est:"Tiene oferta", tono:"casi", x:"Argentinos lo pide a préstamo por un año con opción de compra. También lo siguen Independiente y Estudiantes.", s:"nar"},
-    {j:"Camilo Rey Domenech", de:"Mediocampista", camiseta:23, est:"Encaminado", tono:"casi", x:"A préstamo a Universidad de Chile, que dirige Gago.", s:"coo"},
-    {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Puede irse", tono:"casi", x:"No lo tienen en cuenta para 2027. Estudiantes lo quiere como parte de pago por Palacios.", s:"yox"},
-    {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Tiene oferta", tono:"casi", x:"Lo piden a préstamo desde México. Sin acuerdo.", s:"tuc"},
+    {j:"Lucas Blondel", de:"Lateral derecho, vuelve de un préstamo", est:"Tiene oferta", tono:"casi", x:"Argentinos lo pide a préstamo por un año con opción de compra. También lo siguen Independiente y Estudiantes.", s:"in9"},
+    {j:"Jabes Saralegui", de:"Mediocampista, vuelve de un préstamo", est:"Cerca de irse", tono:"casi", x:"Podría seguir a préstamo en Tigre.", s:"sya"},
+    {j:"Camilo Rey Domenech", de:"Mediocampista", camiseta:23, est:"Falta firmar", tono:"casi", x:"Acordado un año a préstamo en Universidad de Chile, con opción de compra por la mitad del pase.", s:"red"},
+    {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Puede irse", tono:"casi", x:"No lo tienen en cuenta para 2027. Lo siguen Lanús e Independiente.", s:"in9"},
+    {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Cerca de irse", tono:"casi", x:"Lo quiere Necaxa, de México. Sin acuerdo todavía.", s:"sya"},
     {j:"Carlos Palacios", de:"Mediocampista", camiseta:7, est:"Puede irse", tono:"casi", x:"El club escucha ofertas. Lo busca Colo Colo.", s:"ole"},
     {j:"Nicolás Figal", de:"Defensor", camiseta:4, est:"Puede irse", tono:"casi", x:"El club lo dejaría ir, pero no tiene ofertas.", s:"tuc"},
     {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Tiene precio", tono:"casi", x:"Boca rechazó unos US$ 4 millones de Tigres y pide 8 limpios.", s:"mej"}
@@ -350,15 +349,15 @@ const CLUB_HOY = {
 };
 /* =================== FIN DE DATOS =================== */
 </script>
-<script defer src="datos/partidos.js?v=d78490c2"></script>
-<script defer src="js/camiseta.js?v=d78490c2"></script>
-<script defer src="js/base.js?v=d78490c2"></script>
-<script defer src="js/vivo.js?v=d78490c2"></script>
-<script defer src="js/inicio.js?v=d78490c2"></script>
-<script defer src="js/fixture.js?v=d78490c2"></script>
-<script defer src="js/noticias.js?v=d78490c2"></script>
-<script defer src="js/plantel.js?v=d78490c2"></script>
-<script defer src="js/buscar.js?v=d78490c2"></script>
+<script defer src="datos/partidos.js?v=b07eb2cb"></script>
+<script defer src="js/camiseta.js?v=b07eb2cb"></script>
+<script defer src="js/base.js?v=b07eb2cb"></script>
+<script defer src="js/vivo.js?v=b07eb2cb"></script>
+<script defer src="js/inicio.js?v=b07eb2cb"></script>
+<script defer src="js/fixture.js?v=b07eb2cb"></script>
+<script defer src="js/noticias.js?v=b07eb2cb"></script>
+<script defer src="js/plantel.js?v=b07eb2cb"></script>
+<script defer src="js/buscar.js?v=b07eb2cb"></script>
 </head>
 <body>
 <div id="app">

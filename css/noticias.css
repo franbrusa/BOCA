@@ -8,6 +8,7 @@
 /* Principal */
 .not-tapa{display:grid;grid-template-columns:minmax(0,1fr) clamp(140px,40vw,260px);gap:14px;padding:6px 0 30px;border-top:4px solid var(--oro)}
 .not-tapa button:not(.boton){padding:0;border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer;text-wrap:balance}
+.not-tapa h2 button:not(.boton){min-height:44px}
 .not-tapa h2{align-self:center;font-size:clamp(1.75rem,8.2vw,3rem);line-height:.98;font-weight:850}
 .not-tapa-txt > :not(h2),.sola .not-tapa-txt > *{grid-column:1/-1}.sola h2{font-size:clamp(2.125rem,9.4vw,3rem)}
 .not-tapa-cami{display:block;grid-area:1/2;align-self:center;margin-right:-8px}

@@ -2,7 +2,7 @@
 // Todo lo demás sale al instante de lo guardado: su versión va en la dirección (?v=..., la pone herramientas/version.js), así que nunca queda viejo ni mezclado.
 // Al instalarse guarda la app entera, así abre sin conexión desde la primera vez. Solo las copas que giran (img/copas/*-giro.webp)
 // se guardan recién al verlas, porque pesan. Si se agrega un archivo, sumarlo en APP: herramientas/probar.js avisa si falta alguno.
-const V = "d78490c2"; // la pone herramientas/version.js
+const V = "b07eb2cb"; // la pone herramientas/version.js
 const C = "boca-app-" + V, FOTOS = "boca-fotos-1";
 const SECCIONES = ["inicio", "fixture", "noticias", "plantel", "club", "clubhoy", "bombonera", "juego", "buscar"];
 const APP = ["./", "manifest.webmanifest", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "fuentes/archivo.woff2", "img/escudo.webp", "img/iconos.svg", "img/bombonera.webp",
