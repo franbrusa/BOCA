@@ -95,7 +95,7 @@ letraDelSistema()</script>
 -->
 <script>
 /* ===================== DATOS (esto es lo que se actualiza) ===================== */
-const ACTUALIZADO = "2026-12-29T08:42:00-03:00"; // día y hora de la última revisión (hora argentina)
+const ACTUALIZADO = "2026-12-30T08:43:00-03:00"; // día y hora de la última revisión (hora argentina)
 
 // d: día · c: torneo · n: fecha o instancia · r: rival · l: L local, V visitante, N neutral · utc y lugar: cuando se confirmen
 // opcionales: tv:["canal", "link"] · fijo:true (el día se corrigió a mano) · post:true (postergado sin fecha)
@@ -138,6 +138,7 @@ const CLASICOS = ["River","Racing","Independiente","San Lorenzo"];
 
 // Lo que todavía no se sabe del fixture: [de qué, texto]
 const FALTA_DEFINIR = [
+  ["Copa con Nacional", "Ida en Uruguay y vuelta en Argentina, en cancha neutral. Falta la fecha, las sedes y el anuncio oficial. [ESPN](https://www.espn.com.co/futbol/argentina/nota/_/id/17685256/boca-vs-nacional-torneo-internacional-2027-argentina-uruguay) y [Olé en qpasó](https://qpaso.ar/noticias/ole/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html), 29/12."],
   ["Horarios", "Solo la Recopa Sudamericana con Palmeiras tiene hora. Las fechas del torneo son las del sorteo y el día puede moverse."],
   ["Libertadores", "Los grupos se sortean el 17 de marzo y Boca es cabeza de serie. [Yoxeneize](https://yoxeneize.com/2026/12/18/cuando-sortea-fase-grupos-libertadores-espera-boca/), 18/12. Empieza el 6 o el 7 de abril, según [ESPN](https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17643590/libertadores-2027-bombos-para-sorteo-fase-grupos) o [La Número 12](https://lanumero12.com.ar/boca-libertadores-2027-calendario-rivales/)."],
   ["Triangular", "La Recopa de Campeones con Central y Estudiantes se sacó de enero y no tiene fecha nueva. [Guía en La Pampa](https://guiaenlapampa.com.ar/nota/el-triangular-entre-boca-central-y-estudiantes-se-aplazo-y-sin-fecha-ya-no-sera-en-enero), 11/12."],
@@ -195,15 +196,24 @@ const JUGADOS = [
 // est + tono: "si" (firme), "casi" (en marcha), "no" (se cayó o está trabado), "" (neutro)
 // fir (opcional): qué tan firme es, de 1 a 4 (1 versión, 2 negociando, 3 casi cerrado, 4 confirmado). Si no está, la app lo deduce de est y tono.
 const NOTAS = [
+  {cat:"equipo", f:"29/12", est:"Falta el anuncio oficial", tono:"casi", t:"Otra copa en 2027: Boca contra Nacional",
+   x:"La acordaron la AFA y la asociación uruguaya, a ida y vuelta: primero en Uruguay y después en Argentina, siempre en cancha neutral. Todavía no tiene nombre, fecha ni sedes. Según Olé, no será en las primeras semanas del año y valdrá como título oficial.",
+   s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html"],["ESPN","https://www.espn.com.co/futbol/argentina/nota/_/id/17685256/boca-vs-nacional-torneo-internacional-2027-argentina-uruguay"]]},
+  {cat:"mercado", f:"29/12", est:"Se espera otra oferta", tono:"casi", t:"Tigres tienta a Merentiel con un sueldo mucho mayor",
+   x:"Boca ya rechazó 4 millones de dólares y espera cerca de 8. Los mexicanos preparan otra propuesta. Tiene contrato hasta diciembre de 2027 y el club todavía no le ofreció renovar.",
+   s:[["TyC Sports, en qpasó","https://qpaso.ar/noticias/tycsports/boca-juniors/tigres-presiona-a-boca-le-ofrecio-un-elevado-contrato-a-miguel-merentiel-id776690.html"]]},
+  {cat:"mercado", f:"29/12", est:"Frenado", tono:"no", t:"Atlético Mineiro también quiere a Tiago Palacios",
+   x:"Todavía no hizo una oferta formal. Estudiantes rechazó los 4 millones de dólares de Boca: pide unos 5 y a Milton Giménez. Además espera una propuesta de Turquía.",
+   s:[["Noticias Argentinas, en Noticias 24","https://www.noticias24.com.ar/2026/12/29/un-grande-de-brasil-compite-con-boca-por-tiago-palacios/"]]},
+  {cat:"mercado", f:"29/12", est:"En marcha", tono:"si", t:"Boca limpia el plantel: siete ya tienen destino",
+   x:"Ruiz firmó con Godoy Cruz. Rey Domenech va a la U de Chile, Giampaoli a Platense, Zalazar a Atlético Tucumán, Simoni a Barracas Central, Gonzalo Morales a Central Córdoba y Gabriel Aranda a Tristán Suárez.",
+   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/"]]},
+  {cat:"equipo", f:"29/12", est:"Confirmado", tono:"si", t:"Vuelven el 2 de enero, y Satas se queda",
+   x:"El defensor de 18 años tuvo sondeos para salir a préstamo, pero el club decidió que siga en Primera. A la pretemporada también van cinco juveniles: Moroni, Franco Pérez, Astrada, Mateo Sánchez y Ferreira.",
+   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/la-importante-decision-que-tomo-boca-con-una-de-sus-maximas-promesas-que-jugo-apenas-90-minutos-en-primera/"]]},
   {cat:"mercado", f:"28/12", est:"Cerca, sin firmar", tono:"casi", t:"Del Blanco puede ser el primer refuerzo",
    x:"Boca avanza con el Estrasburgo de Francia para traer a préstamo, con opción de compra, al lateral izquierdo de 23 años. Los franceses ofrecían seis meses y Boca quiere dieciocho. Lo contó Fabrizio Romano.",
    s:[["Primera Página","https://primerapagina.info/deportes/boca-acelera-por-mateo-del-blanco-y-arranca-la-pretemporada-sin-caras-nuevas_a6b32f14f5854ea63b163978f"],["Bolavip","https://bolavip.com/ar/boca/mateo-del-blanco-cerca-de-ser-el-primer-refuerzo-de-boca-los-detalles-de-la-negociacion"]]},
-  {cat:"mercado", f:"28/12", est:"Frenado", tono:"no", t:"Se enfrió lo de Tiago Palacios",
-   x:"Boca ofreció 4 millones de dólares y Estudiantes pide cerca de 5 más Milton Giménez, que Boca no quiere incluir. “Hoy el tema está muy frío”, dijo Alayes, de Estudiantes.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"]]},
-  {cat:"mercado", f:"28/12", est:"Faltan los papeles", tono:"casi", t:"Rey Domenech se va a la U de Chile, con Gago",
-   x:"Hay acuerdo por un préstamo de un año, con opción de compra de 2,5 millones de dólares por la mitad del pase. Falta intercambiar los documentos.",
-   s:[["RedGol","https://redgol.cl/udechile/el-acuerdo-con-derecho-a-vidriera-que-cerro-la-u-con-boca-juniors-por-camilo-rey-domenech"]]},
   {cat:"mercado", f:"28/12", est:"Negociando", tono:"casi", t:"Blondel puede destrabar a Francisco Álvarez",
    x:"Boca ofrece algo más de 3 millones de dólares por el defensor y Argentinos pide cerca de 6. Argentinos quiere a Blondel a préstamo, y sumarlo podría acercar las partes. Todavía no hay acuerdo.",
    s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"]]},
@@ -213,18 +223,9 @@ const NOTAS = [
   {cat:"equipo", f:"28/12", est:"Confirmado", tono:"si", t:"Atenas suma cinco refuerzos para jugar con Boca",
    x:"Llegaron Galván, Montejano, Martínez, Tello y Gigena. El partido por la Copa Argentina está previsto para el 20 de enero, sin sede confirmada: suenan San Luis y Salta.",
    s:[["A24","https://www.a24.com/deportes/atencion-boca-su-rival-la-copa-argentina-anuncio-cinco-refuerzos-n1630102"],["Minuto Uno","https://www.minutouno.com/deportes/la-confesion-del-tecnico-atenas-rio-cuarto-que-enfrentara-boca-la-copa-argentina-n6359144"]]},
-  {cat:"mercado", f:"27/12", est:"Se espera otra oferta", tono:"casi", t:"Merentiel vale 8 millones y Tigres volvería a la carga",
-   x:"Boca rechazó 4 millones de dólares de Tigres de México por el 70% del pase; el otro 30% es de Palmeiras. Quiere 8 limpios. Se habla de una segunda oferta, todavía sin confirmar. Tiene contrato hasta diciembre de 2027.",
-   s:[["Mejor Informado","https://www.mejorinformado.com/deportes/tigres-insiste-merentiel-boca-espera-nueva-oferta-cuanto-pide-delantero_1798408514"],["El Liberal","https://www.elliberal.com.ar/nota/102332/2026/12/el-precio-que-boca-le-puso-a-merentiel-para-dejarlo-ir-en-este-mercado-de-pases"]]},
   {cat:"equipo", f:"26/12", est:"Se sabe el 31", tono:"", t:"Paredes pelea con Messi el Rey de América",
    x:"Son cuatro finalistas, con José Manuel López y Gustavo Gómez. Arruabarrena compite con Scaloni por el premio al mejor técnico. El diario El País de Uruguay anuncia los ganadores el 31 de diciembre.",
    s:[["Cholila Online","https://cholilaonline.ar/2026/12/rey-de-america.html"]]},
-  {cat:"equipo", f:"25/12", est:"Confirmado", tono:"si", t:"El plantel vuelve a entrenar el 2 de enero",
-   x:"Todavía no hay amistosos confirmados. Desde Uruguay cuentan que Nacional y Boca avanzan para jugar una copa, sin fecha.",
-   s:[["442","https://442.perfil.com/noticias/futbol/como-se-arman-los-cinco-grandes-para-2027-entrenadores-refuerzos-y-salidas-en-el-mercado-de-pases.phtml"],["la diaria","https://ladiaria.com.uy/deporte/articulo/2026/12/penarol-river-y-nacional-boca-cruce-de-campeones-del-rio-de-la-plata-para-abrir-el-2027/"]]},
-  {cat:"club", f:"24/12", est:"Confirmado", tono:"si", t:"Las copas le dejaron 16,28 millones de dólares",
-   x:"Son los premios de la Conmebol en 2026; 13,35 millones vienen de la Sudamericana. Para 2027 ya tiene asegurados 3 millones por jugar la Libertadores y 1 por la Recopa, con 2 más si le gana a Palmeiras.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/24/la-conmebol-dio-a-conocer-la-impactante-suma-de-dinero-que-obtuvo-boca-juniors-por-ganar-la-copa-sudamericana/"]]},
   {cat:"club", f:"22/12", est:"Obras en 2027", tono:"", t:"La Bombonera: primero los baños y las pantallas",
    x:"La primera etapa cuesta unos 19.600 millones de pesos, casi 12 millones de dólares, y se haría en el primer semestre. Incluye pasar de 35 a 105 baños en la Norte baja. El estadio para 80.000 todavía no tiene permisos completos ni fecha.",
    s:[["NewsDigitales","https://www.newsdigitales.com/deportes/353137-ampliacion-de-la-bombonera-por-que-boca-demoro-el-anuncio-y-que-pasara-en-2027/"]]},
@@ -234,13 +235,15 @@ const NOTAS = [
 ];
 
 const MF = {
+  sal:["Infobae, 29/12","https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/"],
+  tys:["TyC Sports en qpasó, 29/12","https://qpaso.ar/noticias/tycsports/boca-juniors/tigres-presiona-a-boca-le-ofrecio-un-elevado-contrato-a-miguel-merentiel-id776690.html"],
+  n24:["Noticias Argentinas en Noticias 24, 29/12","https://www.noticias24.com.ar/2026/12/29/un-grande-de-brasil-compite-con-boca-por-tiago-palacios/"],
   in9:["Infobae, 28/12","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"],
   ppg:["Primera Página, 28/12","https://primerapagina.info/deportes/boca-acelera-por-mateo-del-blanco-y-arranca-la-pretemporada-sin-caras-nuevas_a6b32f14f5854ea63b163978f"],
   red:["RedGol, 28/12","https://redgol.cl/udechile/el-acuerdo-con-derecho-a-vidriera-que-cerro-la-u-con-boca-juniors-por-camilo-rey-domenech"],
   sya:["Planeta Boca Juniors, 28/12","https://planetabj.com/noticias/saralegui-y-alarcon-no-seguiran-en-boca-los-destinos-para-cada-uno-a5SFJ8b86Ypi/"],
   inf:["Infobae, 27/12","https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/"],
   sj8:["San Juan 8, 27/12","https://www.sanjuan8.com/ovacion/por-que-boca-todavia-no-cerro-ningun-refuerzo-el-uno-x-uno-las-negociaciones-n1629856"],
-  mej:["Mejor Informado, 27/12","https://www.mejorinformado.com/deportes/tigres-insiste-merentiel-boca-espera-nueva-oferta-cuanto-pide-delantero_1798408514"],
   gac:["La Gaceta, 24/12","https://www.lagaceta.com.ar/nota/1168351/deportes/marchesin-deja-boca-lo-enfrentaria-primera-fecha-apertura-estudiantes.html"],
   ole:["Olé en Noticias de Bariloche, 25/12","https://www.noticiasdebariloche.com.ar/el-mapa-del-mercado-de-pases-de-boca-refuerzos-cerca-renovaciones-y-salidas-confirmadas/"],
   rot:["442, 23/12","https://442.perfil.com/noticias/futbol/carlos-rotondi-el-jugador-de-cruz-azul-que-busca-boca-su-trayectoria-y-caracteristicas.phtml"],
@@ -251,7 +254,7 @@ const MF = {
 const MERCADO = {
   llegan: [
     {j:"Mateo Del Blanco", de:"Lateral izquierdo, Estrasburgo", est:"Cerca", tono:"casi", x:"A préstamo con opción de compra. Discuten si por seis meses o por dieciocho.", s:"ppg"},
-    {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Frenado", tono:"no", x:"Boca ofreció US$ 4 millones. Estudiantes pide cerca de US$ 5 millones y a Milton Giménez.", s:"in9"},
+    {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Frenado", tono:"no", x:"Boca ofreció US$ 4 millones. Estudiantes pide cerca de US$ 5 millones y a Milton Giménez. Lo sigue Atlético Mineiro.", s:"n24"},
     {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Boca ofrece US$ 3 millones y algo más. Argentinos pide US$ 6 millones. Blondel podría entrar en el arreglo.", s:"in9"},
     {j:"Carlos Rotondi", de:"Extremo izquierdo, Cruz Azul", est:"Alternativa", tono:"", x:"Sería el plan B si no sale Palacios. Sin oferta; la cláusula rondaría los US$ 11 millones.", s:"rot"},
     {j:"Matías Galarza", de:"Mediocampista, Talleres", est:"Trabado", tono:"no", x:"Sigue el conflicto por la deuda de Pavón. Podría quedar para el mercado de junio.", s:"sj8"}
@@ -263,14 +266,15 @@ const MERCADO = {
     {j:"Maximiliano Zalazar", de:"Vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Atlético Tucumán hasta diciembre de 2027, con opción de compra.", s:"inf"},
     {j:"Joaquín Ruiz", de:"Extremo", est:"Confirmado", tono:"no", x:"A préstamo a Godoy Cruz hasta diciembre de 2027, sin opción de compra.", s:"inf"},
     {j:"Renzo Giampaoli", de:"Defensor, vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Platense, con opción de compra.", s:"inf"},
-    {j:"Lucas Blondel", de:"Lateral derecho, vuelve de un préstamo", est:"Tiene oferta", tono:"casi", x:"Argentinos lo pide a préstamo por un año con opción de compra. También lo siguen Independiente y Estudiantes.", s:"in9"},
+    {j:"Lucas Blondel", de:"Lateral derecho, vuelve de un préstamo", est:"Tiene oferta", tono:"casi", x:"Lo quieren Argentinos y Huracán. Podría entrar en el arreglo por Francisco Álvarez.", s:"sal"},
+    {j:"Brian Aguirre", de:"Vuelve de un préstamo", est:"Tiene interesados", tono:"casi", x:"Lo pretende Platense.", s:"sal"},
     {j:"Jabes Saralegui", de:"Mediocampista, vuelve de un préstamo", est:"Cerca de irse", tono:"casi", x:"Podría seguir a préstamo en Tigre.", s:"sya"},
     {j:"Camilo Rey Domenech", de:"Mediocampista", camiseta:23, est:"Falta firmar", tono:"casi", x:"Acordado un año a préstamo en Universidad de Chile, con opción de compra por la mitad del pase.", s:"red"},
     {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Puede irse", tono:"casi", x:"No lo tienen en cuenta para 2027. Lo siguen Lanús e Independiente.", s:"in9"},
     {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Cerca de irse", tono:"casi", x:"Lo quiere Necaxa, de México. Sin acuerdo todavía.", s:"sya"},
     {j:"Carlos Palacios", de:"Mediocampista", camiseta:7, est:"Puede irse", tono:"casi", x:"El club escucha ofertas. Lo busca Colo Colo.", s:"ole"},
     {j:"Nicolás Figal", de:"Defensor", camiseta:4, est:"Puede irse", tono:"casi", x:"El club lo dejaría ir, pero no tiene ofertas.", s:"tuc"},
-    {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Tiene precio", tono:"casi", x:"Boca rechazó unos US$ 4 millones de Tigres y pide 8 limpios.", s:"mej"}
+    {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Lo tientan", tono:"casi", x:"Boca rechazó unos US$ 4 millones de Tigres y espera cerca de 8. Los mexicanos le ofrecen un sueldo mucho mayor.", s:"tys"}
   ]
 };
 
