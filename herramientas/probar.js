@@ -1,9 +1,11 @@
 // Recorre toda la app como un usuario y dice OK o qué falla. Uso: node herramientas/probar.js [datos|rapido] [fotos=/carpeta]
 //   datos: solo revisa lo escrito en index.html, en un segundo y sin Playwright. rapido: eso y la app en celu claro y compu oscuro,
 //   con el reloj en ACTUALIZADO. fotos: además guarda una captura de cada pantalla.
+// parte=1/3: hace solo ese tercio de los pasos, para correr tres a la vez y tardar menos (hay que correr las tres).
 // Necesita Playwright con Chromium en la máquina (no es parte de la app). ESPN, titulares, fotos y escudos van simulados: no toca internet.
 const fs = require("fs"), path = require("path"), http = require("http"), zlib = require("zlib"), raiz = path.join(__dirname, "..");
 const args = process.argv.slice(2), rapido = args.includes("rapido"), fotos = (args.find(a => a.startsWith("fotos=")) || "").slice(6);
+const [parte, partes] = (args.find(a => a.startsWith("parte=")) || "parte=1/1").slice(6).split("/").map(Number); let nPaso = 0;
 const fallas = [], ok = (bien, que, detalle) => { if (!bien) fallas.push(que + (detalle ? ": " + detalle : "")); return bien; };
 const espera = ms => new Promise(r => setTimeout(r, ms));
 
@@ -126,7 +128,7 @@ const revisar = (celu) => { // corre adentro de la página
   const ir = async (p, r) => { await p.evaluate(h => { location.hash = "#" + h; }, r); await espera(r === "club/bombonera" ? 2500 : 450); await p.waitForFunction(() => !document.querySelector(".vista:not([hidden]) > .subvista:not([hidden]) .esqueleto,.vista:not([hidden]) > :not(.subvista) .esqueleto"), null, {timeout: 6000}).catch(() => ok(false, "#" + r, "quedó cargando")); };
   const donde = p => p.evaluate(() => { const a = Boca.actual(); return a.vista + "/" + a.sub; }), hojas = p => p.evaluate(() => document.querySelectorAll(".velo").length);
   const mirar = async (p, que, celu) => { (await p.evaluate(revisar, celu)).forEach(f => ok(false, que, f)); if (p.errores.length) ok(false, que, "error de JS: " + p.errores.splice(0).join(" / ")); };
-  const paso = async (t, f) => { const n = fallas.length, t0 = Date.now(); try { await f(); } catch(e){ ok(false, t, "se cortó: " + String(e.message || e).split("\n")[0]); } console.log(`${fallas.length === n ? "OK   " : "MAL  "}${t} (${Math.round((Date.now() - t0) / 1e3)} s)`); fallas.slice(n).forEach(x => console.log("       " + x)); };
+  const paso = async (t, f) => { if (nPaso++ % partes !== parte - 1) return; const n = fallas.length, t0 = Date.now(); try { await f(); } catch(e){ ok(false, t, "se cortó: " + String(e.message || e).split("\n")[0]); } console.log(`${fallas.length === n ? "OK   " : "MAL  "}${t} (${Math.round((Date.now() - t0) / 1e3)} s)`); fallas.slice(n).forEach(x => console.log("       " + x)); };
 
   await paso("Archivos: sw.js nombra todo lo que hay", async () => {
     const sw = fs.readFileSync(path.join(raiz, "sw.js"), "utf8"), APP = new Function(sw.slice(sw.indexOf("const V ="), sw.indexOf("const conVersion")) + "return APP;")();
