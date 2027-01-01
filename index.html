@@ -95,7 +95,7 @@ letraDelSistema()</script>
 -->
 <script>
 /* ===================== DATOS (esto es lo que se actualiza) ===================== */
-const ACTUALIZADO = "2026-12-31T08:44:00-03:00"; // día y hora de la última revisión (hora argentina)
+const ACTUALIZADO = "2027-01-01T08:41:00-03:00"; // día y hora de la última revisión (hora argentina)
 
 // d: día · c: torneo · n: fecha o instancia · r: rival · l: L local, V visitante, N neutral · utc y lugar: cuando se confirmen
 // opcionales: tv:["canal", "link"] · fijo:true (el día se corrigió a mano) · post:true (postergado sin fecha)
@@ -196,27 +196,30 @@ const JUGADOS = [
 // est + tono: "si" (firme), "casi" (en marcha), "no" (se cayó o está trabado), "" (neutro)
 // fir (opcional): qué tan firme es, de 1 a 4 (1 versión, 2 negociando, 3 casi cerrado, 4 confirmado). Si no está, la app lo deduce de est y tono.
 const NOTAS = [
+  {cat:"equipo", f:"31/12", est:"Falta sede y hora", tono:"casi", t:"Boca va a jugar contra un Messi",
+   x:"Es Julián “Kuki” Messi, mediocampista y nuevo refuerzo de Atenas de Río Cuarto, el rival del 20 de enero por la Copa Argentina. No es pariente de Lionel y es hincha de Boca. Para la sede suenan San Luis y Salta.",
+   s:[["Cadena 3","https://www.cadena3.com/noticia/deportes/boca-se-medira-ante-atenas-de-rio-cuarto-en-la-copa-argentina-con-julian-messi-como-atractivo_626600"],["Diario Huarpe","https://www.diariohuarpe.com/nota/quien-es-julian-messi-el-refuerzo-de-atenas-que-enfrentara-a-boca-20261231165600"]]},
+  {cat:"equipo", f:"31/12", est:"Confirmado", tono:"si", t:"Ángel Romero se despidió de Boca",
+   x:"Terminó su contrato de un año: 23 partidos, 3 goles y tres títulos. Se va a Cerro Porteño, con su mellizo Óscar. También terminaban contrato Marchesín, que tiene acuerdo de palabra con Independiente, y Juan Ramírez.",
+   s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/boca-juniors/boca-angel-romero-despedida-club-salida-cerro-porteno_0_s8ipFVTFti.html"],["Planeta Boca Juniors","https://planetabj.com/noticias/boca-hoy-el-nuevo-destino-de-marchesin-el-otro-club-que-quiere-a-del-blanco-y-la-situacion-con-tiago-palacios-aarm03x0KtGJ/"]]},
+  {cat:"mercado", f:"31/12", est:"Sin acuerdo", tono:"casi", t:"Colo Colo quiere a Carlos Palacios",
+   x:"Lo busca a préstamo, pagando un cargo y con opción de compra. Boca prefiere venderlo. Tiene contrato hasta diciembre de 2029.",
+   s:[["Cooperativa","https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html"]]},
+  {cat:"mercado", f:"31/12", est:"Hay interés", tono:"", t:"Racing se suma a Boca y Vélez por Maher Carrizo",
+   x:"Es un extremo de 20 años, surgido en Vélez. El pase es del Ajax, que lo tiene a préstamo en Copenhague y quiere cortar esa cesión.",
+   s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/racing/racing-boca-velez-maher-carrizo_0_SzIYxFQSxR.html"]]},
+  {cat:"politica", f:"31/12", est:"No es definitivo", tono:"casi", t:"Pavón: el fallo está en suspenso, el embargo no",
+   x:"La Justicia porteña frenó la sentencia que obligaba a Talleres a pagarle a Boca 2,5 millones de dólares más intereses. Pero el embargo por 3 millones seguiría en pie durante la feria. Ese pleito traba el pase de Galarza.",
+   s:[["Cadena 3","https://cadena3.com/noticia/talleres/caso-pavon-boca-sufrio-un-reves-y-la-justicia-le-dio-luz-verde-al-recurso-que-interpuso-talleres_626431"],["El Intransigente, en Beloud","https://www.beloud.com/news/154958321"]]},
   {cat:"equipo", f:"31/12", est:"Confirmado", tono:"si", t:"Paredes es el Rey de América",
-   x:"Sacó 70 votos de 250 periodistas en la encuesta del diario El País de Uruguay. Le ganó a Gustavo Gómez (49), José Manuel López (46) y Messi (41). Un jugador de Boca no lo ganaba desde Tevez en 2004. El mejor técnico fue Abel Ferreira, de Palmeiras, por encima de Arruabarrena.",
-   s:[["Diario Huarpe","https://www.diariohuarpe.com/nota/leandro-paredes-fue-elegido-rey-de-america-2026-supero-a-messi-en-la-votacion-20261231082100"],["Infobae","https://www.infobae.com/america/agencias/2026/12/31/el-portugues-abel-ferreira-gana-a-arruabarrena-y-scaloni-como-mejor-entrenador-de-america/"]]},
+   x:"Sacó 70 votos de 250 periodistas en la encuesta del diario El País de Uruguay. Le ganó a Gustavo Gómez (49), José Manuel López (46) y Messi (41). Un jugador de Boca no lo ganaba desde Tevez en 2004. Además, Herrera, Blanco, Paredes y Merentiel están en el once ideal. El mejor técnico fue Abel Ferreira, de Palmeiras.",
+   s:[["Diario Huarpe","https://www.diariohuarpe.com/nota/leandro-paredes-fue-elegido-rey-de-america-2026-supero-a-messi-en-la-votacion-20261231082100"],["Infobae","https://www.infobae.com/america/agencias/2026/12/31/el-portugues-abel-ferreira-gana-a-arruabarrena-y-scaloni-como-mejor-entrenador-de-america/"],["Cadena 3","https://www.cadena3.com/noticia/boca-juniors/cuatro-jugadores-de-boca-integran-el-once-ideal-de-america-2026_626568"]]},
   {cat:"mercado", f:"30/12", est:"Rechazada", tono:"no", t:"Boca le dijo que no otra vez a Tigres por Merentiel",
    x:"La segunda oferta fue de 4 millones de dólares por la mitad del pase. Boca la consideró insuficiente, pero sigue abierto a negociar.",
    s:[["Cadena 3","https://www.cadena3.com/noticia/futbol/boca-rechazo-por-segunda-vez-una-oferta-por-merentiel_626294"]]},
-  {cat:"politica", f:"30/12", est:"No es definitivo", tono:"casi", t:"Revés en la Justicia contra Talleres por Pavón",
-   x:"El Tribunal Superior de la Ciudad de Buenos Aires suspendió la sentencia que obligaba a Talleres a pagarle 2,5 millones de dólares más intereses. Ahora tiene que resolver el fondo. Ese pleito es lo que traba el pase de Galarza.",
-   s:[["La Gaceta","https://www.lagaceta.com.ar/nota/1169157/deportes/reves-judicial-para-boca-conflicto-talleres-cristian-pavon-resolvio-justicia.html"]]},
   {cat:"mercado", f:"30/12", est:"Negociando", tono:"casi", t:"Corinthians se metió por Del Blanco",
    x:"Boca sigue hablando con el Estrasburgo y las charlas van bien. Los franceses aceptan prestarlo, pero quieren una opción de compra importante.",
    s:[["Planeta Boca Juniors","https://planetabj.com/noticias/boca-insiste-por-del-blanco-pero-no-es-el-unico-interesado-corinthians-se-sumo-a-la-pelea-aTfe84p59YgA/"]]},
-  {cat:"mercado", f:"30/12", est:"Falta firmar", tono:"casi", t:"Marchesín dejó a Estudiantes y va a Independiente",
-   x:"Tenía acuerdo de palabra con Estudiantes y dio marcha atrás. Firmaría por un año, con opción a otro. Queda libre de Boca el 1 de enero.",
-   s:[["Planeta Boca Juniors","https://planetabj.com/noticias/marchesin-planto-a-estudiantes-y-se-va-a-independiente-los-detalles-aVxo75k3z132/"]]},
-  {cat:"politica", f:"30/12", est:"Versión", tono:"", t:"Boca y River no quieren la Supercopa en marzo",
-   x:"Habrían rechazado jugar la Supercopa Internacional el 16 de marzo en Paraguay, la noche antes del sorteo de la Libertadores. Sigue sin fecha ni sede.",
-   s:[["Yoxeneize","https://yoxeneize.com/2026/12/30/medio-rosca-postura-tienen-boca-river-supercopa-internacional/"]]},
-  {cat:"polemica", f:"29/12", est:"River lo discute", tono:"casi", t:"La 12 mostró dos banderas atribuidas a River",
-   x:"Fue en la fiesta de fin de año de la barra. Una habría sido robada en 1993 en Mar del Plata; de la otra, River dice que es una réplica. No hay denuncia ni investigación.",
-   s:[["Diario Panorama","https://www.diariopanorama.com/noticia/577825/12-mostro-dos-banderas-atribuidas-borrachos-tablon-reavivo-tension-entre-boca-river"]]},
   {cat:"equipo", f:"29/12", est:"Falta el anuncio oficial", tono:"casi", t:"Otra copa en 2027: Boca contra Nacional",
    x:"La acordaron la AFA y la asociación uruguaya, a ida y vuelta: primero en Uruguay y después en Argentina, siempre en cancha neutral. Todavía no tiene nombre, fecha ni sedes. Según Olé, no será en las primeras semanas del año y valdrá como título oficial.",
    s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html"],["ESPN","https://www.espn.com.co/futbol/argentina/nota/_/id/17685256/boca-vs-nacional-torneo-internacional-2027-argentina-uruguay"]]},
@@ -228,17 +231,17 @@ const NOTAS = [
    s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/la-importante-decision-que-tomo-boca-con-una-de-sus-maximas-promesas-que-jugo-apenas-90-minutos-en-primera/"]]},
   {cat:"club", f:"22/12", est:"Obras en 2027", tono:"", t:"La Bombonera: primero los baños y las pantallas",
    x:"La primera etapa cuesta unos 19.600 millones de pesos, casi 12 millones de dólares, y se haría en el primer semestre. Incluye pasar de 35 a 105 baños en la Norte baja. El estadio para 80.000 todavía no tiene permisos completos ni fecha.",
-   s:[["NewsDigitales","https://www.newsdigitales.com/deportes/353137-ampliacion-de-la-bombonera-por-que-boca-demoro-el-anuncio-y-que-pasara-en-2027/"]]},
-  {cat:"politica", f:"16/12", est:"Lo dijo él", tono:"si", t:"Riquelme deja la puerta abierta a la reelección",
-   x:"“Si el hincha quiere que Riquelme siga en el club, yo seguiré en el club.” Hay elecciones en 2027, todavía sin día. Y sobre el capitán: “Paredes no se vende”.",
-   s:[["La Nación","https://www.lanacion.com.ar/deportes/futbol/que-dijo-riquelme-el-presidente-de-boca-hablo-de-paredes-arruabarrena-y-le-respondio-a-di-carlo-nid16122026/"]]}
+   s:[["NewsDigitales","https://www.newsdigitales.com/deportes/353137-ampliacion-de-la-bombonera-por-que-boca-demoro-el-anuncio-y-que-pasara-en-2027/"]]}
 ];
 
 const MF = {
+  rom:["Olé en qpasó, 31/12","https://qpaso.ar/noticias/ole/boca-juniors/boca-angel-romero-despedida-club-salida-cerro-porteno_0_s8ipFVTFti.html"],
+  coo:["Cooperativa, 31/12","https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html"],
+  car:["Olé en qpasó, 31/12","https://qpaso.ar/noticias/ole/racing/racing-boca-velez-maher-carrizo_0_SzIYxFQSxR.html"],
+  pan:["Planeta Boca Juniors, 31/12","https://planetabj.com/noticias/panorama-los-refuerzos-que-quiere-riquelme-para-el-boca-2027-aLhZr8K8o7BL/"],
   ca3:["Cadena 3, 30/12","https://www.cadena3.com/noticia/futbol/boca-rechazo-por-segunda-vez-una-oferta-por-merentiel_626294"],
   mar:["Planeta Boca Juniors, 30/12","https://planetabj.com/noticias/marchesin-planto-a-estudiantes-y-se-va-a-independiente-los-detalles-aVxo75k3z132/"],
   dbl:["Planeta Boca Juniors, 30/12","https://planetabj.com/noticias/boca-insiste-por-del-blanco-pero-no-es-el-unico-interesado-corinthians-se-sumo-a-la-pelea-aTfe84p59YgA/"],
-  tal:["La Gaceta, 30/12","https://www.lagaceta.com.ar/nota/1169157/deportes/reves-judicial-para-boca-conflicto-talleres-cristian-pavon-resolvio-justicia.html"],
   sal:["Infobae, 29/12","https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/"],
   n24:["Noticias Argentinas en Noticias 24, 29/12","https://www.noticias24.com.ar/2026/12/29/un-grande-de-brasil-compite-con-boca-por-tiago-palacios/"],
   in9:["Infobae, 28/12","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"],
@@ -247,7 +250,6 @@ const MF = {
   inf:["Infobae, 27/12","https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/"],
   ole:["Olé en Noticias de Bariloche, 25/12","https://www.noticiasdebariloche.com.ar/el-mapa-del-mercado-de-pases-de-boca-refuerzos-cerca-renovaciones-y-salidas-confirmadas/"],
   rot:["442, 23/12","https://442.perfil.com/noticias/futbol/carlos-rotondi-el-jugador-de-cruz-azul-que-busca-boca-su-trayectoria-y-caracteristicas.phtml"],
-  pbj:["Planeta Boca Juniors, 24/12","https://planetabj.com/noticias/avanzadas-las-salidas-de-marchesin-y-angel-romero-los-clubes-a-los-que-iran-aN9dq8Y5ImQ9/"],
   tuc:["Tucumán Digital, 23/12","https://tucumandigital.com.ar/2026/12/23/boca-negocia-por-francisco-alvarez-y-tiago-palacios-y-prepara-la-salida-de-williams-alarcon/"]
 };
 // camiseta: si el jugador está en el plantel, su número (le pone el cartelito en Plantel)
@@ -255,14 +257,15 @@ const MERCADO = {
   llegan: [
     {j:"Mateo Del Blanco", de:"Lateral izquierdo, Estrasburgo", est:"Cerca", tono:"casi", x:"A préstamo. Los franceses quieren incluir una opción de compra importante. También lo busca Corinthians.", s:"dbl"},
     {j:"Tiago Palacios", de:"Volante ofensivo, Estudiantes", est:"Frenado", tono:"no", x:"Boca ofreció US$ 4 millones. Estudiantes pide cerca de US$ 5 millones y a Milton Giménez. Lo sigue Atlético Mineiro.", s:"n24"},
-    {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Boca ofrece US$ 3 millones y algo más. Argentinos pide US$ 6 millones. Blondel podría entrar en el arreglo.", s:"in9"},
+    {j:"Francisco Álvarez", de:"Defensor central, Argentinos", est:"Negociando", tono:"casi", x:"Argentinos pide US$ 7 millones (otros medios dicen US$ 6 millones) y Boca busca pagar menos. Su presidente admitió que lo van a vender.", s:"pan"},
     {j:"Carlos Rotondi", de:"Extremo izquierdo, Cruz Azul", est:"Alternativa", tono:"", x:"Sería el plan B si no sale Palacios. Sin oferta; la cláusula rondaría los US$ 11 millones.", s:"rot"},
-    {j:"Matías Galarza", de:"Mediocampista, Talleres", est:"Trabado", tono:"no", x:"Talleres exige que Boca renuncie al reclamo por Pavón, y Boca no quiere.", s:"tal"}
+    {j:"Maher Carrizo", de:"Extremo, Ajax (a préstamo en Copenhague)", est:"Hay interés", tono:"", x:"También lo quieren Vélez y Racing. Tienen que ponerse de acuerdo los dos clubes europeos.", s:"car"},
+    {j:"Matías Galarza", de:"Mediocampista, Talleres", est:"Trabado", tono:"no", x:"Con el jugador está arreglado. Talleres exige que Boca retire la demanda por Pavón, y Boca quiere cobrar. Si no sale, insistiría en junio.", s:"pan"}
   ],
   salen: [
-    {j:"Agustín Marchesín", de:"Arquero, queda libre", est:"Se va", tono:"no", x:"Arregló de palabra con Independiente por un año. Falta la firma.", s:"mar"},
-    {j:"Ángel Romero", de:"Delantero, queda libre", camiseta:11, est:"Se va", tono:"no", x:"No renueva. Iría a Cerro Porteño.", s:"pbj"},
-    {j:"Juan Ramírez", de:"Mediocampista, queda libre", est:"Se va", tono:"no", x:"Se le termina el contrato y no renueva.", s:"ole"},
+    {j:"Agustín Marchesín", de:"Arquero, quedó libre", est:"Se va", tono:"no", x:"Arregló de palabra con Independiente por un año. Falta la firma.", s:"mar"},
+    {j:"Ángel Romero", de:"Delantero, quedó libre", est:"Se fue", tono:"no", x:"Terminó su contrato y se despidió. Va a Cerro Porteño.", s:"rom"},
+    {j:"Juan Ramírez", de:"Mediocampista, quedó libre", est:"Se fue", tono:"no", x:"Se le terminó el contrato y no renovó.", s:"ole"},
     {j:"Maximiliano Zalazar", de:"Vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Atlético Tucumán hasta diciembre de 2027, con opción de compra.", s:"inf"},
     {j:"Joaquín Ruiz", de:"Extremo", est:"Confirmado", tono:"no", x:"A préstamo a Godoy Cruz hasta diciembre de 2027, sin opción de compra.", s:"inf"},
     {j:"Renzo Giampaoli", de:"Defensor, vuelve de un préstamo", est:"Confirmado", tono:"no", x:"A préstamo a Platense, con opción de compra.", s:"inf"},
@@ -272,7 +275,7 @@ const MERCADO = {
     {j:"Camilo Rey Domenech", de:"Mediocampista", camiseta:23, est:"Falta firmar", tono:"casi", x:"Acordado un año a préstamo en Universidad de Chile, con opción de compra por la mitad del pase.", s:"red"},
     {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Puede irse", tono:"casi", x:"No lo tienen en cuenta para 2027. Lo siguen Lanús e Independiente.", s:"in9"},
     {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Cerca de irse", tono:"casi", x:"Lo quiere Necaxa, de México. Sin acuerdo todavía.", s:"sya"},
-    {j:"Carlos Palacios", de:"Mediocampista", camiseta:7, est:"Puede irse", tono:"casi", x:"El club escucha ofertas. Lo busca Colo Colo.", s:"ole"},
+    {j:"Carlos Palacios", de:"Mediocampista", camiseta:7, est:"Puede irse", tono:"casi", x:"Colo Colo lo quiere a préstamo con opción de compra. Boca prefiere venderlo.", s:"coo"},
     {j:"Nicolás Figal", de:"Defensor", camiseta:4, est:"Puede irse", tono:"casi", x:"El club lo dejaría ir, pero no tiene ofertas.", s:"tuc"},
     {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Lo tientan", tono:"casi", x:"Boca rechazó unos US$ 4 millones de Tigres por la mitad del pase. Es la segunda oferta que rechaza.", s:"ca3"}
   ]
@@ -305,7 +308,6 @@ const P = [
   [27,"Malcom Braida","MED",29,"Argentina",""],
   [40,"Lautaro Bianco","MED",null,"Argentina",""],
   [9,"Milton Giménez","DEL",30,"Argentina",""],
-  [11,"Ángel Romero","DEL",34,"Paraguay",""],
   [13,"Enner Valencia","DEL",37,"Ecuador","Hizo el gol del título de Liga (07/11)"],
   [16,"Miguel Merentiel","DEL",30,"Uruguay","Gol en la final de la Sudamericana (21/11)"],
   [19,"Leonel Flores","DEL",19,"Argentina",""],
@@ -314,9 +316,9 @@ const P = [
   [44,"Rodrigo Bacidalupe","DEL",19,"Argentina",""]
 ];
 // Foto de cada jugador, nombre: id de api-sports (ver "Llega un refuerzo")
-const FOTO = {"Leandro Brey":177230, "Javier García":5903, "Álvaro Montero":2481, "Lautaro Blanco":289444, "Ayrton Costa":288750, "Lautaro Di Lollo":369412, "Nicolás Figal":6082, "Dylan Gorosito":414484, "Facundo Herrera":560376, "Leandro Lozano":51332, "Marco Pellegrino":212842, "Matías Satas":606034, "Williams Alarcón":11424, "Tomás Aranda":510587, "Santiago Ascacíbar":26305, "Rodrigo Battaglia":1484, "Tomás Belmonte":6209, "Lautaro Bianco":628475, "Malcom Braida":5791, "Carlos Palacios":11463, "Milton Delgado":459876, "Leandro Paredes":271, "Camilo Rey Domenech":414378, "Alan Velasco":6092, "Ángel Romero":2521, "Rodrigo Bacidalupe":560377, "Adam Bareiro":35551, "Leonel Flores":510586, "Milton Giménez":59229, "Miguel Merentiel":6327, "Enner Valencia":35533, "Sebastián Villa":2494};
+const FOTO = {"Leandro Brey":177230, "Javier García":5903, "Álvaro Montero":2481, "Lautaro Blanco":289444, "Ayrton Costa":288750, "Lautaro Di Lollo":369412, "Nicolás Figal":6082, "Dylan Gorosito":414484, "Facundo Herrera":560376, "Leandro Lozano":51332, "Marco Pellegrino":212842, "Matías Satas":606034, "Williams Alarcón":11424, "Tomás Aranda":510587, "Santiago Ascacíbar":26305, "Rodrigo Battaglia":1484, "Tomás Belmonte":6209, "Lautaro Bianco":628475, "Malcom Braida":5791, "Carlos Palacios":11463, "Milton Delgado":459876, "Leandro Paredes":271, "Camilo Rey Domenech":414378, "Alan Velasco":6092, "Rodrigo Bacidalupe":560377, "Adam Bareiro":35551, "Leonel Flores":510586, "Milton Giménez":59229, "Miguel Merentiel":6327, "Enner Valencia":35533, "Sebastián Villa":2494};
 const PLANTEL_INFO = {dt:"Rodolfo Arruabarrena", vuelta:{hasta:"2027-01-02", texto:"Vuelven a entrenar el 2 de enero ([Bolavip](https://bolavip.com/ar/boca/boca-hoy-el-fixture-del-torneo-2027-y-la-copa-argentina-paredes-olimpia-de-oro-dybala-y-mas), 22/12)."},
-  fuente:"Es el plantel con el que terminó 2026. Número y puesto: [Revista Solo Boca](https://revistasoloboca.com.ar/plantel/). Edad y país: [ESPN](https://www.espn.com/soccer/team/squad/_/id/5/league/CONMEBOL.LIBERTADORES/season/2026)."};
+  fuente:"Es el plantel con el que terminó 2026, sin Ángel Romero, que quedó libre. Número y puesto: [Revista Solo Boca](https://revistasoloboca.com.ar/plantel/). Edad y país: [ESPN](https://www.espn.com/soccer/team/squad/_/id/5/league/CONMEBOL.LIBERTADORES/season/2026)."};
 
 const CLUB_HOY = {
   // En los textos: [nombre](link) arma un link y **palabra** la pone en negrita.
