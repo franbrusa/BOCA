@@ -95,7 +95,7 @@ letraDelSistema()</script>
 -->
 <script>
 /* ===================== DATOS (esto es lo que se actualiza) ===================== */
-const ACTUALIZADO = "2027-01-01T08:41:00-03:00"; // día y hora de la última revisión (hora argentina)
+const ACTUALIZADO = "2027-01-02T08:38:00-03:00"; // día y hora de la última revisión (hora argentina)
 
 // d: día · c: torneo · n: fecha o instancia · r: rival · l: L local, V visitante, N neutral · utc y lugar: cuando se confirmen
 // opcionales: tv:["canal", "link"] · fijo:true (el día se corrigió a mano) · post:true (postergado sin fecha)
@@ -196,45 +196,47 @@ const JUGADOS = [
 // est + tono: "si" (firme), "casi" (en marcha), "no" (se cayó o está trabado), "" (neutro)
 // fir (opcional): qué tan firme es, de 1 a 4 (1 versión, 2 negociando, 3 casi cerrado, 4 confirmado). Si no está, la app lo deduce de est y tono.
 const NOTAS = [
+  {cat:"equipo", f:"02/01", est:"Arranca hoy", tono:"si", t:"Boca vuelve a entrenar, sin caras nuevas",
+   x:"La pretemporada es en Ezeiza, con triple turno casi todos los días. Figal, Alarcón y Milton Giménez no van a las prácticas: tienen que buscar club. Se suman siete juveniles, entre ellos Franco Pérez, Astrada y Moroni.",
+   s:[["Soy Boca","https://www.soyboca.com.ar/2027/01/02/boca_pone_primera.html"],["TyC Sports, en qpasó","https://qpaso.ar/noticias/tycsports/boca-juniors/que-hara-boca-con-los-jugadores-que-no-seran-considerados-id776791.html"]]},
+  {cat:"mercado", f:"01/01", est:"Versión", tono:"", t:"El Manchester United mira a Leonel Flores",
+   x:"Lo dice el diario inglés The Sun: estaría dispuesto a pagar la cláusula, de 20 millones de dólares. Si la pagan, Boca no puede frenarlo y decide el jugador. No hay oferta formal. También siguen a Facundo Herrera.",
+   s:[["La Gaceta","https://www.lagaceta.com.ar/nota/1169383/deportes/tiene-19-anos-gano-tres-titulos-boca-manchester-united-podria-llevarselo-20-millones-dolares.html"],["Los Andes","https://www.losandes.com.ar/deportes/manchester-united-sigue-cerca-leonel-flores-y-quiere-pagarle-boca-su-clausula-20-millones-dolares-n6019962"]]},
+  {cat:"equipo", f:"01/01", est:"Confirmado", tono:"si", t:"Palmeiras recupera a Raphael Veiga para la Recopa",
+   x:"Vuelve de un préstamo en el América de México, donde jugó 35 partidos y metió 5 goles. Boca lo enfrenta el 18 de febrero en la Bombonera y el 25 en San Pablo.",
+   s:[["Infobae","https://www.infobae.com/deportes/2027/01/02/atento-boca-palmeiras-confirmo-el-regreso-de-un-idolo-y-uno-de-sus-maximos-goleadores-antes-de-la-recopa-sudamericana/"]]},
+  {cat:"club", f:"01/01", est:"Despedida", tono:"", t:"Murió el “Chango” Peña, tricampeón con Boca",
+   x:"Ramón Ignacio Peña tenía 77 años. Puntero izquierdo, jugó 91 partidos y metió 25 goles entre 1969 y 1972. Ganó los Nacionales de 1969 y 1970 y la Copa Argentina de 1969.",
+   s:[["C5N","https://www.c5n.com/deportes/murio-ramon-ignacio-chango-pena-historico-puntero-tricampeon-boca-n258617"]]},
+  {cat:"politica", f:"01/01", est:"Lo dijo él", tono:"", t:"Un empresario salteño quiere competirle a Riquelme",
+   x:"Carlos Abriata, socio de Boca, arma un espacio para las elecciones de 2027. Quiere que la cancha siga en La Boca, que los socios opinen sobre la obra y que no haya sociedades anónimas.",
+   s:[["Qué Pasa Salta","https://www.quepasasalta.com.ar/tiro-libre/2027/1/1/quien-es-el-salteno-que-se-postulo-para-presidente-de-boca-busca-competir-contra-riquelme-397667.html"]]},
   {cat:"equipo", f:"31/12", est:"Falta sede y hora", tono:"casi", t:"Boca va a jugar contra un Messi",
    x:"Es Julián “Kuki” Messi, mediocampista y nuevo refuerzo de Atenas de Río Cuarto, el rival del 20 de enero por la Copa Argentina. No es pariente de Lionel y es hincha de Boca. Para la sede suenan San Luis y Salta.",
    s:[["Cadena 3","https://www.cadena3.com/noticia/deportes/boca-se-medira-ante-atenas-de-rio-cuarto-en-la-copa-argentina-con-julian-messi-como-atractivo_626600"],["Diario Huarpe","https://www.diariohuarpe.com/nota/quien-es-julian-messi-el-refuerzo-de-atenas-que-enfrentara-a-boca-20261231165600"]]},
   {cat:"equipo", f:"31/12", est:"Confirmado", tono:"si", t:"Ángel Romero se despidió de Boca",
    x:"Terminó su contrato de un año: 23 partidos, 3 goles y tres títulos. Se va a Cerro Porteño, con su mellizo Óscar. También terminaban contrato Marchesín, que tiene acuerdo de palabra con Independiente, y Juan Ramírez.",
    s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/boca-juniors/boca-angel-romero-despedida-club-salida-cerro-porteno_0_s8ipFVTFti.html"],["Planeta Boca Juniors","https://planetabj.com/noticias/boca-hoy-el-nuevo-destino-de-marchesin-el-otro-club-que-quiere-a-del-blanco-y-la-situacion-con-tiago-palacios-aarm03x0KtGJ/"]]},
-  {cat:"mercado", f:"31/12", est:"Sin acuerdo", tono:"casi", t:"Colo Colo quiere a Carlos Palacios",
-   x:"Lo busca a préstamo, pagando un cargo y con opción de compra. Boca prefiere venderlo. Tiene contrato hasta diciembre de 2029.",
-   s:[["Cooperativa","https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html"]]},
-  {cat:"mercado", f:"31/12", est:"Hay interés", tono:"", t:"Racing se suma a Boca y Vélez por Maher Carrizo",
-   x:"Es un extremo de 20 años, surgido en Vélez. El pase es del Ajax, que lo tiene a préstamo en Copenhague y quiere cortar esa cesión.",
-   s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/racing/racing-boca-velez-maher-carrizo_0_SzIYxFQSxR.html"]]},
   {cat:"politica", f:"31/12", est:"No es definitivo", tono:"casi", t:"Pavón: el fallo está en suspenso, el embargo no",
-   x:"La Justicia porteña frenó la sentencia que obligaba a Talleres a pagarle a Boca 2,5 millones de dólares más intereses. Pero el embargo por 3 millones seguiría en pie durante la feria. Ese pleito traba el pase de Galarza.",
-   s:[["Cadena 3","https://cadena3.com/noticia/talleres/caso-pavon-boca-sufrio-un-reves-y-la-justicia-le-dio-luz-verde-al-recurso-que-interpuso-talleres_626431"],["El Intransigente, en Beloud","https://www.beloud.com/news/154958321"]]},
+   x:"La Justicia porteña frenó la sentencia que obligaba a Talleres a pagarle a Boca 2,5 millones de dólares más intereses. Pero el embargo por 3 millones seguiría en pie durante la feria. Ese pleito traba el pase de Galarza, que volvió a dejar un mensaje sugestivo en sus redes: “Pasará”.",
+   s:[["Cadena 3","https://cadena3.com/noticia/talleres/caso-pavon-boca-sufrio-un-reves-y-la-justicia-le-dio-luz-verde-al-recurso-que-interpuso-talleres_626431"],["El Intransigente, en Beloud","https://www.beloud.com/news/154958321"],["TyC Sports, en qpasó","https://qpaso.ar/noticias/tycsports/boca-juniors/matias-galarza-alimento-la-ilusion-de-jugar-en-boca-con-un-sugestivo-posteo-id776926.html"]]},
   {cat:"equipo", f:"31/12", est:"Confirmado", tono:"si", t:"Paredes es el Rey de América",
    x:"Sacó 70 votos de 250 periodistas en la encuesta del diario El País de Uruguay. Le ganó a Gustavo Gómez (49), José Manuel López (46) y Messi (41). Un jugador de Boca no lo ganaba desde Tevez en 2004. Además, Herrera, Blanco, Paredes y Merentiel están en el once ideal. El mejor técnico fue Abel Ferreira, de Palmeiras.",
    s:[["Diario Huarpe","https://www.diariohuarpe.com/nota/leandro-paredes-fue-elegido-rey-de-america-2026-supero-a-messi-en-la-votacion-20261231082100"],["Infobae","https://www.infobae.com/america/agencias/2026/12/31/el-portugues-abel-ferreira-gana-a-arruabarrena-y-scaloni-como-mejor-entrenador-de-america/"],["Cadena 3","https://www.cadena3.com/noticia/boca-juniors/cuatro-jugadores-de-boca-integran-el-once-ideal-de-america-2026_626568"]]},
   {cat:"mercado", f:"30/12", est:"Rechazada", tono:"no", t:"Boca le dijo que no otra vez a Tigres por Merentiel",
    x:"La segunda oferta fue de 4 millones de dólares por la mitad del pase. Boca la consideró insuficiente, pero sigue abierto a negociar.",
    s:[["Cadena 3","https://www.cadena3.com/noticia/futbol/boca-rechazo-por-segunda-vez-una-oferta-por-merentiel_626294"]]},
-  {cat:"mercado", f:"30/12", est:"Negociando", tono:"casi", t:"Corinthians se metió por Del Blanco",
-   x:"Boca sigue hablando con el Estrasburgo y las charlas van bien. Los franceses aceptan prestarlo, pero quieren una opción de compra importante.",
-   s:[["Planeta Boca Juniors","https://planetabj.com/noticias/boca-insiste-por-del-blanco-pero-no-es-el-unico-interesado-corinthians-se-sumo-a-la-pelea-aTfe84p59YgA/"]]},
   {cat:"equipo", f:"29/12", est:"Falta el anuncio oficial", tono:"casi", t:"Otra copa en 2027: Boca contra Nacional",
    x:"La acordaron la AFA y la asociación uruguaya, a ida y vuelta: primero en Uruguay y después en Argentina, siempre en cancha neutral. Todavía no tiene nombre, fecha ni sedes. Según Olé, no será en las primeras semanas del año y valdrá como título oficial.",
    s:[["Olé, en qpasó","https://qpaso.ar/noticias/ole/boca-juniors/jugara-nueva-copa-internacional-boca-protagonista-primera-edicion_0_GKdcWjqffg.html"],["ESPN","https://www.espn.com.co/futbol/argentina/nota/_/id/17685256/boca-vs-nacional-torneo-internacional-2027-argentina-uruguay"]]},
-  {cat:"mercado", f:"29/12", est:"En marcha", tono:"si", t:"Boca limpia el plantel: siete ya tienen destino",
-   x:"Ruiz firmó con Godoy Cruz. Rey Domenech va a la U de Chile, Giampaoli a Platense, Zalazar a Atlético Tucumán, Simoni a Barracas Central, Gonzalo Morales a Central Córdoba y Gabriel Aranda a Tristán Suárez.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/"]]},
-  {cat:"equipo", f:"29/12", est:"Confirmado", tono:"si", t:"Vuelven el 2 de enero, y Satas se queda",
-   x:"El defensor de 18 años tuvo sondeos para salir a préstamo, pero el club decidió que siga en Primera. A la pretemporada también van cinco juveniles: Moroni, Franco Pérez, Astrada, Mateo Sánchez y Ferreira.",
-   s:[["Infobae","https://www.infobae.com/deportes/2026/12/29/la-importante-decision-que-tomo-boca-con-una-de-sus-maximas-promesas-que-jugo-apenas-90-minutos-en-primera/"]]},
   {cat:"club", f:"22/12", est:"Obras en 2027", tono:"", t:"La Bombonera: primero los baños y las pantallas",
    x:"La primera etapa cuesta unos 19.600 millones de pesos, casi 12 millones de dólares, y se haría en el primer semestre. Incluye pasar de 35 a 105 baños en la Norte baja. El estadio para 80.000 todavía no tiene permisos completos ni fecha.",
    s:[["NewsDigitales","https://www.newsdigitales.com/deportes/353137-ampliacion-de-la-bombonera-por-que-boca-demoro-el-anuncio-y-que-pasara-en-2027/"]]}
 ];
 
 const MF = {
+  apa:["TyC Sports en qpasó, 01/01","https://qpaso.ar/noticias/tycsports/boca-juniors/que-hara-boca-con-los-jugadores-que-no-seran-considerados-id776791.html"],
+  flo:["La Gaceta, 01/01","https://www.lagaceta.com.ar/nota/1169383/deportes/tiene-19-anos-gano-tres-titulos-boca-manchester-united-podria-llevarselo-20-millones-dolares.html"],
   rom:["Olé en qpasó, 31/12","https://qpaso.ar/noticias/ole/boca-juniors/boca-angel-romero-despedida-club-salida-cerro-porteno_0_s8ipFVTFti.html"],
   coo:["Cooperativa, 31/12","https://www.cooperativa.cl/noticias/deportes/futbol/colo-colo/en-argentina-aseguraron-que-colo-colo-quiere-el-regreso-de-carlos-palacios/2026-12-31/184345.html"],
   car:["Olé en qpasó, 31/12","https://qpaso.ar/noticias/ole/racing/racing-boca-velez-maher-carrizo_0_SzIYxFQSxR.html"],
@@ -244,13 +246,11 @@ const MF = {
   dbl:["Planeta Boca Juniors, 30/12","https://planetabj.com/noticias/boca-insiste-por-del-blanco-pero-no-es-el-unico-interesado-corinthians-se-sumo-a-la-pelea-aTfe84p59YgA/"],
   sal:["Infobae, 29/12","https://www.infobae.com/deportes/2026/12/29/boca-juniors-activo-el-plan-salidas-y-gestiona-el-prestamo-de-ocho-jugadores/"],
   n24:["Noticias Argentinas en Noticias 24, 29/12","https://www.noticias24.com.ar/2026/12/29/un-grande-de-brasil-compite-con-boca-por-tiago-palacios/"],
-  in9:["Infobae, 28/12","https://www.infobae.com/deportes/2026/12/29/las-novedades-del-mercado-de-pases-de-boca-juniors-la-salida-que-puede-destrabar-un-refuerzo-y-la-negociacion-que-se-complico/"],
   red:["RedGol, 28/12","https://redgol.cl/udechile/el-acuerdo-con-derecho-a-vidriera-que-cerro-la-u-con-boca-juniors-por-camilo-rey-domenech"],
   sya:["Planeta Boca Juniors, 28/12","https://planetabj.com/noticias/saralegui-y-alarcon-no-seguiran-en-boca-los-destinos-para-cada-uno-a5SFJ8b86Ypi/"],
   inf:["Infobae, 27/12","https://www.infobae.com/deportes/2026/12/27/boca-juniors-cerro-la-cesion-a-prestamo-de-dos-futbolistas/"],
   ole:["Olé en Noticias de Bariloche, 25/12","https://www.noticiasdebariloche.com.ar/el-mapa-del-mercado-de-pases-de-boca-refuerzos-cerca-renovaciones-y-salidas-confirmadas/"],
-  rot:["442, 23/12","https://442.perfil.com/noticias/futbol/carlos-rotondi-el-jugador-de-cruz-azul-que-busca-boca-su-trayectoria-y-caracteristicas.phtml"],
-  tuc:["Tucumán Digital, 23/12","https://tucumandigital.com.ar/2026/12/23/boca-negocia-por-francisco-alvarez-y-tiago-palacios-y-prepara-la-salida-de-williams-alarcon/"]
+  rot:["442, 23/12","https://442.perfil.com/noticias/futbol/carlos-rotondi-el-jugador-de-cruz-azul-que-busca-boca-su-trayectoria-y-caracteristicas.phtml"]
 };
 // camiseta: si el jugador está en el plantel, su número (le pone el cartelito en Plantel)
 const MERCADO = {
@@ -273,10 +273,11 @@ const MERCADO = {
     {j:"Brian Aguirre", de:"Vuelve de un préstamo", est:"Tiene interesados", tono:"casi", x:"Lo pretende Platense.", s:"sal"},
     {j:"Jabes Saralegui", de:"Mediocampista, vuelve de un préstamo", est:"Cerca de irse", tono:"casi", x:"Podría seguir a préstamo en Tigre.", s:"sya"},
     {j:"Camilo Rey Domenech", de:"Mediocampista", camiseta:23, est:"Falta firmar", tono:"casi", x:"Acordado un año a préstamo en Universidad de Chile, con opción de compra por la mitad del pase.", s:"red"},
-    {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Puede irse", tono:"casi", x:"No lo tienen en cuenta para 2027. Lo siguen Lanús e Independiente.", s:"in9"},
-    {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Cerca de irse", tono:"casi", x:"Lo quiere Necaxa, de México. Sin acuerdo todavía.", s:"sya"},
+    {j:"Milton Giménez", de:"Delantero", camiseta:9, est:"Se tiene que ir", tono:"casi", x:"No va a las prácticas. Conversa con Independiente y Lanús, y también le interesa a Estudiantes.", s:"apa"},
+    {j:"Williams Alarcón", de:"Mediocampista", camiseta:15, est:"Se tiene que ir", tono:"casi", x:"No va a las prácticas mientras busca club.", s:"apa"},
     {j:"Carlos Palacios", de:"Mediocampista", camiseta:7, est:"Puede irse", tono:"casi", x:"Colo Colo lo quiere a préstamo con opción de compra. Boca prefiere venderlo.", s:"coo"},
-    {j:"Nicolás Figal", de:"Defensor", camiseta:4, est:"Puede irse", tono:"casi", x:"El club lo dejaría ir, pero no tiene ofertas.", s:"tuc"},
+    {j:"Nicolás Figal", de:"Defensor", camiseta:4, est:"Se tiene que ir", tono:"casi", x:"No va a las prácticas mientras busca club.", s:"apa"},
+    {j:"Leonel Flores", de:"Delantero", camiseta:19, est:"Lo tientan", tono:"", x:"Según The Sun, el Manchester United pagaría la cláusula de US$ 20 millones. No hay oferta formal.", s:"flo"},
     {j:"Miguel Merentiel", de:"Delantero", camiseta:16, est:"Lo tientan", tono:"casi", x:"Boca rechazó unos US$ 4 millones de Tigres por la mitad del pase. Es la segunda oferta que rechaza.", s:"ca3"}
   ]
 };
